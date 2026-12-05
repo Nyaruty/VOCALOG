@@ -1,4 +1,4 @@
-import { lookup, link, renderSources } from "./catalog.js"
+import { lookup, link, reading } from "./catalog.js"
 import { escapeHtml, getParam, loadJson, headerHtml } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("producers")
@@ -65,13 +65,12 @@ async function main() {
     content.innerHTML = `
       <h2 class="title">
         ${escapeHtml(p.name)}
-        ${p.nameKana ? `<span class="reading">(${escapeHtml(p.nameKana)})</span>` : ""}
+        ${reading(p.name, p.nameKana)}
       </h2>
       ${p.debuted ? `<p class="muted">活動開始：${escapeHtml(p.debuted)}</p>` : ""}
       ${p.aliases?.length ? `<p class="muted">別名：${p.aliases.map(escapeHtml).join(" / ")}</p>` : ""}
       ${p.summary ? `<p>${escapeHtml(p.summary)}</p>` : ""}
       ${linkHtml}
-      ${renderSources(p)}
     `
 
     const vMap = new Map(vocals.map(v => [v.id, v.name]))

@@ -1,4 +1,4 @@
-import { ja, searchWords, reportError } from "./catalog.js"
+import { ja, reading, searchWords, reportError } from "./catalog.js"
 import { escapeHtml, norm, qs, loadJson, headerHtml } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("producers")
@@ -17,7 +17,7 @@ function render(items){
     <a class="card cardLink" href="./producer.html?id=${encodeURIComponent(p.id)}">
       <h2 class="title">
         ${escapeHtml(p.name)}
-        ${p.nameKana ? `<span class="reading">(${escapeHtml(p.nameKana)})</span>` : ""}
+        ${reading(p.name, p.nameKana)}
       </h2>
       ${p.summary ? `<p class="muted">${escapeHtml(p.summary)}</p>` : ""}
     </a>

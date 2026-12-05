@@ -9,6 +9,11 @@ export const names = rows => rows.map(row => row.name).join("・")
 export const searchWords = row => [row.name,row.nameEn,row.nameKana,...(row.aliases || [])]
 export const systems = row => row.voiceSystems.map(x => x.name).join(" / ")
 export const empty = '<p class="muted">該当するデータはありません。</p>'
+export const isKanaOnly = value => /^(?:[ぁ-ゖー・･\s]+|[ァ-ヺー・･\s]+)$/.test(String(value || ""))
+export const reading = (name, nameKana) =>
+  nameKana && !isKanaOnly(name)
+    ? `<span class="reading">(${e(nameKana)})</span>`
+    : ""
 
 export function link(url, label) {
   try {
@@ -44,16 +49,10 @@ export function reportError(error) {
 export function songCard(song, producers, vocals) {
   const credits = [names(related(song.producerIds, producers)), names(related(song.vocalIds, vocals))]
   return `<a class="card cardLink" href="./song.html?id=${encodeURIComponent(song.id)}">
-    <h2 class="title">${e(song.title)} ${song.titleKana ? `<span class="reading">(${e(song.titleKana)})</span>` : ""}</h2>
+    <h2 class="title">${e(song.title)} ${reading(song.title, song.titleKana)}</h2>
     <p class="muted">${e(credits.join(" / "))}</p>
     <p class="muted dateLabel">公開：${e(song.released)}</p>
     <p class="muted">${e(song.summary)}</p>
   </a>`
 }
 
-export function renderSources(row) {
-  if (!row.sources.length) return ""
-  return `<details class="sourceDetails"><summary>出典</summary><ul>${row.sources.map(s =>
-    `<li>${link(s.url, new URL(s.url).hostname)} ${e(s.checkedAt)} · ${e(s.fields.join(" / "))}</li>`
-  ).join("")}</ul></details>`
-}

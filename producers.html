@@ -7,7 +7,8 @@
 
   <script>
     (function() {
-      const saved = localStorage.getItem("vocalog-theme") || "light";
+      let saved = "light";
+      try { saved = localStorage.getItem("vocalog-theme") || saved; } catch {}
       document.documentElement.setAttribute("data-theme", saved);
     })();
   </script>
@@ -19,14 +20,22 @@
 
   <main class="wrap">
     <div class="card">
-      <input id="q" class="input" placeholder="ボカロPを検索（名前/別名）" />
-      <div class="row"><select id="sort" aria-label="並べ替え"><option value="kana">五十音順</option><option value="new">活動開始日が新しい順</option><option value="old">活動開始日が古い順</option></select></div>
+      <div class="producerControls">
+        <div class="producerControl">
+          <label for="sort">並べ替え</label>
+          <select id="sort"><option value="kana">五十音順</option><option value="new">活動開始が新しい順</option><option value="old">活動開始が古い順</option></select>
+        </div>
+        <div class="producerControl">
+          <label for="q">ボカロP検索</label>
+          <input id="q" class="input" placeholder="名前・別名で検索" />
+        </div>
+      </div>
       <p class="muted" id="count"></p>
     </div>
     <div id="list" class="grid"></div>
   </main>
 
   <script src="./theme.js"></script>
-  <script type="module" src="./producers.js"></script>
+  <script src="./page-loader.js" data-page="producers" defer></script>
 </body>
 </html>

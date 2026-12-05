@@ -10,11 +10,11 @@ const count = qs("count")
 let items = []
 
 function buildYears(){
-  const years = Array.from(new Set(items.map(x=>x.year))).sort((a,b)=>b-a)
+  const years = Array.from(new Set(items.map(x=>x.date.slice(0,4)))).sort((a,b)=>b.localeCompare(a))
   for(const y of years){
     const opt = document.createElement("option")
-    opt.value = String(y)
-    opt.textContent = String(y)
+    opt.value = y
+    opt.textContent = y
     yearSel.appendChild(opt)
   }
 }
@@ -23,7 +23,7 @@ function render(rows){
   count.textContent = `${rows.length} 件`
   list.innerHTML = rows.map(x=>`
     <div class="card">
-      <h2 class="title">${escapeHtml(String(x.year))} - ${escapeHtml(x.title)}</h2>
+      <h2 class="title">${escapeHtml(formatDate(x.date))} - ${escapeHtml(x.title)}</h2>
       <p class="muted">${escapeHtml(x.summary || "")}</p>
       ${(x.links||[]).filter(Boolean).length
         ? `<div class="links">${(x.links||[]).filter(Boolean).map(u=>`<a class="link" target="_blank" rel="noopener" href="${u}">参考</a>`).join(" ")}</div>`
@@ -32,16 +32,21 @@ function render(rows){
   `).join("")
 }
 
+function formatDate(date){
+  const [year,month,day] = date.split("-").map(Number)
+  return `${year}年${month}月${day}日`
+}
+
 function filter(){
   const y = yearSel.value
   const word = norm(q.value.trim())
 
   const rows = items.filter(x=>{
-    const hitYear = y ? String(x.year) === y : true
-    const target = norm(`${x.year} ${x.title} ${x.summary||""}`)
+    const hitYear = y ? x.date.startsWith(`${y}-`) : true
+    const target = norm(`${x.date} ${formatDate(x.date)} ${x.title} ${x.summary||""}`)
     const hitWord = word ? target.includes(word) : true
     return hitYear && hitWord
-  }).sort((a,b)=> b.year - a.year)
+  }).sort((a,b)=> b.date.localeCompare(a.date) || a.id.localeCompare(b.id))
 
   render(rows)
 }

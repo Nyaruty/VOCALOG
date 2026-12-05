@@ -1,4 +1,4 @@
-import { lookup, names, related, byId, renderSources } from "./catalog.js"
+import { lookup, names, reading, related, byId } from "./catalog.js"
 import { escapeHtml, getParam, loadJson, headerHtml } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("vocals")
@@ -37,17 +37,15 @@ async function main(){
     content.innerHTML = `
       <h2 class="title">
         ${escapeHtml(v.name)}
-        ${v.nameKana ? `<span class="reading">(${escapeHtml(v.nameKana)})</span>` : ""}
+        ${reading(v.name, v.nameKana)}
       </h2>
-      ${v.voiceSystems.map(x=>`<p class="muted">${x.type==="song"?"歌声":"読み上げ"}：${escapeHtml(x.name)}</p>`).join("")}
-      ${v.birthday ? `<p class="muted">誕生日：${escapeHtml(v.birthday)}</p>` : ""}
+      <p class="muted">エンジン：${escapeHtml(v.voiceSystems.map(x=>x.name).join(" / "))}</p>
       ${v.publisher ? `<p class="muted">発売元：${escapeHtml(v.publisher)}</p>` : ""}
       ${v.released ? `<p class="muted">発売：${escapeHtml(v.released)}</p>` : ""}
       ${v.developer ? `<p class="muted">開発：${escapeHtml(v.developer)}</p>` : ""}
       ${v.voiceProvider ? `<p class="muted">声：${escapeHtml(v.voiceProvider)}</p>` : ""}
       ${v.summary ? `<p>${escapeHtml(v.summary)}</p>` : ""}
       ${linkHtml}
-      ${renderSources(v)}
     `
 
     const pMap = byId(producers)

@@ -10,12 +10,13 @@ function setIcon() {
 
 function applyTheme(t){
   root.setAttribute("data-theme", t)
-  localStorage.setItem(key, t)
+  try { localStorage.setItem(key, t) } catch {}
   setIcon()
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  const saved = localStorage.getItem(key) || "light"
+  let saved = "light"
+  try { saved = localStorage.getItem(key) || saved } catch {}
   root.setAttribute("data-theme", saved)
   setIcon()
 })

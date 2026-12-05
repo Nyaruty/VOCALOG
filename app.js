@@ -7,11 +7,46 @@ export function norm(s){ return String(s||"").normalize("NFKC").toLowerCase().re
 export function qs(id){ return document.getElementById(id) }
 export function getParam(name){ return new URLSearchParams(location.search).get(name) }
 
-export async function loadJson(path){
-  const r = await fetch(path)
-  if(!r.ok) throw new Error(`${path} ${r.status}`)
-  const data = await r.json()
-  return path.endsWith("/songs.json") ? data.filter(s => s.publicationStatus === "published") : path.endsWith("/vocals.json") ? data.filter(v => v.voiceSystems.some(s => s.type === "song")) : data
+let fallbackPromise
+
+function fallbackData() {
+  if (globalThis.vocalogFallbackData) return Promise.resolve(globalThis.vocalogFallbackData)
+  if (!fallbackPromise) {
+    fallbackPromise = new Promise((resolve, reject) => {
+      const script = document.createElement("script")
+      script.src = "./assets/catalog-data.js"
+      script.onload = () => resolve(globalThis.vocalogFallbackData)
+      script.onerror = () => reject(new Error("同梱データを読み込めません"))
+      document.head.append(script)
+    }).catch(error => {
+      fallbackPromise = undefined
+      throw error
+    })
+  }
+  return fallbackPromise
+}
+
+export async function loadJson(path) {
+  const key = path.split("/").at(-1).replace(/\.json$/, "")
+  let data = globalThis.vocalogFallbackData?.[key]
+  if (data === undefined) {
+    try {
+      const response = await fetch(path)
+      if (!response.ok) throw new Error(path + " " + response.status)
+      data = await response.json()
+      const valid = key === "config"
+        ? Array.isArray(data?.genres) && Array.isArray(data?.recommendTags)
+        : Array.isArray(data) && (key !== "songs" || data.every(song => typeof song?.publicationStatus === "string"))
+          && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems)))
+      if (!valid) throw new Error("データ形式が異なります")
+    } catch {
+      data = (await fallbackData())?.[key]
+    }
+  }
+  if (data === undefined) throw new Error(path + " のデータがありません")
+  if (key === "songs") return data.filter(song => song.publicationStatus === "published")
+  if (key === "vocals") return data.filter(vocal => vocal.voiceSystems.some(system => system.type === "song"))
+  return data
 }
 
 export function headerHtml(active){

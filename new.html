@@ -7,7 +7,8 @@
 
   <script>
     (function() {
-      const saved = localStorage.getItem("vocalog-theme") || "light";
+      let saved = "light";
+      try { saved = localStorage.getItem("vocalog-theme") || saved; } catch {}
       document.documentElement.setAttribute("data-theme", saved);
     })();
   </script>
@@ -46,6 +47,6 @@
   </main>
 
   <script src="./theme.js"></script>
-  <script type="module" src="./new.js"></script>
+  <script src="./page-loader.js" data-page="new" defer></script>
 </body>
 </html>
