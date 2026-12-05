@@ -213,7 +213,8 @@
       "youtubeMusic": null
     },
     "genres": [
-      "ポップス"
+    "ポップス",
+    "恋愛"
     ],
     "recommendTags": [
       "初心者向け",
@@ -223,8 +224,7 @@
     "tags": [
       "初音ミク",
       "VOCALOID",
-      "ポップス",
-      "恋愛"
+    "ポップス"
     ],
     "aliases": [],
     "recommended": true,
