@@ -1,3 +1,4 @@
+import { systems, searchWords, reportError } from "./catalog.js"
 import { escapeHtml, norm, qs, loadJson, headerHtml } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("vocals")
@@ -17,7 +18,7 @@ function render(items){
         ${escapeHtml(v.name)}
         ${v.nameKana ? `<span class="reading">(${escapeHtml(v.nameKana)})</span>` : ""}
       </h2>
-      <p class="muted">${escapeHtml(v.engine||"")}</p>
+      <p class="muted">${escapeHtml(systems(v))}</p>
     </a>
   `).join("")
 }
@@ -26,7 +27,7 @@ function filter(){
   const word = norm(q.value.trim())
   const items = vocals
     .filter(v=>{
-      const target = norm([v.name,v.nameKana,v.engine,v.summary].map(safe).join(" "))
+      const target = norm([...searchWords(v),systems(v),v.summary].map(safe).join(" "))
       return word ? target.includes(word) : true
     })
     .sort((a,b)=> safe(a.nameKana||a.name).localeCompare(safe(b.nameKana||b.name),"ja"))
@@ -39,5 +40,5 @@ async function main(){
   filter()
 }
 
-main()
+main().catch(reportError)
 q.addEventListener("input", filter)

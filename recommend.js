@@ -1,3 +1,4 @@
+import { songCard, reportError } from "./catalog.js"
 import { escapeHtml, qs, loadJson, headerHtml } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("recommend")
@@ -8,52 +9,13 @@ const tagListEl = qs("tagList")
 const tagHint = qs("tagHint")
 
 let songs = []
+let featureTags = []
 let producers = new Map()
 let vocals = new Map()
 
 const safe = (v)=> v == null ? "" : String(v)
 
-function buildVocalNameToId(vocalsMap){
-  const m = new Map()
-  for(const [id, v] of vocalsMap.entries()){
-    if(v && v.name) m.set(v.name, id)
-  }
-  return m
-}
-function resolveVocalIds(song, vocalsMap){
-  if(song && Array.isArray(song.vocalIds) && song.vocalIds.length) return song.vocalIds
-  const nameToId = resolveVocalIds._nameToId || (resolveVocalIds._nameToId = buildVocalNameToId(vocalsMap))
-  const ids = []
-  for(const t of (song.tags || [])){
-    const id = nameToId.get(t)
-    if(id && !ids.includes(id)) ids.push(id)
-  }
-  if(ids.length) return ids
-  return song.vocalId ? [song.vocalId] : []
-}
-function vocalNames(song, vocalsMap){
-  return resolveVocalIds(song, vocalsMap)
-    .map(id => vocalsMap.get(id))
-    .filter(Boolean)
-    .map(v => v.name)
-    .join("・")
-}
-
-
-function card(s){
-  const pObj = producers.get(s.producerId) || {}
-  return `
-    <a class="card cardLink" href="./song.html?id=${encodeURIComponent(s.id)}">
-      <h2 class="title">
-        ${escapeHtml(s.title)}
-        ${s.titleKana ? `<span class="reading">(${escapeHtml(s.titleKana)})</span>` : ""}
-      </h2>
-      <p class="muted">${escapeHtml(pObj.name||"不明")} / ${escapeHtml(vocalNames(s, vocals)||"不明")}</p>
-      ${s.released ? `<p class="muted dateLabel">公開：${escapeHtml(s.released)}</p>` : ""}
-      ${s.summary ? `<p class="muted">${escapeHtml(s.summary)}</p>` : ""}
-    </a>
-  `
-}
+function card(s){ return songCard(s, producers, vocals) }
 
 function pickCurrentWeek(){
   const weeks = Array.from(new Set(songs.map(s=>s.addedWeek).filter(Boolean)))
@@ -68,11 +30,7 @@ function sortByReleasedDesc(items){
 }
 
 function buildRecTagOptions(){
-  const set = new Set()
-  for(const s of songs){
-    for(const t of (s.recommendTags || [])) set.add(t)
-  }
-  const tags = Array.from(set).sort((a,b)=>a.localeCompare(b,"ja"))
+  const tags = featureTags
   
   recTagSel.innerHTML =
     `<option value="" disabled selected hidden>タグを選択</option>` +
@@ -91,7 +49,7 @@ function buildRecTagOptions(){
 function renderWeeklyPicks(){
   const wk = pickCurrentWeek()
   const weekSongs = songs.filter(s=> (s.addedWeek||"") === wk)
-  const picks = weekSongs.filter(s=>s.isWeeklyPromoted)
+  const picks = weekSongs.filter(s=>s.recommended && s.isWeeklyPromoted)
   weeklyPicksEl.innerHTML = picks.length ? picks.map(card).join("") : `<p class="muted">まだ選ばれていません</p>`
 }
 
@@ -101,7 +59,7 @@ function renderTag(tag){
     tagListEl.innerHTML = `<p class="muted">上の「タグを選択」からおすすめタグを選んでね</p>`
     return
   }
-  const items = songs.filter(s=> (s.recommendTags||[]).includes(tag))
+  const items = songs.filter(s=> s.recommended && (s.recommendTags||[]).includes(tag))
   const sortedItems = sortByReleasedDesc(items)
   
   tagHint.textContent = `「${tag}」おすすめ（${items.length}曲）`
@@ -109,11 +67,13 @@ function renderTag(tag){
 }
 
 async function main(){
-  const [sData,pData,vData] = await Promise.all([
+  const [sData,pData,vData,config] = await Promise.all([
     loadJson("./data/songs.json"),
     loadJson("./data/producers.json"),
-    loadJson("./data/vocals.json")
+    loadJson("./data/vocals.json"),
+    loadJson("./data/config.json")
   ])
+  featureTags = config.recommendTags
   songs = sData
   producers = new Map(pData.map(p=>[p.id,p]))
   vocals = new Map(vData.map(v=>[v.id,v]))
@@ -122,5 +82,5 @@ async function main(){
   buildRecTagOptions()
 }
 
-main()
+main().catch(reportError)
 recTagSel.addEventListener("change", ()=> renderTag(recTagSel.value))

@@ -354,3 +354,8 @@ html {
 [data-theme="dark"] ::-webkit-scrollbar-thumb {
   background: #2f3540;
 }
+
+.songMedia iframe { display:block; width:100%; aspect-ratio:16/9; height:auto; margin-top:12px; }
+.songFallback { width:100%; height:auto; margin-top:12px; }
+.sourceDetails { margin-top:12px; overflow-wrap:anywhere; }
+.row { flex-wrap:wrap; }

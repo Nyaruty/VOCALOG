@@ -1,3 +1,4 @@
+import { lookup, names, related, byId, renderSources } from "./catalog.js"
 import { escapeHtml, getParam, loadJson, headerHtml } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("vocals")
@@ -20,7 +21,7 @@ async function main(){
     ])
 
     const id = getParam("id")
-    const v = vocals.find(x=>x.id === id)
+    const v = lookup(vocals,id)
     if(!v){ content.innerHTML = `<p>見つからなかった</p>`; return }
 
     document.title = `${v.name} - VOCALOG`
@@ -38,21 +39,20 @@ async function main(){
         ${escapeHtml(v.name)}
         ${v.nameKana ? `<span class="reading">(${escapeHtml(v.nameKana)})</span>` : ""}
       </h2>
-      ${v.engine ? `<p class="muted">エンジン：${escapeHtml(v.engine)}</p>` : ""}
+      ${v.voiceSystems.map(x=>`<p class="muted">${x.type==="song"?"歌声":"読み上げ"}：${escapeHtml(x.name)}</p>`).join("")}
+      ${v.birthday ? `<p class="muted">誕生日：${escapeHtml(v.birthday)}</p>` : ""}
+      ${v.publisher ? `<p class="muted">発売元：${escapeHtml(v.publisher)}</p>` : ""}
       ${v.released ? `<p class="muted">発売：${escapeHtml(v.released)}</p>` : ""}
       ${v.developer ? `<p class="muted">開発：${escapeHtml(v.developer)}</p>` : ""}
       ${v.voiceProvider ? `<p class="muted">声：${escapeHtml(v.voiceProvider)}</p>` : ""}
       ${v.summary ? `<p>${escapeHtml(v.summary)}</p>` : ""}
       ${linkHtml}
+      ${renderSources(v)}
     `
 
-    const pMap = new Map(producers.map(p=>[p.id, p.name]))
+    const pMap = byId(producers)
 
-    const allSongs = songs.filter(s=>{
-      if(s.vocalIds?.length) return s.vocalIds.includes(v.id)
-      if(s.vocalId) return s.vocalId === v.id
-      return (s.tags || []).includes(v.name)
-    })
+    const allSongs = songs.filter(s=>s.vocalIds.includes(v.id))
 
     const repSongs = allSongs.filter(s=>s.isRepresentative === true)
     const repItems = (repSongs.length ? repSongs : allSongs)
@@ -74,7 +74,7 @@ async function main(){
           <h3 class="title">
             ${escapeHtml(s.title)}
           </h3>
-          <p class="muted">${escapeHtml(pMap.get(s.producerId) || "不明")}</p>
+          <p class="muted">${escapeHtml(names(related(s.producerIds,pMap)) || "不明")}</p>
           ${s.released ? `<p class="muted dateLabel">公開：${escapeHtml(s.released)}</p>` : ""}
           ${s.summary ? `<p class="muted">${escapeHtml(s.summary)}</p>` : ""}
         </a>
@@ -126,7 +126,7 @@ async function main(){
             <h3 class="title">
               ${escapeHtml(s.title)}
             </h3>
-            <p class="muted">${escapeHtml(pMap.get(s.producerId) || "不明")}</p>
+            <p class="muted">${escapeHtml(names(related(s.producerIds,pMap)) || "不明")}</p>
             ${s.released ? `<p class="muted dateLabel">公開：${escapeHtml(s.released)}</p>` : ""}
             ${s.summary ? `<p class="muted">${escapeHtml(s.summary)}</p>` : ""}
           </a>

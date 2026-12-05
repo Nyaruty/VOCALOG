@@ -19,16 +19,18 @@
 
   <main class="wrap">
     <div class="card">
-      <input id="q" class="input" placeholder="曲名 / ボカロP / ボカロ / タグで検索" />
+      <input id="q" aria-label="楽曲を検索" class="input" placeholder="曲名 / ボカロP / ボカロ / タグで検索" />
       <div class="row" style="margin-top:10px;">
-        <select id="sort">
+        <select id="sort" aria-label="並べ替え">
   <option value="new">新しい順</option>
   <option value="old">古い順</option>
   <option value="kana">かな順</option>
 </select>
-        <select id="tag">
+        <select id="tag" aria-label="タグ">
           <option value="">タグで絞り込み</option>
         </select>
+        <select id="genre" aria-label="ジャンル"><option value="">ジャンルを選ぶ</option></select>
+        <select id="feature" aria-label="曲の特徴"><option value="">曲の特徴を選ぶ</option></select>
       </div>
       <p class="muted" id="count"></p>
     </div>

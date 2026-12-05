@@ -1,3 +1,4 @@
+import { ja, searchWords, reportError } from "./catalog.js"
 import { escapeHtml, norm, qs, loadJson, headerHtml } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("producers")
@@ -5,6 +6,7 @@ document.getElementById("header").innerHTML = headerHtml("producers")
 const q = qs("q")
 const list = qs("list")
 const count = qs("count")
+const sort = qs("sort")
 
 let producers = []
 const safe = (v)=> v==null ? "" : String(v)
@@ -26,10 +28,15 @@ function filter(){
   const word = norm(q.value.trim())
   const items = producers
     .filter(p=>{
-      const target = norm([p.name,p.nameKana,...(p.aliases||[]),p.summary].map(safe).join(" "))
+      const target = norm([...searchWords(p),p.summary].map(safe).join(" "))
       return word ? target.includes(word) : true
     })
-    .sort((a,b)=> safe(a.nameKana||a.name).localeCompare(safe(b.nameKana||b.name),"ja"))
+    .sort((a,b) => {
+      const kana = ja(a.nameKana || a.name,b.nameKana || b.name)
+      if (sort.value === "kana") return kana
+      if (!a.debuted || !b.debuted) return Number(!a.debuted) - Number(!b.debuted) || kana
+      return (sort.value === "new" ? b.debuted.localeCompare(a.debuted) : a.debuted.localeCompare(b.debuted)) || kana
+    })
 
   render(items)
 }
@@ -39,5 +46,7 @@ async function main(){
   filter()
 }
 
-main()
+main().catch(reportError)
 q.addEventListener("input", filter)
+
+sort.addEventListener("change",filter)

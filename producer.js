@@ -1,3 +1,4 @@
+import { lookup, link, renderSources } from "./catalog.js"
 import { escapeHtml, getParam, loadJson, headerHtml } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("producers")
@@ -16,9 +17,6 @@ function getVocalText(song, vMap) {
       .map(id => vMap.get(id))
       .filter(Boolean)
       .join(" / ")
-  }
-  if (song.vocalId) {
-    return vMap.get(song.vocalId) || "不明"
   }
   return "不明"
 }
@@ -43,7 +41,7 @@ async function main() {
     ])
 
     const id = getParam("id")
-    const p = producers.find(x => x.id === id)
+    const p = lookup(producers,id)
     if (!p) {
       content.innerHTML = `<p>見つからなかった</p>`
       return
@@ -54,6 +52,7 @@ async function main() {
     const links = p.links || {}
     const linkHtml = `
       <div class="links">
+        ${link(links.official,"公式サイト")} ${link(links.wikipedia,"Wikipedia")}
         ${links.youtube ? `<a class="link" target="_blank" rel="noopener" href="${links.youtube}">YouTube</a>` : ""}
         ${links.niconico ? `<a class="link" target="_blank" rel="noopener" href="${links.niconico}">ニコニコ</a>` : ""}
         ${links.spotify ? `<a class="link" target="_blank" rel="noopener" href="${links.spotify}">Spotify</a>` : ""}
@@ -68,21 +67,22 @@ async function main() {
         ${escapeHtml(p.name)}
         ${p.nameKana ? `<span class="reading">(${escapeHtml(p.nameKana)})</span>` : ""}
       </h2>
-      ${p.activeYears ? `<p class="muted">活動：${escapeHtml(p.activeYears)}</p>` : ""}
+      ${p.debuted ? `<p class="muted">活動開始：${escapeHtml(p.debuted)}</p>` : ""}
       ${p.aliases?.length ? `<p class="muted">別名：${p.aliases.map(escapeHtml).join(" / ")}</p>` : ""}
       ${p.summary ? `<p>${escapeHtml(p.summary)}</p>` : ""}
       ${linkHtml}
+      ${renderSources(p)}
     `
 
     const vMap = new Map(vocals.map(v => [v.id, v.name]))
-    const allSongs = songs.filter(s => s.producerId === p.id)
+    const allSongs = songs.filter(s => s.producerIds.includes(p.id))
 
-    const repSongs = allSongs.filter(s => s.isRepresentative === true)
+    const repSongs = allSongs.filter(s => p.featuredSongIds.includes(s.id))
     const repItems = (repSongs.length ? repSongs : allSongs)
       .slice()
       .sort((a, b) => {
-        const ao = a.representativeOrder ?? 9999
-        const bo = b.representativeOrder ?? 9999
+        const ao = p.featuredSongIds.indexOf(a.id)
+        const bo = p.featuredSongIds.indexOf(b.id)
         if (repSongs.length && ao !== bo) return ao - bo
 
         const ar = a.released || ""

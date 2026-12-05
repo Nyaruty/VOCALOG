@@ -3,14 +3,15 @@ export function escapeHtml(str){
     "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
   }[m]))
 }
-export function norm(s){ return String(s||"").toLowerCase() }
+export function norm(s){ return String(s||"").normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0)-96)) }
 export function qs(id){ return document.getElementById(id) }
 export function getParam(name){ return new URLSearchParams(location.search).get(name) }
 
 export async function loadJson(path){
   const r = await fetch(path)
   if(!r.ok) throw new Error(`${path} ${r.status}`)
-  return r.json()
+  const data = await r.json()
+  return path.endsWith("/songs.json") ? data.filter(s => s.publicationStatus === "published") : path.endsWith("/vocals.json") ? data.filter(v => v.voiceSystems.some(s => s.type === "song")) : data
 }
 
 export function headerHtml(active){
@@ -23,7 +24,7 @@ export function headerHtml(active){
           <h1 class="logo">VOCALOG</h1>
           <span class="sub">ボカロを探す辞典</span>
         </a>
-        <button id="themeToggle" class="btn">🌙</button>
+        <button id="themeToggle" class="btn" aria-label="配色切り替え">🌙</button>
       </div>
       <nav class="nav">
         <a ${a("songs")} href="./index.html">曲</a>
