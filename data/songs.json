@@ -11,7 +11,7 @@
       "kafu"
     ],
     "released": "2021-07-22",
-    "summary": "静かに始まり、切実な歌声が広がるバラードです。",
+    "summary": "静かに始まり、切実な歌声が広がるバラード",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=_3oqwklUSQ4",
       "niconico": null,
@@ -36,58 +36,13 @@
     "aliases": [],
     "recommended": true,
     "duration": null,
-    "versions": [
-      {
-        "id": "remake",
-        "title": "Remake ver.",
-        "released": "2022-07-22",
-        "duration": null,
-        "links": {
-          "youtube": "https://www.youtube.com/watch?v=m7jJGUWxAU4",
-          "niconico": null,
-          "lyrics": null
-        },
-        "sources": [
-          {
-            "url": "https://www.youtube.com/watch?v=m7jJGUWxAU4",
-            "fields": [
-              "title",
-              "released",
-              "links.youtube"
-            ],
-            "checkedAt": "2026-12-06"
-          }
-        ]
-      }
-    ],
     "publicationStatus": "published",
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://linkco.re/2PCCmyPA?lang=ja",
-        "fields": [
-          "released",
-          "title",
-          "producerIds",
-          "vocalIds",
-          "lyrics"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=_3oqwklUSQ4",
-        "fields": [
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ],
+    "updatedAt": "2026-12-07",
     "videoCandidates": {
       "youtube": "https://www.youtube.com/watch?v=91R2hdV_-aQ",
       "niconico": "https://www.nicovideo.jp/watch/sm39067316"
@@ -105,7 +60,7 @@
       "hatsuneMiku"
     ],
     "released": "2011-09-17",
-    "summary": "和風の旋律が勢いよく駆け抜けるロックです。",
+    "summary": "和風の旋律が勢いよく駆け抜けるロック",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=shs0rAiwsGQ",
       "niconico": "https://www.nicovideo.jp/watch/sm15630734",
@@ -134,35 +89,13 @@
     ],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://originalnews.nico/435022",
-        "fields": [
-          "released",
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.niconico"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=shs0rAiwsGQ",
-        "fields": [
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "hibana",
@@ -176,7 +109,7 @@
       "hatsuneMiku"
     ],
     "released": "2017-08-04",
-    "summary": "鋭いギターと畳みかける歌声が疾走するロックです。",
+    "summary": "鋭いギターと畳みかける歌声が疾走するロック",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=hxSg2Ioz3LM",
       "niconico": "https://www.nicovideo.jp/watch/sm31685272",
@@ -200,28 +133,13 @@
     "aliases": [],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=hxSg2Ioz3LM",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube",
-          "released"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ],
+    "updatedAt": "2026-12-07",
     "videoCandidates": {
       "youtube": "https://www.youtube.com/watch?v=hxSg2Ioz3LM",
       "niconico": "https://www.nicovideo.jp/watch/sm31685272"
@@ -241,7 +159,7 @@
       "hatsuneMiku"
     ],
     "released": "2012-01-18",
-    "summary": "きらめく電子音と初音ミクの伸びやかな歌声が重なるエレクトロポップです。",
+    "summary": "きらめく電子音と初音ミクの伸びやかな歌声が重なるエレクトロポップ",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=PqJNc9KVIZE",
       "niconico": null,
@@ -265,40 +183,13 @@
     "aliases": [],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.toysfactory.co.jp/sp/artist/livetune/disco/896",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://barks.jp/news/668859/",
-        "fields": [
-          "released"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://music.apple.com/us/album/tell-your-world-feat-hatsune-miku-single/491291344",
-        "fields": [
-          "links.appleMusic"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ],
+    "updatedAt": "2026-12-07",
     "videoCandidates": {
       "youtube": "https://www.youtube.com/watch?v=PqJNc9KVIZE",
       "niconico": null
@@ -316,7 +207,7 @@
       "hatsuneMiku"
     ],
     "released": "2007-12-07",
-    "summary": "初音ミクの明るい歌声に爽やかなバンドサウンドが重なるポップスです。",
+    "summary": "初音ミクの明るい歌声に爽やかなバンドサウンドが重なるポップス",
     "links": {
       "youtube": null,
       "niconico": "https://www.nicovideo.jp/watch/sm1715919",
@@ -342,35 +233,13 @@
     "aliases": [],
     "recommended": true,
     "duration": 256,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://origin.originalnews.nico/476953",
-        "fields": [
-          "released",
-          "title",
-          "vocalIds",
-          "links.niconico"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.nicochart.jp/watch/sm1715919",
-        "fields": [
-          "duration",
-          "producerIds"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "roki",
@@ -384,7 +253,7 @@
       "kagamineRin"
     ],
     "released": "2018-02-27",
-    "summary": "鏡音リンとみきとPの掛け合いが弾むギターロックです。",
+    "summary": "鏡音リンとみきとPの掛け合いが弾むギターロック",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=Xg-qfsKN2_E",
       "niconico": "https://www.nicovideo.jp/watch/sm32798041",
@@ -410,34 +279,13 @@
     ],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://mikitop.com/news/page/7/",
-        "fields": [
-          "released",
-          "title",
-          "producerIds",
-          "links"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=Xg-qfsKN2_E",
-        "fields": [
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sunanowakusei",
@@ -450,39 +298,37 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": "ハチによるロック楽曲。",
+    "released": "2017-07-21",
+    "summary": "淡々としたビートに初音ミクの細かい言葉運びが重なるヒップホップ",
     "links": {
-      "youtube": null,
-      "niconico": null,
+      "youtube": "https://www.youtube.com/watch?v=AS4q9yaWJkI",
+      "niconico": "https://www.nicovideo.jp/watch/sm31606995",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
     "genres": [
-      "ロック"
+      "ヒップホップ"
     ],
-    "recommendTags": [],
+    "recommendTags": [
+      "かっこいい"
+    ],
     "tags": [
       "初音ミク",
       "VOCALOID",
       "ロック"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": [],
-    "legacyReleaseCandidate": "2017-07-21"
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "donuthole",
@@ -495,11 +341,11 @@
     "vocalIds": [
       "gumi"
     ],
-    "released": null,
-    "summary": "ハチによるロック楽曲。",
+    "released": "2013-10-28",
+    "summary": "切れ味のあるギターとGUMIの歌声が一気に駆け抜けるロック",
     "links": {
-      "youtube": null,
-      "niconico": null,
+      "youtube": "https://www.youtube.com/watch?v=qnX2CdOBcDI",
+      "niconico": "https://www.nicovideo.jp/watch/sm22138447",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -508,26 +354,25 @@
     "genres": [
       "ロック"
     ],
-    "recommendTags": [],
+    "recommendTags": [
+      "疾走感",
+      "中毒性"
+    ],
     "tags": [
       "GUMI",
       "VOCALOID",
       "ロック"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": [],
-    "legacyReleaseCandidate": "2013-10-28"
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "matryoshka",
@@ -542,7 +387,7 @@
       "gumi"
     ],
     "released": "2010-08-19",
-    "summary": "初音ミクとGUMIの掛け合いが跳ねる、せわしないロックです。",
+    "summary": "初音ミクとGUMIの掛け合いが跳ねる、せわしないロック",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=HOz-9FzIDf0",
       "niconico": null,
@@ -570,35 +415,13 @@
     ],
     "recommended": true,
     "duration": 200,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=HOz-9FzIDf0",
-        "fields": [
-          "released",
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.youtube.com/channel/UCUCeZaZeJbEYAAzvMgrKOPQ",
-        "fields": [
-          "duration"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "noushouSakuretsuGirl",
@@ -615,7 +438,7 @@
       "gumi"
     ],
     "released": "2012-10-19",
-    "summary": "ジャズピアノを交えたロックに二人の早口の掛け合いが重なります。",
+    "summary": "ジャズピアノを交えたロックに二人の早口の掛け合いが重なります",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=Ey_NHZNYTeE",
       "niconico": "https://www.nicovideo.jp/watch/sm19133907",
@@ -640,58 +463,13 @@
     "aliases": [],
     "recommended": true,
     "duration": null,
-    "versions": [
-      {
-        "id": "arrangement2015",
-        "title": "2015 ver.",
-        "released": "2015-11-17",
-        "duration": null,
-        "links": {
-          "youtube": "https://www.youtube.com/watch?v=vOt2u7WcV9A",
-          "niconico": null,
-          "lyrics": null
-        },
-        "sources": [
-          {
-            "url": "https://www.youtube.com/watch?v=vOt2u7WcV9A",
-            "fields": [
-              "title",
-              "released",
-              "links.youtube"
-            ],
-            "checkedAt": "2026-12-06"
-          }
-        ]
-      }
-    ],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=Ey_NHZNYTeE",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://originalnews.nico/473990",
-        "fields": [
-          "released",
-          "links.niconico"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "amanojaku",
@@ -704,11 +482,11 @@
     "vocalIds": [
       "gumi"
     ],
-    "released": null,
-    "summary": "164によるロック楽曲。",
+    "released": "2011-05-28",
+    "summary": "GUMIのまっすぐな歌声を力強いギターが押し出すロック",
     "links": {
-      "youtube": null,
-      "niconico": null,
+      "youtube": "https://www.youtube.com/watch?v=2-zPY0vrpjQ",
+      "niconico": "https://www.nicovideo.jp/watch/sm14583646",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -717,26 +495,25 @@
     "genres": [
       "ロック"
     ],
-    "recommendTags": [],
+    "recommendTags": [
+      "切ない",
+      "疾走感"
+    ],
     "tags": [
       "GUMI",
       "VOCALOID",
       "ロック"
     ],
     "aliases": [],
-    "recommended": false,
-    "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "recommended": true,
+    "duration": 191,
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": [],
-    "legacyReleaseCandidate": "2011-05-06"
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "rokuchounentoichiyamonogatari",
@@ -749,39 +526,39 @@
     "vocalIds": [
       "ia"
     ],
-    "released": null,
-    "summary": "kemuによるロック楽曲。",
+    "released": "2012-04-11",
+    "summary": "和風の旋律にIAの高音が重なり、勢いよく展開するロック",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm17520775",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
     "genres": [
-      "ロック"
+      "ロック",
+      "和風"
     ],
-    "recommendTags": [],
+    "recommendTags": [
+      "疾走感",
+      "切ない"
+    ],
     "tags": [
       "IA",
       "VOCALOID",
       "ロック"
     ],
     "aliases": [],
-    "recommended": false,
-    "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "recommended": true,
+    "duration": 220,
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": [],
-    "legacyReleaseCandidate": "2012-04-11"
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kageroudays",
@@ -795,7 +572,7 @@
       "hatsuneMiku"
     ],
     "released": null,
-    "summary": "じんによるロック楽曲。",
+    "summary": "じんによるロック楽曲",
     "links": {
       "youtube": null,
       "niconico": null,
@@ -816,16 +593,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": [],
+    "updatedAt": "2026-12-07",
     "legacyReleaseCandidate": "2011-09-30"
   },
   {
@@ -839,11 +613,11 @@
     "vocalIds": [
       "ia"
     ],
-    "released": null,
-    "summary": "Orangestarによるロック楽曲。",
+    "released": "2014-08-19",
+    "summary": "IAの伸びる高音が細やかなビートに乗って駆け抜けるロック",
     "links": {
-      "youtube": null,
-      "niconico": null,
+      "youtube": "https://www.youtube.com/watch?v=JCtCEpxYWcE",
+      "niconico": "https://www.nicovideo.jp/watch/sm24276234",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -852,26 +626,25 @@
     "genres": [
       "ロック"
     ],
-    "recommendTags": [],
+    "recommendTags": [
+      "疾走感",
+      "エモい"
+    ],
     "tags": [
       "IA",
       "VOCALOID",
       "ロック"
     ],
     "aliases": [],
-    "recommended": false,
-    "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "recommended": true,
+    "duration": 176,
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": [],
-    "legacyReleaseCandidate": "2014-01-31"
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "charles",
@@ -884,11 +657,11 @@
     "vocalIds": [
       "flower"
     ],
-    "released": null,
-    "summary": "バルーンによるロック楽曲。",
+    "released": "2016-10-12",
+    "summary": "バルーンによるロック楽曲",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm29822304",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -905,17 +678,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "duration": 228,
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": [],
+    "updatedAt": "2026-12-07",
     "legacyReleaseCandidate": "2016-10-12"
   },
   {
@@ -929,10 +699,10 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": "カンザキイオリによるロック楽曲。",
+    "released": "2017-08-06",
+    "summary": "初音ミクの切実な歌声がバンドの響きとともに高まるロック",
     "links": {
-      "youtube": null,
+      "youtube": "https://www.youtube.com/watch?v=0HYm60Mjm0k",
       "niconico": null,
       "lyrics": null,
       "spotify": null,
@@ -942,26 +712,25 @@
     "genres": [
       "ロック"
     ],
-    "recommendTags": [],
+    "recommendTags": [
+      "切ない",
+      "エモい"
+    ],
     "tags": [
       "初音ミク",
       "VOCALOID",
       "ロック"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": [],
-    "legacyReleaseCandidate": "2017-08-06"
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "king",
@@ -977,7 +746,7 @@
       "gumi"
     ],
     "released": null,
-    "summary": "Kanariaによるロック楽曲。",
+    "summary": "Kanariaによるロック楽曲",
     "links": {
       "youtube": null,
       "niconico": null,
@@ -998,16 +767,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": [],
+    "updatedAt": "2026-12-07",
     "legacyReleaseCandidate": "2020-08-02"
   },
   {
@@ -1022,7 +788,7 @@
       "kagamineLen"
     ],
     "released": null,
-    "summary": "すりぃによるロック楽曲。",
+    "summary": "すりぃによるロック楽曲",
     "links": {
       "youtube": null,
       "niconico": null,
@@ -1043,16 +809,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": [],
+    "updatedAt": "2026-12-07",
     "legacyReleaseCandidate": "2018-09-07"
   },
   {
@@ -1070,7 +833,7 @@
       "flower"
     ],
     "released": "2020-02-07",
-    "summary": "flowerの張りのある歌声が跳ねる、不穏なポップスです。",
+    "summary": "flowerの張りのある歌声が跳ねる、不穏なポップス",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=p9FJXfGHtDA",
       "niconico": null,
@@ -1094,34 +857,13 @@
     ],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=p9FJXfGHtDA",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=nUUky25ctoU",
-        "fields": [
-          "released"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "venom",
@@ -1156,16 +898,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "gubbaisengen",
@@ -1174,41 +913,42 @@
       "gubbaisengenFlowerChinozo"
     ],
     "title": "グッバイ宣言",
-    "titleKana": null,
+    "titleKana": "ぐっばいせんげん",
     "producerIds": [
       "chinozo"
     ],
     "vocalIds": [
       "flower"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2020-04-13",
+    "summary": "flowerの歯切れのよい歌声と軽快なギターが弾むロック",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm36668789",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "ロック"
+    ],
+    "recommendTags": [
+      "中毒性"
+    ],
     "tags": [
       "flower"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "phony",
@@ -1225,34 +965,36 @@
     "vocalIds": [
       "kafu"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2021-06-05",
+    "summary": "跳ねる電子音と可不の細やかな歌い回しが交差するエレクトロポップ",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm38833751",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "エレクトロポップ"
+    ],
+    "recommendTags": [
+      "中毒性",
+      "かっこいい"
+    ],
     "tags": [
       "可不"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kamiPpoiNa",
@@ -1262,41 +1004,42 @@
       "kamippoina"
     ],
     "title": "神っぽいな",
-    "titleKana": null,
+    "titleKana": "かみっぽいな",
     "producerIds": [
       "pinocchiop"
     ],
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2021-09-17",
+    "summary": "細かく刻むビートに初音ミクの早口が乗るエレクトロポップ",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm39334235",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "エレクトロポップ"
+    ],
+    "recommendTags": [
+      "中毒性"
+    ],
     "tags": [
       "初音ミク"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "syouzyorei",
@@ -1305,41 +1048,42 @@
       "syouzyoreiHatunemikuMikitop"
     ],
     "title": "少女レイ",
-    "titleKana": null,
+    "titleKana": "しょうじょれい",
     "producerIds": [
       "mikitoP"
     ],
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2018-07-18",
+    "summary": "涼しげなギターと初音ミクの澄んだ歌声が重なる切ないポップス",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm33546451",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "ポップス"
+    ],
+    "recommendTags": [
+      "切ない"
+    ],
     "tags": [
       "初音ミク"
     ],
     "aliases": [],
-    "recommended": false,
-    "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "recommended": true,
+    "duration": 289,
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "yobanashiDeceive",
@@ -1374,16 +1118,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "rosinyuukai",
@@ -1417,16 +1158,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "migikataNoChou",
@@ -1441,11 +1179,11 @@
     "vocalIds": [
       "kagamineLen"
     ],
-    "released": null,
+    "released": "2009-05-03",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm6928368",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -1458,17 +1196,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 264,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "karakuripiero",
@@ -1484,11 +1219,11 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
+    "released": "2011-07-15",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm15022913",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -1501,17 +1236,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 294,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "torinokosityi",
@@ -1545,16 +1277,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "renaisaiban",
@@ -1570,11 +1299,11 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
+    "released": "2014-06-10",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm23750267",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -1587,17 +1316,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 221,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sinpakusuu0822",
@@ -1631,16 +1357,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "justbefriends",
@@ -1674,16 +1397,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "warudoizumain",
@@ -1717,16 +1437,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "burakkurokkusyuta",
@@ -1760,16 +1477,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sinkaisyouzyo",
@@ -1803,16 +1517,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "calc",
@@ -1846,16 +1557,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "glow",
@@ -1889,16 +1597,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "harohawayu",
@@ -1932,16 +1637,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "mozaikuroru",
@@ -1975,16 +1677,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "mousoukansyoudaisyourenmei",
@@ -1993,41 +1692,42 @@
       "mousoukansyoudaisyourenmeiHatunemikuDeco27"
     ],
     "title": "妄想感傷代償連盟",
-    "titleKana": null,
+    "titleKana": "もうそうかんしょうだいしょうれんめい",
     "producerIds": [
       "deco27"
     ],
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2016-11-18",
+    "summary": "細かなリズムに初音ミクの切ないメロディが重なるポップス",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm30067009",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "ポップス"
+    ],
+    "recommendTags": [
+      "切ない"
+    ],
     "tags": [
       "初音ミク"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "gosutoruru",
@@ -2043,34 +1743,36 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2016-01-08",
+    "summary": "力強いギターに初音ミクの張りのある高音が乗るロック",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm27965309",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "ロック"
+    ],
+    "recommendTags": [
+      "疾走感",
+      "かっこいい"
+    ],
     "tags": [
       "初音ミク"
     ],
     "aliases": [],
-    "recommended": false,
-    "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "recommended": true,
+    "duration": 206,
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "nisokuhokou",
@@ -2104,16 +1806,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "aikotoba",
@@ -2147,16 +1846,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "yowamusimonburan",
@@ -2190,16 +1886,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "anhappirihurein",
@@ -2233,16 +1926,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "uwaomoterabazu",
@@ -2276,16 +1966,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "roringaru",
@@ -2319,16 +2006,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "merankorikku",
@@ -2362,16 +2046,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "iarufankurabu",
@@ -2405,16 +2086,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "siryokusensa",
@@ -2448,16 +2126,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "hitorinboenvi",
@@ -2473,11 +2148,11 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
+    "released": "2012-11-29",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm19466301",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -2490,17 +2165,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 202,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "toukyoutedyibea",
@@ -2534,16 +2206,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "rosutowannogoukoku",
@@ -2559,11 +2228,11 @@
     "vocalIds": [
       "kagamineRin"
     ],
-    "released": null,
+    "released": "2013-03-04",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm20244918",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -2576,17 +2245,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 217,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "dappourokku",
@@ -2602,11 +2268,11 @@
     "vocalIds": [
       "kagamineLen"
     ],
-    "released": null,
+    "released": "2016-06-19",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm29081909",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -2619,17 +2285,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 187,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "inotinoyusutyityia",
@@ -2663,16 +2326,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "akunomusume",
@@ -2706,16 +2366,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "akunomesitukai",
@@ -2749,16 +2406,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sennannodokusouka",
@@ -2792,16 +2446,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "cantarella",
@@ -2838,16 +2489,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "magnet",
@@ -2883,16 +2531,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "romiotosinderera",
@@ -2908,11 +2553,11 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
+    "released": "2009-04-06",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm6666016",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -2925,17 +2570,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 280,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "tPocket1925",
@@ -2969,16 +2611,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "fireflower",
@@ -3012,16 +2651,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sakuranohana",
@@ -3055,16 +2691,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "worldsEndDancehall",
@@ -3082,35 +2715,38 @@
       "hatsuneMiku",
       "megurineLuka"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2010-05-18",
+    "summary": "速いビートの上で初音ミクと巡音ルカが畳みかけるダンスロック",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm10759623",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "ロック",
+      "ダンスミュージック"
+    ],
+    "recommendTags": [
+      "疾走感",
+      "中毒性"
+    ],
     "tags": [
       "初音ミク",
       "巡音ルカ"
     ],
     "aliases": [],
-    "recommended": false,
-    "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "recommended": true,
+    "duration": 217,
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "pandaHero",
@@ -3127,34 +2763,35 @@
     "vocalIds": [
       "gumi"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2011-01-23",
+    "summary": "勢いのあるギターとGUMIの歯切れのよい歌声が跳ねるロック",
     "links": {
-      "youtube": null,
-      "niconico": null,
+      "youtube": "https://www.youtube.com/watch?v=0RU_05zpETo",
+      "niconico": "https://www.nicovideo.jp/watch/sm13386216",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "ロック"
+    ],
+    "recommendTags": [
+      "中毒性"
+    ],
     "tags": [
       "GUMI"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "mrspumpkinnokokkeinayume",
@@ -3188,16 +2825,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "musundehiraiterasetutomukuro",
@@ -3206,41 +2840,43 @@
       "musundehiraiterasetutomukuroHatunemikuHati"
     ],
     "title": "結ンデ開イテ羅刹ト骸",
-    "titleKana": null,
+    "titleKana": "むすんでひらいてらせつとむくろ",
     "producerIds": [
       "hachi"
     ],
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2009-07-06",
+    "summary": "わらべ歌のような旋律と不穏な伴奏が重なる和風ロック",
     "links": {
-      "youtube": null,
+      "youtube": "https://www.youtube.com/watch?v=AKffZySqQts",
       "niconico": null,
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "和風",
+      "ロック"
+    ],
+    "recommendTags": [
+      "幻想的"
+    ],
     "tags": [
       "初音ミク"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "rinne",
@@ -3274,16 +2910,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "burikiNoDance",
@@ -3318,16 +2951,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "toumaierezi",
@@ -3361,16 +2991,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "yoaketohotaru",
@@ -3404,16 +3031,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "aironi",
@@ -3447,16 +3071,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kokoronasi",
@@ -3490,16 +3111,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "mousouzei",
@@ -3533,16 +3151,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "otomekaibou",
@@ -3551,41 +3166,42 @@
       "otomekaibouHatunemikuDeco27"
     ],
     "title": "乙女解剖",
-    "titleKana": null,
+    "titleKana": "おとめかいぼう",
     "producerIds": [
       "deco27"
     ],
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2019-01-18",
+    "summary": "切れのよいギターと跳ねる歌のフレーズが絡むロック",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm34470195",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "ロック"
+    ],
+    "recommendTags": [
+      "中毒性"
+    ],
     "tags": [
       "初音ミク"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "ribasiburukyanpen",
@@ -3619,16 +3235,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "terekyasutabiboi",
@@ -3662,16 +3275,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "zyankinaitotaunokesutora",
@@ -3687,11 +3297,11 @@
     "vocalIds": [
       "kagamineLen"
     ],
-    "released": null,
+    "released": "2019-12-20",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm36109943",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -3704,17 +3314,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 213,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "bokaderaberita",
@@ -3748,16 +3355,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "darindansu",
@@ -3773,11 +3377,11 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
+    "released": "2020-08-30",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm37441963",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -3790,17 +3394,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 207,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sippaisakusyouzyo",
@@ -3834,16 +3435,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "darekanosinzouninaretanara",
@@ -3877,16 +3475,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "arihuretasekaiseihuku",
@@ -3920,16 +3515,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kimimowaruihitodeyokatta",
@@ -3963,16 +3555,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kamisamanezimaki",
@@ -4006,16 +3595,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "inbiziburu",
@@ -4032,11 +3618,11 @@
       "gumi",
       "kagamineRin"
     ],
-    "released": null,
+    "released": "2011-12-20",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm16474954",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -4050,17 +3636,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 218,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "tikyuusaigonokokuhakuwo",
@@ -4076,11 +3659,11 @@
     "vocalIds": [
       "gumi"
     ],
-    "released": null,
+    "released": "2012-06-26",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm18198019",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -4093,17 +3676,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 272,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "otukimirisaitaru",
@@ -4137,16 +3717,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "ayanonokouhukurinen",
@@ -4180,16 +3757,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "rosutaimumemori",
@@ -4223,16 +3797,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "tirudorenrekodo",
@@ -4266,16 +3837,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "samataimurekodo",
@@ -4309,16 +3877,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "eirianeirian",
@@ -4352,16 +3917,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "wakuseirupu",
@@ -4395,16 +3957,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "taiyoukeidesuko",
@@ -4438,16 +3997,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "bitatyokodekoresyon",
@@ -4481,16 +4037,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kyutonakanozyo",
@@ -4524,16 +4077,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "huraziru",
@@ -4567,16 +4117,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "inotibakari",
@@ -4610,16 +4157,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "doramaturugi",
@@ -4635,34 +4179,36 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2017-10-10",
+    "summary": "細かく刻むギターと初音ミクの早口が絡むロック",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm32076378",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "ロック"
+    ],
+    "recommendTags": [
+      "疾走感",
+      "かっこいい"
+    ],
     "tags": [
       "初音ミク"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "nansensubungaku",
@@ -4671,41 +4217,42 @@
       "nansensubungakuHatunemikuEve"
     ],
     "title": "ナンセンス文学",
-    "titleKana": null,
+    "titleKana": "なんせんすぶんがく",
     "producerIds": [
       "eve"
     ],
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2017-05-19",
+    "summary": "跳ねるバンドのリズムと初音ミクの歯切れよい歌声が交差するロック",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm31241401",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "ロック"
+    ],
+    "recommendTags": [
+      "中毒性"
+    ],
     "tags": [
       "初音ミク"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "autosaida",
@@ -4739,16 +4286,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "yorumosugarakimiomohu",
@@ -4782,16 +4326,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "aimairetuzyoulover",
@@ -4825,16 +4366,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "koizorayohou",
@@ -4868,16 +4406,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sainousanpura",
@@ -4911,16 +4446,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "tengaku",
@@ -4936,11 +4468,11 @@
     "vocalIds": [
       "kagamineRin"
     ],
-    "released": null,
+    "released": "2009-08-12",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm7918983",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -4953,17 +4485,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 275,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "happySynthesizer",
@@ -5000,16 +4529,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "suitomazikku",
@@ -5043,16 +4569,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "twuinkuru",
@@ -5086,16 +4609,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "rimokon",
@@ -5112,35 +4632,38 @@
       "kagamineRin",
       "kagamineLen"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2011-02-16",
+    "summary": "鏡音リン・レンの掛け合いが電子音に乗って弾むダンス曲",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm13612500",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "エレクトロポップ",
+      "ダンスミュージック"
+    ],
+    "recommendTags": [
+      "明るい",
+      "中毒性"
+    ],
     "tags": [
       "鏡音リン",
       "鏡音レン"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "irohauta",
@@ -5174,16 +4697,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "wandarandotohituzinouta",
@@ -5217,16 +4737,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "aira",
@@ -5260,16 +4777,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "suroudauna",
@@ -5285,11 +4799,11 @@
     "vocalIds": [
       "flower"
     ],
-    "released": null,
+    "released": "2018-07-01",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm33454146",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -5302,17 +4816,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 224,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "haidoandosiku",
@@ -5346,16 +4857,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "gurigurimeganetogekkoutyuu",
@@ -5389,16 +4897,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "toukyouretoro",
@@ -5432,16 +4937,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "koihasensou",
@@ -5475,16 +4977,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "adhisyonarumemori",
@@ -5518,16 +5017,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sutariminguhato",
@@ -5561,16 +5057,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "aimaierezi",
@@ -5604,16 +5097,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "raiadansu",
@@ -5647,16 +5137,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sizahanzu",
@@ -5690,16 +5177,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "burakkuauto",
@@ -5733,16 +5217,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kyuukurarin",
@@ -5758,34 +5239,36 @@
     "vocalIds": [
       "kafu"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2021-08-29",
+    "summary": "跳ねる電子音に可不の揺れるような声が重なるエレクトロポップ",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm39257413",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "エレクトロポップ"
+    ],
+    "recommendTags": [
+      "かわいい",
+      "切ない"
+    ],
     "tags": [
       "可不"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "ragutorein",
@@ -5819,16 +5302,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "torafikkuzyamu",
@@ -5862,16 +5342,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "guretohyiruta",
@@ -5906,16 +5383,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "mazikarudokuta",
@@ -5949,16 +5423,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "koinrokkabeibi",
@@ -5992,16 +5463,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "uminaosi",
@@ -6035,16 +5503,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "identity",
@@ -6081,16 +5546,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "envibeibi",
@@ -6124,16 +5586,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "andoroidogaru",
@@ -6167,16 +5626,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sinderera",
@@ -6210,16 +5666,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sukuranburukousai",
@@ -6253,16 +5706,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "vanpaia",
@@ -6278,34 +5728,36 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2021-03-09",
+    "summary": "初音ミクの明るい歌声と跳ねるビートが耳に残るポップス",
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm38387707",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "ポップス"
+    ],
+    "recommendTags": [
+      "かわいい",
+      "中毒性"
+    ],
     "tags": [
       "初音ミク"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "buresuyuaburesu",
@@ -6339,16 +5791,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "boukennosyogakiemasita",
@@ -6384,16 +5833,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "badendnight",
@@ -6441,16 +5887,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "crazynight",
@@ -6498,16 +5941,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "acute",
@@ -6545,16 +5985,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sinkaisityiandaguraundo",
@@ -6588,16 +6025,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kiminoondo",
@@ -6631,16 +6065,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "rainstopsgoodbye",
@@ -6674,16 +6105,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "monokuroburusukai",
@@ -6717,16 +6145,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "palette",
@@ -6760,16 +6185,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "blackjack",
@@ -6803,16 +6225,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "happiendo",
@@ -6846,16 +6265,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "siwa",
@@ -6889,16 +6305,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "monokuroauto",
@@ -6932,16 +6345,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "toumaiansa",
@@ -6975,16 +6385,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "gekkousyokudou",
@@ -7018,16 +6425,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sayonaramemorizu",
@@ -7061,16 +6465,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "oddsends",
@@ -7104,16 +6505,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kiminosiranaimonogatari",
@@ -7147,16 +6545,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "antibito",
@@ -7190,16 +6585,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "hibari",
@@ -7233,16 +6625,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sekaizyumyoutosaigonoitiniti",
@@ -7276,16 +6665,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "saikyouiku",
@@ -7321,16 +6707,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "haropuranetto",
@@ -7346,11 +6729,11 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
+    "released": "2009-05-24",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm7138245",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -7363,17 +6746,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 305,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "wandarasuto",
@@ -7407,16 +6787,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "seventhheaven",
@@ -7450,16 +6827,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "lastnightgoodnight",
@@ -7493,16 +6867,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "yellow",
@@ -7536,16 +6907,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "decorator",
@@ -7579,16 +6947,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "handinhand",
@@ -7622,16 +6987,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "freelytomorrow",
@@ -7665,16 +7027,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "aidorusineitai",
@@ -7708,16 +7067,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sukiyukihonkimazikku",
@@ -7751,16 +7107,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "pozityibudansutaimu",
@@ -7794,16 +7147,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "bokuranorettoittobi",
@@ -7837,16 +7187,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "miraikeiinosensu",
@@ -7880,16 +7227,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "karahurumerodyi",
@@ -7923,16 +7267,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "hatunemikunosyousitu",
@@ -7966,16 +7307,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "hatunemikunogekisyou",
@@ -8009,16 +7347,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "noda",
@@ -8038,7 +7373,7 @@
       "kasaneTeto"
     ],
     "released": "2023-11-06",
-    "summary": "三つの歌声がめまぐるしく交代する、勢いのあるポップスです。",
+    "summary": "三つの歌声がめまぐるしく交代する、勢いのあるポップス",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=vY8iwpN3GXQ",
       "niconico": null,
@@ -8062,35 +7397,13 @@
     "aliases": [],
     "recommended": true,
     "duration": 179,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=vY8iwpN3GXQ",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube",
-          "released"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://digitalcreators.jp/channel/ja/UC80ttKvARb7Gslo7AgPOZeA/detail",
-        "fields": [
-          "duration"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "imasugurinne",
@@ -8124,16 +7437,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "starduster",
@@ -8167,16 +7477,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "warudoendoanburera",
@@ -8210,16 +7517,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "antikurorobenzen",
@@ -8253,16 +7557,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "puropozu",
@@ -8296,16 +7597,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "parazikurorobenzen",
@@ -8339,16 +7637,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "dabururariatto",
@@ -8382,16 +7677,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "meteo",
@@ -8425,16 +7717,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "pianoforutesukyandaru",
@@ -8468,16 +7757,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "warudoranpusyedo",
@@ -8511,16 +7797,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kokoro",
@@ -8554,16 +7837,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sandoriyon",
@@ -8580,11 +7860,11 @@
       "hatsuneMiku",
       "kaito"
     ],
-    "released": null,
+    "released": "2008-08-25",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm4410647",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -8598,17 +7878,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 277,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "spica",
@@ -8642,16 +7919,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "toeto",
@@ -8685,16 +7959,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "eaasou",
@@ -8710,11 +7981,11 @@
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
+    "released": "2010-03-22",
     "summary": null,
     "links": {
       "youtube": null,
-      "niconico": null,
+      "niconico": "https://www.nicovideo.jp/watch/sm10122021",
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
@@ -8727,17 +7998,14 @@
     ],
     "aliases": [],
     "recommended": false,
-    "duration": null,
-    "versions": [],
+    "duration": 197,
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kimiironisomaru",
@@ -8771,16 +8039,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "aikotobaii",
@@ -8814,16 +8079,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "aikotobaiii",
@@ -8832,41 +8094,43 @@
       "aikotobaiiiHatunemikuDeco27"
     ],
     "title": "愛言葉III",
-    "titleKana": null,
+    "titleKana": "あいことばすりー",
     "producerIds": [
       "deco27"
     ],
     "vocalIds": [
       "hatsuneMiku"
     ],
-    "released": null,
-    "summary": null,
+    "released": "2018-10-08",
+    "summary": "初音ミクの軽やかな歌声に明るいメロディが重なるポップス",
     "links": {
-      "youtube": null,
+      "youtube": "https://www.youtube.com/watch?v=WptXk39wiIQ",
       "niconico": null,
       "lyrics": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [],
-    "recommendTags": [],
+    "genres": [
+      "ポップス"
+    ],
+    "recommendTags": [
+      "明るい",
+      "エモい"
+    ],
     "tags": [
       "初音ミク"
     ],
     "aliases": [],
-    "recommended": false,
+    "recommended": true,
     "duration": null,
-    "versions": [],
-    "publicationStatus": "unverified",
+    "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "aikotobaiv",
@@ -8900,16 +8164,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "aikotobav",
@@ -8943,16 +8204,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "bokarokorosiamu",
@@ -8986,16 +8244,13 @@
     "aliases": [],
     "recommended": false,
     "duration": null,
-    "versions": [],
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "watashiYanderella",
@@ -9011,7 +8266,7 @@
       "kasaneTeto"
     ],
     "released": "2026-05-03",
-    "summary": "三つの歌声で恋の強がりを描く、軽快なアイドルポップです。",
+    "summary": "三つの歌声で恋の強がりを描く、軽快なアイドルポップ",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=G3eFI29xvJQ",
       "niconico": null,
@@ -9031,35 +8286,13 @@
     "aliases": [],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=G3eFI29xvJQ",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube",
-          "released"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://linkco.re/psfXFPrB/songs/4704259/lyrics?lang=ja",
-        "fields": [
-          "links.lyrics"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "yararara",
@@ -9073,7 +8306,7 @@
       "kasaneTeto"
     ],
     "released": "2026-05-25",
-    "summary": "重音テトの歯切れのよい歌声が跳ねるエレクトロポップです。",
+    "summary": "重音テトの歯切れのよい歌声が跳ねるエレクトロポップ",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=T24rF_x0TmQ",
       "niconico": null,
@@ -9092,34 +8325,13 @@
     "aliases": [],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=T24rF_x0TmQ",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://enpedia.org/wiki/ヤラララ",
-        "fields": [
-          "released"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "hanataba",
@@ -9133,7 +8345,7 @@
       "kafu"
     ],
     "released": "2022-11-19",
-    "summary": "軽やかなピアノと可不の柔らかな歌声が重なるポップスです。",
+    "summary": "軽やかなピアノと可不の柔らかな歌声が重なるポップス",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=7xht3kQO_TM",
       "niconico": null,
@@ -9153,35 +8365,13 @@
     "aliases": [],
     "recommended": true,
     "duration": 151,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=7xht3kQO_TM",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://mimi.takechi.cloud/songs/7xht3kQO_TM",
-        "fields": [
-          "released",
-          "duration"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "marshmary",
@@ -9195,7 +8385,7 @@
       "hatsuneMiku"
     ],
     "released": "2018-01-04",
-    "summary": "流れるピアノに初音ミクの澄んだ声が重なるポップスです。",
+    "summary": "流れるピアノに初音ミクの澄んだ声が重なるポップス",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=qtuX4cHk-vE",
       "niconico": "https://www.nicovideo.jp/watch/sm32528864",
@@ -9215,35 +8405,13 @@
     "aliases": [],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=qtuX4cHk-vE",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.nicolog.jp/watch/sm32528864",
-        "fields": [
-          "released",
-          "links.niconico"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kuuNiNaru",
@@ -9258,7 +8426,7 @@
       "kafu"
     ],
     "released": "2022-01-15",
-    "summary": "軽快なピアノと二つの歌声が寄り添うポップスです。",
+    "summary": "軽快なピアノと二つの歌声が寄り添うポップス",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=f6TytcA47rI",
       "niconico": "https://www.nicovideo.jp/watch/sm39889004",
@@ -9278,35 +8446,13 @@
     "aliases": [],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=f6TytcA47rI",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.nicolog.jp/watch/sm39889004",
-        "fields": [
-          "released",
-          "links.niconico"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "imaWaIindayo",
@@ -9320,7 +8466,7 @@
       "kafu"
     ],
     "released": "2022-12-21",
-    "summary": "静かなピアノと穏やかな歌声で語りかけるバラードです。",
+    "summary": "静かなピアノと穏やかな歌声で語りかけるバラード",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=340OXvocRMM",
       "niconico": null,
@@ -9341,35 +8487,13 @@
     "aliases": [],
     "recommended": true,
     "duration": 147,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=340OXvocRMM",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://mimi.takechi.cloud/songs/340OXvocRMM",
-        "fields": [
-          "released",
-          "duration"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "muriNiWarawanakuteIiYo",
@@ -9383,7 +8507,7 @@
       "kafu"
     ],
     "released": "2022-02-19",
-    "summary": "柔らかい歌声がゆっくりと言葉を届けるバラードです。",
+    "summary": "柔らかい歌声がゆっくりと言葉を届けるバラード",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=8eHDGWOFgm8",
       "niconico": null,
@@ -9403,33 +8527,13 @@
     "aliases": [],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=8eHDGWOFgm8",
-        "fields": [
-          "producerIds",
-          "vocalIds",
-          "links.youtube"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=8eHDGWOFgm8",
-        "fields": [
-          "released"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "demoNe",
@@ -9443,7 +8547,7 @@
       "kafu"
     ],
     "released": "2021-12-03",
-    "summary": "可不の繊細な歌声が広がる、切ないバラードです。",
+    "summary": "可不の繊細な歌声が広がる、切ないバラード",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=Yd8P4K7pQ6A",
       "niconico": null,
@@ -9463,35 +8567,13 @@
     "aliases": [],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=Yd8P4K7pQ6A",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube",
-          "released"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://linkco.re/7gaxnmdB?lang=ja",
-        "fields": [
-          "links.lyrics"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "shinjiruKotoGaKowai",
@@ -9505,7 +8587,7 @@
       "kafu"
     ],
     "released": "2021-08-15",
-    "summary": "静かな伴奏と息を含んだ歌声が重なるバラードです。",
+    "summary": "静かな伴奏と息を含んだ歌声が重なるバラード",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=_h4Rv2pthT8",
       "niconico": null,
@@ -9525,27 +8607,12 @@
     "aliases": [],
     "recommended": true,
     "duration": null,
-    "versions": [],
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10-19週",
     "isNewWeeklyPick": false,
     "isWeeklyPromoted": false,
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.youtube.com/watch?v=_h4Rv2pthT8",
-        "fields": [
-          "title",
-          "producerIds",
-          "vocalIds",
-          "links.youtube",
-          "released"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   }
 ]

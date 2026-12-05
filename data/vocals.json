@@ -19,27 +19,15 @@
       }
     ],
     "released": "2012-01-27",
-    "birthday": null,
     "developer": "1st PLACE",
     "publisher": null,
     "voiceProvider": "Lia",
-    "summary": "透明感のある高音と伸びやかな響きが特徴です。",
+    "summary": "透明感のある高音と伸びやかな響きが特徴",
     "links": {
       "official": "https://ia-aria.com/",
       "wikipedia": "https://ja.wikipedia.org/wiki/IA_-ARIA_ON_THE_PLANETES-"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://ia-aria.com/",
-        "fields": [
-          "name",
-          "voiceProvider"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "otomachiUna",
@@ -72,49 +60,15 @@
       }
     ],
     "released": "2016-07-30",
-    "birthday": null,
     "developer": null,
     "publisher": "インターネット",
     "voiceProvider": "田中あいみ",
-    "summary": "張りのある明るい声から甘く柔らかい声まで使い分けられます。",
+    "summary": "張りのある明るい声から甘く柔らかい声まで使い分けられます",
     "links": {
       "official": "https://www.ssw.co.jp/products/vocaloid4/una",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E9%9F%B3%E8%A1%97%E3%82%A6%E3%83%8A"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.ssw.co.jp/products/synth_v/otomachiuna/lineup.html",
-        "fields": [
-          "voiceSystems: Synthesizer V AI"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.ssw.co.jp/products/vocaloid4/una/lineup.html",
-        "fields": [
-          "released",
-          "publisher"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.ssw.co.jp/products/talk/voicepeak_una/index.html",
-        "fields": [
-          "voiceSystems: VOICEPEAK",
-          "voiceProvider"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://www.ssw.co.jp/products/vocaloid6/otomachiuna/",
-        "fields": [
-          "voiceSystems: VOCALOID6 AI"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kaaiYuki",
@@ -135,27 +89,15 @@
       }
     ],
     "released": "2009-12-04",
-    "birthday": null,
     "developer": "AH-Software",
     "publisher": null,
     "voiceProvider": "非公開",
-    "summary": "息を含んだ素朴で柔らかな歌声が特徴です。",
+    "summary": "息を含んだ素朴で柔らかな歌声が特徴",
     "links": {
       "official": "https://www.ah-soft.com/vocaloid/yuki/",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E6%AD%8C%E6%84%9B%E3%83%A6%E3%82%AD"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.ah-soft.com/vocaloid/yuki/",
-        "fields": [
-          "name",
-          "voiceSystems: VOCALOID2"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kaito",
@@ -177,27 +119,15 @@
       }
     ],
     "released": "2006-02-17",
-    "birthday": null,
     "developer": null,
     "publisher": "クリプトン・フューチャー・メディア",
     "voiceProvider": "風雅なおと",
-    "summary": "穏やかな低中音と丸みのある響きが特徴です。",
+    "summary": "穏やかな低中音と丸みのある響きが特徴",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov3",
       "wikipedia": "https://ja.wikipedia.org/wiki/KAITO"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://blog.piapro.net/2024/07/ms2407011.html",
-        "fields": [
-          "publisher",
-          "voiceSystems: V3/V4X/NT製品"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kagamineRin",
@@ -222,34 +152,15 @@
       }
     ],
     "released": "2007-12-27",
-    "birthday": "12-27",
     "developer": "クリプトン・フューチャー・メディア",
     "publisher": "クリプトン・フューチャー・メディア",
     "voiceProvider": "下田麻美",
-    "summary": "明るく張りがあり、高音が鮮やかに響きます。",
+    "summary": "明るく張りがあり、高音が鮮やかに響きます",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3%E3%83%BB%E3%83%AC%E3%83%B3"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://piapro.net/pages/character/",
-        "fields": [
-          "birthday"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://blog.piapro.net/2024/07/ms2407011.html",
-        "fields": [
-          "publisher",
-          "voiceSystems: V3/V4X/NT製品"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kagamineLen",
@@ -274,34 +185,15 @@
       }
     ],
     "released": "2007-12-27",
-    "birthday": "12-27",
     "developer": "クリプトン・フューチャー・メディア",
     "publisher": "クリプトン・フューチャー・メディア",
     "voiceProvider": "下田麻美",
-    "summary": "歯切れのよい発音と力のある少年風の声が特徴です。",
+    "summary": "歯切れのよい発音と力のある少年風の声が特徴",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3%E3%83%BB%E3%83%AC%E3%83%B3"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://piapro.net/pages/character/",
-        "fields": [
-          "birthday"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://blog.piapro.net/2024/07/ms2407011.html",
-        "fields": [
-          "publisher",
-          "voiceSystems: V3/V4X/NT製品"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kasaneTeto",
@@ -330,35 +222,15 @@
       }
     ],
     "released": "2008-04-01",
-    "birthday": null,
     "developer": null,
     "publisher": null,
     "voiceProvider": "小山乃舞世",
-    "summary": "明るい輪郭と個性的な抑揚が耳に残る歌声です。",
+    "summary": "明るい輪郭と個性的な抑揚が耳に残る歌声",
     "links": {
       "official": "https://kasaneteto.jp/",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.ah-soft.com/synth-v/teto2/",
-        "fields": [
-          "voiceSystems: Synthesizer V 2 AI",
-          "voiceProvider"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://kasaneteto.jp/",
-        "fields": [
-          "name",
-          "links.official"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kafu",
@@ -379,29 +251,15 @@
       }
     ],
     "released": "2021-07-07",
-    "birthday": null,
     "developer": "KAMITSUBAKI STUDIO",
     "publisher": null,
     "voiceProvider": "花譜",
-    "summary": "息の混じった柔らかい響きと繊細な語尾が特徴です。",
+    "summary": "息の混じった柔らかい響きと繊細な語尾が特徴",
     "links": {
       "official": "https://musical-isotope.kamitsubaki.jp/product/kafu/",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E5%8F%AF%E4%B8%8D"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://musical-isotope.kamitsubaki.jp/product/kafu/",
-        "fields": [
-          "name",
-          "nameEn",
-          "voiceProvider",
-          "voiceSystems"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "kamuiGakupo",
@@ -430,27 +288,15 @@
       }
     ],
     "released": "2008-07-31",
-    "birthday": null,
     "developer": "インターネット",
     "publisher": null,
     "voiceProvider": "GACKT",
-    "summary": "深みのある低音と落ち着いた響きが特徴です。",
+    "summary": "深みのある低音と落ち着いた響きが特徴",
     "links": {
       "official": "https://www.ssw.co.jp/products/vocaloid4/gackpoid/",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A8%81%E3%81%8C%E3%81%8F%E3%81%BD"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.ssw.co.jp/products/vocaloid4/gackpoid/",
-        "fields": [
-          "links.official",
-          "voiceSystems: VOCALOID4"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "gumi",
@@ -480,18 +326,15 @@
       }
     ],
     "released": "2009-06-26",
-    "birthday": null,
     "developer": "インターネット",
     "publisher": null,
     "voiceProvider": "中島愛",
-    "summary": "自然な発音と軽やかな響きが特徴です。",
+    "summary": "自然な発音と軽やかな響きが特徴",
     "links": {
       "official": "https://www.ssw.co.jp/products/vocal/gumi",
       "wikipedia": "https://ja.wikipedia.org/wiki/GUMI"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": null,
-    "sources": []
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "zundamon",
@@ -532,28 +375,15 @@
       }
     ],
     "released": null,
-    "birthday": "12-05",
     "developer": null,
     "publisher": null,
     "voiceProvider": "伊藤ゆいな",
-    "summary": "明るく軽い響きと弾むような発音が特徴です。",
+    "summary": "明るく軽い響きと弾むような発音が特徴",
     "links": {
       "official": "https://zunko.jp/",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%8C%97%E3%81%9A%E3%82%93%E5%AD%90%E3%83%BB%E3%81%9A%E3%82%93%E3%81%A0%E3%82%82%E3%82%93%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://zunko.jp/",
-        "fields": [
-          "birthday",
-          "voiceProvider",
-          "voiceSystems"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "sekai",
@@ -574,28 +404,15 @@
       }
     ],
     "released": null,
-    "birthday": null,
     "developer": "KAMITSUBAKI STUDIO",
     "publisher": null,
     "voiceProvider": "ヰ世界情緒",
-    "summary": "澄んだ響きと繊細なニュアンスが特徴です。",
+    "summary": "澄んだ響きと繊細なニュアンスが特徴",
     "links": {
       "official": "https://musical-isotope.kamitsubaki.jp/product/sekai",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E6%98%9F%E7%95%8C"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://musical-isotope.kamitsubaki.jp/product/sekai/",
-        "fields": [
-          "nameEn",
-          "voiceProvider",
-          "voiceSystems"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "hatsuneMiku",
@@ -628,34 +445,15 @@
       }
     ],
     "released": "2007-08-31",
-    "birthday": "08-31",
     "developer": "クリプトン・フューチャー・メディア",
     "publisher": "クリプトン・フューチャー・メディア",
     "voiceProvider": "藤田咲",
-    "summary": "明るく抜けのよい高音と軽やかな発音が特徴です。",
+    "summary": "明るく抜けのよい高音と軽やかな発音が特徴",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/mikuv6",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://piapro.net/pages/character/",
-        "fields": [
-          "birthday"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://blog.piapro.net/2024/07/ms2407011.html",
-        "fields": [
-          "publisher",
-          "voiceSystems: V3/V4X/NT製品"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "flower",
@@ -675,28 +473,15 @@
       }
     ],
     "released": "2014-05-09",
-    "birthday": null,
     "developer": "ガイノイド",
     "publisher": null,
     "voiceProvider": "非公開",
-    "summary": "中低音に芯があり、力強く歯切れよく響きます。",
+    "summary": "中低音に芯があり、力強く歯切れよく響きます",
     "links": {
       "official": "https://www.gynoid.co.jp/items/view/8",
       "wikipedia": "https://ja.wikipedia.org/wiki/v_flower"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://www.gynoid.co.jp/items/view/8",
-        "fields": [
-          "links.official",
-          "name",
-          "voiceSystems: VOCALOID4"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "meiko",
@@ -718,34 +503,15 @@
       }
     ],
     "released": "2004-11-05",
-    "birthday": "11-05",
     "developer": null,
     "publisher": "クリプトン・フューチャー・メディア",
     "voiceProvider": "拝郷メイコ",
-    "summary": "厚みのある中音と張りの強い発声が特徴です。",
+    "summary": "厚みのある中音と張りの強い発声が特徴",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3",
       "wikipedia": "https://ja.wikipedia.org/wiki/MEIKO"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://piapro.net/pages/character/",
-        "fields": [
-          "birthday"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://blog.piapro.net/2024/07/ms2407011.html",
-        "fields": [
-          "publisher",
-          "voiceSystems: V3/V4X/NT製品"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "megurineLuka",
@@ -770,33 +536,14 @@
       }
     ],
     "released": "2009-01-30",
-    "birthday": "01-30",
     "developer": "クリプトン・フューチャー・メディア",
     "publisher": "クリプトン・フューチャー・メディア",
     "voiceProvider": "浅川悠",
-    "summary": "落ち着いた中低音と息の混じった柔らかい響きが特徴です。",
+    "summary": "落ち着いた中低音と息の混じった柔らかい響きが特徴",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/lukav4x",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E5%B7%A1%E9%9F%B3%E3%83%AB%E3%82%AB"
     },
-    "updatedAt": "2026-12-06",
-    "checkedAt": "2026-12-06",
-    "sources": [
-      {
-        "url": "https://piapro.net/pages/character/",
-        "fields": [
-          "birthday"
-        ],
-        "checkedAt": "2026-12-06"
-      },
-      {
-        "url": "https://blog.piapro.net/2024/07/ms2407011.html",
-        "fields": [
-          "publisher",
-          "voiceSystems: V3/V4X/NT製品"
-        ],
-        "checkedAt": "2026-12-06"
-      }
-    ]
+    "updatedAt": "2026-12-07"
   }
 ]
