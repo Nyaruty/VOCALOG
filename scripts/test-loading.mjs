@@ -28,7 +28,7 @@ const [songs, config, vocals] = await Promise.all(
 )
 assert.equal(songs.length,globalThis.vocalogFallbackData.songs.filter(song=>song.publicationStatus==="published").length)
 assert.ok(songs.every(song=>song.publicationStatus==="published"))
-assert.equal(config.genres.length,10)
+assert.equal(config.genres.length,11)
 assert.equal(vocals.length,globalThis.vocalogFallbackData.vocals.filter(vocal=>vocal.voiceSystems.some(system=>system.type==="song")).length)
 assert.deepEqual(scripts,["./assets/catalog-data.js"])
 scripts = []
