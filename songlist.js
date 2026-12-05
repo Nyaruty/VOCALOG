@@ -11,7 +11,7 @@ async function main() {
   options(genre, config.genres)
   options(feature, config.recommendTags)
   const search = new Map(songs.map(s => [s.id, norm([
-    s.title,s.titleKana,s.summary,s.released,...s.aliases,...s.tags,...s.genres,...s.recommendTags,
+    s.title,s.titleKana,...s.aliases,
     ...related(s.producerIds,producers).flatMap(searchWords),
     ...related(s.vocalIds,vocals).flatMap(searchWords)
   ].join(" "))]))
