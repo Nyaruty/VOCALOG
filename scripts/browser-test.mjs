@@ -91,7 +91,7 @@ try {
   for(const [width,height] of [[1366,900],[390,844]]){
     await cdp('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<500})
     await open('index.html','document.querySelector("#list .card")')
-    assert.equal(await run('document.querySelector("#q").placeholder === "曲名/ボカロP/ボカロで検索"'),true)
+    assert.equal(await run('document.querySelector("#q").placeholder === "曲名 / ボカロP / ボカロで検索"'),true)
     const total=await run('document.querySelectorAll("#list .card").length')
     assert.ok(total>=17)
     assert.equal(await run('document.documentElement.scrollWidth <= innerWidth'),true)
@@ -140,6 +140,8 @@ try {
     assert.equal(await run('document.querySelectorAll(".producerControls label").length'),0)
     assert.equal(await run('getComputedStyle(document.querySelector(".producerControls")).gap !== "normal"'),true)
     assert.equal(await run('document.querySelectorAll(".producerControl").length'),2)
+    assert.equal(await run('innerWidth < 900 || Math.abs(document.querySelectorAll(".producerControl")[0].getBoundingClientRect().width - document.querySelectorAll(".producerControl")[1].getBoundingClientRect().width) < 2'),true)
+    assert.equal(await run('innerWidth >= 900 || document.querySelectorAll(".producerControl")[1].getBoundingClientRect().top > document.querySelectorAll(".producerControl")[0].getBoundingClientRect().top'),true)
     for (const [mode,id] of [['new','mizunoatsu'],['old','hachi']]) {
       await set('sort',mode)
       assert.equal(await run('document.querySelector("#list a").href.endsWith("id='+id+'")'),true)

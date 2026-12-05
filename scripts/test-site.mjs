@@ -62,7 +62,7 @@ for(const file of files.filter(f=>f.endsWith('.js'))) execFileSync(process.execP
 const data=JSON.parse(await read('data/songs.json'))
 const published=data.filter(s=>s.publicationStatus==='published')
 const expected=published.length
-assert.match(await read('index.html'),/placeholder="曲名\/ボカロP\/ボカロで検索"/)
+assert.match(await read('index.html'),/placeholder="曲名 \/ ボカロP \/ ボカロで検索"/)
 assert.match(await read('vocals.html'),/placeholder="名前・エンジンで検索"/)
 const producersHtml=await read('producers.html')
 assert.doesNotMatch(producersHtml,/<label/)
