@@ -156,7 +156,7 @@ async function main() {
   options(genre, config.genres)
   options(feature, config.recommendTags)
   const search = new Map(songs.map(s => [s.id, norm([
-    s.title,s.titleKana,s.summary,s.released,...s.aliases,...s.tags,...s.genres,...s.recommendTags,
+    s.title,s.titleKana,...s.aliases,
     ...related(s.producerIds,producers).flatMap(searchWords),
     ...related(s.vocalIds,vocals).flatMap(searchWords)
   ].join(" "))]))
@@ -460,8 +460,8 @@ function render(rows){
   count.textContent = `${rows.length} 件`
   list.innerHTML = rows.map(x=>`
     <div class="card">
-      <h2 class="title">${escapeHtml(formatDate(x.date))} - ${escapeHtml(x.title)}</h2>
-      <p class="muted">${escapeHtml(x.summary || "")}</p>
+      <h2 class="title">${escapeHtml(formatYear(x.date))} - ${escapeHtml(x.title)}</h2>
+      <p class="muted">${escapeHtml(formatDescription(x))}</p>
       ${(x.links||[]).filter(Boolean).length
         ? `<div class="links">${(x.links||[]).filter(Boolean).map(u=>`<a class="link" target="_blank" rel="noopener" href="${u}">参考</a>`).join(" ")}</div>`
         : ""}
@@ -469,9 +469,24 @@ function render(rows){
   `).join("")
 }
 
-function formatDate(date){
-  const [year,month,day] = date.split("-").map(Number)
-  return `${year}年${month}月${day}日`
+function dateParts(date){
+  return date.split("-").map(Number)
+}
+
+function formatYear(date){
+  const [year] = dateParts(date)
+  return `${year}年`
+}
+
+function formatMonthDay(date){
+  const [,month,day] = dateParts(date)
+  return `${month}月${day}日`
+}
+
+function formatDescription(item){
+  const description = String(item.summary || "")
+    .replace(/^\d{4}年\d{1,2}月(?:\d{1,2}日)?、?/, "")
+  return `${formatMonthDay(item.date)}、${description}`
 }
 
 function filter(){
@@ -480,7 +495,7 @@ function filter(){
 
   const rows = items.filter(x=>{
     const hitYear = y ? x.date.startsWith(`${y}-`) : true
-    const target = norm(`${x.date} ${formatDate(x.date)} ${x.title} ${x.summary||""}`)
+    const target = norm(`${x.date} ${formatYear(x.date)} ${formatMonthDay(x.date)} ${x.title} ${x.summary||""}`)
     const hitWord = word ? target.includes(word) : true
     return hitYear && hitWord
   }).sort((a,b)=> b.date.localeCompare(a.date) || a.id.localeCompare(b.id))
