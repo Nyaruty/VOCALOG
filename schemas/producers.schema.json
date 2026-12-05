@@ -20,49 +20,6 @@
         "type": "string",
         "format": "date"
       },
-      "checkedAt": {
-        "anyOf": [
-          {
-            "type": "string",
-            "format": "date"
-          },
-          {
-            "type": "null"
-          }
-        ]
-      },
-      "sources": {
-        "type": "array",
-        "items": {
-          "type": "object",
-          "properties": {
-            "url": {
-              "type": "string",
-              "format": "uri",
-              "pattern": "^https?://"
-            },
-            "fields": {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "minLength": 1
-              },
-              "uniqueItems": true,
-              "minItems": 1
-            },
-            "checkedAt": {
-              "type": "string",
-              "format": "date"
-            }
-          },
-          "required": [
-            "url",
-            "fields",
-            "checkedAt"
-          ]
-        },
-        "uniqueItems": true
-      },
       "name": {
         "type": "string",
         "minLength": 1
@@ -251,8 +208,6 @@
       "id",
       "legacyIds",
       "updatedAt",
-      "checkedAt",
-      "sources",
       "name",
       "nameEn",
       "nameKana",

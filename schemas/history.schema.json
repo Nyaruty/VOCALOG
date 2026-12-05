@@ -8,8 +8,9 @@
         "type": "string",
         "pattern": "^[a-z][A-Za-z0-9]*$"
       },
-      "year": {
-        "type": "integer"
+      "date": {
+        "type": "string",
+        "format": "date"
       },
       "title": {
         "type": "string",
@@ -31,7 +32,7 @@
     },
     "required": [
       "id",
-      "year",
+      "date",
       "title",
       "summary",
       "links"
