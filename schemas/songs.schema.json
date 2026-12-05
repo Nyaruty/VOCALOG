@@ -16,10 +16,6 @@
         },
         "uniqueItems": true
       },
-      "updatedAt": {
-        "type": "string",
-        "format": "date"
-      },
       "title": {
         "type": "string",
         "minLength": 1
@@ -251,7 +247,6 @@
     "required": [
       "id",
       "legacyIds",
-      "updatedAt",
       "title",
       "titleKana",
       "released",
