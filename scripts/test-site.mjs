@@ -1,3 +1,4 @@
+import vm from "node:vm"
 
 import assert from 'node:assert/strict'
 import {readFile, readdir, access} from 'node:fs/promises'
@@ -35,12 +36,22 @@ async function page(name,search='',script=name){
   const capture=console.error
   console.error=(...args)=>errors.push(args)
   try{
-    await import(new URL(script+'.js?run='+(++run),root))
+    if (offline) {
+      document.currentScript = {dataset:{page:script}}
+      vm.runInThisContext(await read("assets/offline.js"))
+    } else {
+      await import(new URL(script+".js?run="+(++run),root))
+    }
     for(let i=0;i<20;i++) await new Promise(r=>setTimeout(r,5))
     assert.deepEqual(errors,[])
   }finally{console.error=capture}
 }
 let run=0
+const offline = process.argv.includes("--offline")
+if (offline) {
+  globalThis.fetch = () => { throw Error("Offline test must not call fetch") }
+  vm.runInThisContext(await read("assets/catalog-data.js"))
+}
 const files=await readdir(root)
 for(const file of files.filter(f=>f.endsWith('.html'))){
   const html=await read(file)
@@ -61,6 +72,11 @@ element('sort').fire('change','old')
 assert.notEqual(first(),newest)
 element('sort').fire('change','kana')
 assert.equal(first(),[...published].sort((a,b)=>a.titleKana.localeCompare(b.titleKana,'ja')||a.title.localeCompare(b.title,'ja'))[0].id)
+element('q').fire('input','しゃるる')
+assert.equal(element('count').textContent,'1 曲')
+assert.match(element('list').html,/song\.html\?id=charles/)
+assert.doesNotMatch(element('list').html,/class="reading"/)
+element('q').fire('input','')
 element('q').fire('input','ＲＯＫＩ')
 assert.equal(element('count').textContent,'1 曲')
 element('genre').fire('change','ロック')
@@ -75,6 +91,7 @@ assert.match(element('tagList').html,/roki/)
 await page('new')
 assert.match(element('archive').html,/new\.html\?week=/)
 await page('history')
+assert.match(element('list').html,/^\s*<div class="card">\s*<h2 class="title">2022年5月20日/)
 element('year').fire('change','2022')
 assert.match(element('list').html,/2022/)
 await page('vocals')
@@ -101,8 +118,8 @@ assert.match(element('content').html,/ヴィラン/)
 await page('song','?id='+encodeURIComponent(data.find(s=>s.publicationStatus!=='published').id))
 assert.match(element('content').textContent,/見つかりません/)
 await page('song','?id=ikiru')
-assert.match(element('content').html,/Remake ver\./)
-assert.match(element('content').html,/公式歌詞/)
+assert.doesNotMatch(element('content').html,/Remake ver\./)
+assert.match(element('content').html,/>歌詞</)
 assert.match(await read('request.html'),/https:\/\/forms.gle\//)
 console.log('Passed local asset checks, JS syntax, catalog events, '+expected+' published song details, old IDs and unpublished access.')
 

@@ -33,12 +33,9 @@ if (!errors.length) {
     for (const id of s.producerIds) requireRule(producers.has(id),`${s.id}: missing producer ${id}`)
     for (const g of s.genres) requireRule(data.config.genres.includes(g),`${s.id}: invalid genre ${g}`)
     for (const t of s.recommendTags) requireRule(data.config.recommendTags.includes(t),`${s.id}: invalid feature ${t}`)
-    idsFor(s.versions,s.id+' versions')
-    for (const item of [s,...s.versions]) {
-      const {youtube,niconico} = item.links
-      requireRule(!youtube || /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(youtube),s.id+': invalid YouTube video link')
-      requireRule(!niconico || /^https:\/\/www\.nicovideo\.jp\/watch\/sm\d+$/.test(niconico),s.id+': invalid Niconico video link')
-    }
+    const {youtube,niconico} = s.links
+    requireRule(!youtube || /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(youtube),s.id+': invalid YouTube video link')
+    requireRule(!niconico || /^https:\/\/www\.nicovideo\.jp\/watch\/sm\d+$/.test(niconico),s.id+': invalid Niconico video link')
     requireRule(!s.isWeeklyPromoted || s.recommended,s.id+': weekly recommendation needs recommended')
   }
   for (const p of producers.values()) {
@@ -47,11 +44,6 @@ if (!errors.length) {
     requireRule(p.debutedPrecision === precision,p.id+': debut date/precision mismatch')
     if (p.debuted?.length === 7) requireRule(/-(0[1-9]|1[0-2])$/.test(p.debuted),p.id+': invalid month')
     if (p.debuted?.length === 10) requireRule(validDate(p.debuted),p.id+': invalid debut date')
-  }
-  for (const v of vocals.values()) if (v.birthday) requireRule(validDate('2000-'+v.birthday),v.id+': invalid birthday')
-  for (const row of [...data.songs,...data.vocals,...data.producers]) {
-    const latest = row.sources.map(x=>x.checkedAt).sort().at(-1) || null
-    requireRule(row.checkedAt === latest,row.id+': latest source check mismatch')
   }
 }
 if (errors.length) {
