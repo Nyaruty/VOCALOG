@@ -7,7 +7,9 @@ async function main() {
   const {songs, producers, vocals, config} = await loadCatalog()
   const controls = ["q","sort","tag","genre","feature"].map(qs)
   const [q,sort,tag,genre,feature] = controls
-  options(tag, [...new Set(songs.flatMap(s => s.tags))].sort(ja))
+  const dedicatedFilters = new Set([...config.genres, ...config.recommendTags].map(norm))
+  const tags = [...new Set(songs.flatMap(s => s.tags))]
+  options(tag, tags.filter(value => !dedicatedFilters.has(norm(value))).sort(ja))
   options(genre, config.genres)
   options(feature, config.recommendTags)
   const search = new Map(songs.map(s => [s.id, norm([
