@@ -3,6 +3,7 @@ import vm from "node:vm"
 import assert from 'node:assert/strict'
 import {readFile, readdir, access} from 'node:fs/promises'
 import {execFileSync} from 'node:child_process'
+import {matchesSearch, romanizeKana} from '../catalog.js'
 
 const root = new URL('../',import.meta.url)
 const read = path => readFile(new URL(path,root),'utf8')
@@ -62,6 +63,30 @@ for(const file of files.filter(f=>f.endsWith('.js'))) execFileSync(process.execP
 const data=JSON.parse(await read('data/songs.json'))
 const published=data.filter(s=>s.publicationStatus==='published')
 const expected=published.length
+const variantRules = [
+  [/sha/g,'sya'],[/shu/g,'syu'],[/sho/g,'syo'],
+  [/cha/g,'tya'],[/chu/g,'tyu'],[/cho/g,'tyo'],
+  [/cha/g,'cya'],[/chu/g,'cyu'],[/cho/g,'cyo'],
+  [/ja/g,'jya'],[/ju/g,'jyu'],[/jo/g,'jyo'],
+  [/ja/g,'zya'],[/ju/g,'zyu'],[/jo/g,'zyo'],
+  [/shi/g,'si'],[/chi/g,'ti'],[/tsu/g,'tu'],[/fu/g,'hu'],[/ji/g,'zi'],[/r/g,'l']
+]
+const variants = value => {
+  let values = new Set([value])
+  for(const [pattern,replacement] of variantRules){
+    values = new Set([...values,...[...values].map(item=>item.replace(pattern,replacement))])
+  }
+  return values
+}
+for(const song of published){
+  const romaji=romanizeKana(song.titleKana)
+  for(const variant of variants(romaji)) assert.ok(matchesSearch(romaji,variant),`${song.id}: ${variant}`)
+}
+const producerData=JSON.parse(await read('data/producers.json'))
+for(const producer of producerData.filter(item=>item.nameKana)){
+  const romaji=romanizeKana(producer.nameKana)
+  for(const variant of variants(romaji)) assert.ok(matchesSearch(romaji,variant),`${producer.id}: ${variant}`)
+}
 assert.match(await read('index.html'),/placeholder="曲名 \/ ボカロP \/ ボカロで検索"/)
 assert.match(await read('vocals.html'),/placeholder="名前・エンジンで検索"/)
 const producersHtml=await read('producers.html')
@@ -88,6 +113,18 @@ assert.equal(element('count').textContent,'1 曲')
 assert.match(element('list').html,/song\.html\?id=charles/)
 assert.doesNotMatch(element('list').html,/class="reading"/)
 element('q').fire('input','')
+for(const keyword of ['melt','meruto','meluto']){
+  element('q').fire('input',keyword)
+  assert.equal(element('count').textContent,'1 曲')
+  assert.match(element('list').html,/song\.html\?id=melt/)
+}
+element('q').fire('input','')
+for(const keyword of ['shoujo rei','syouzyorei','shōjo rei','shoojo-rei']){
+  element('q').fire('input',keyword)
+  assert.equal(element('count').textContent,'1 曲')
+  assert.match(element('list').html,/song\.html\?id=syouzyorei/)
+}
+element('q').fire('input','')
 element('q').fire('input','ＲＯＫＩ')
 assert.equal(element('count').textContent,'1 曲')
 element('genre').fire('change','ロック')
@@ -97,8 +134,15 @@ element('tag').fire('change','可不')
 assert.equal(element('count').textContent,'0 曲')
 await page('recommend')
 assert.match(element('recTag').html,/中毒性/)
+assert.match(element('recTag').html,/<option value="">曲の特徴<\/option>/)
+assert.equal(element('recTag').value,'')
+assert.equal(element('tagHint').textContent,expected+'曲')
+assert.equal((element('tagList').html.match(/song\.html\?id=/g)||[]).length,expected)
 element('recTag').fire('change','中毒性')
 assert.match(element('tagList').html,/roki/)
+const addictiveCount=published.filter(song=>song.recommendTags.includes('中毒性')).length
+assert.equal(element('tagHint').textContent,addictiveCount+'曲')
+assert.doesNotMatch(element('tagHint').textContent,/おすすめ/)
 await page('new')
 assert.match(element('archive').html,/new\.html\?week=/)
 await page('history')
@@ -116,6 +160,15 @@ await page('vocal','?id=Zundamon')
 assert.match(element('content').html,/NEUTRINO/)
 assert.match(element('content').html,/VOICEVOX/)
 await page('producers')
+for(const keyword of ['ichirokuyon','itiroku yon']){
+  element('q').fire('input',keyword)
+  assert.equal(element('count').textContent,'1 人')
+  assert.match(element('list').html,/producer\.html\?id=p164/)
+}
+element('q').fire('input','yonzyu metoru pi')
+assert.equal(element('count').textContent,'1 人')
+assert.match(element('list').html,/producer\.html\?id=p40mP/)
+element('q').fire('input','')
 element('sort').fire('change','new')
 assert.match(element('list').html,/^\s*<a[^>]*id=mizunoatsu/)
 element('sort').fire('change','old')
@@ -135,6 +188,8 @@ assert.match(element('content').textContent,/見つかりません/)
 await page('song','?id=ikiru')
 assert.doesNotMatch(element('content').html,/Remake ver\./)
 assert.match(element('content').html,/>歌詞</)
+await page('song','?id=melt')
+assert.doesNotMatch(element('content').html,/4:16/)
 assert.match(await read('request.html'),/https:\/\/forms.gle\//)
 console.log('Passed local asset checks, JS syntax, catalog events, '+expected+' published song details, old IDs and unpublished access.')
 

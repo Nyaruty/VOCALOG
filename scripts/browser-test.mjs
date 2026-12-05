@@ -110,6 +110,18 @@ try {
     assert.equal(await run('document.querySelector("#list a").href.endsWith("id=charles")'),true)
     assert.equal(await run('document.querySelector("#list .reading") === null'),true)
     await set('q','','input')
+    for (const keyword of ['melt','meruto','meluto']) {
+      await set('q',keyword,'input')
+      assert.equal(await run('document.querySelectorAll("#list a").length'),1)
+      assert.equal(await run('document.querySelector("#list a").href.endsWith("id=melt")'),true)
+    }
+    await set('q','','input')
+    for (const keyword of ['shoujo rei','syouzyorei','shōjo rei','shoojo-rei']) {
+      await set('q',keyword,'input')
+      assert.equal(await run('document.querySelectorAll("#list a").length'),1)
+      assert.equal(await run('document.querySelector("#list a").href.endsWith("id=syouzyorei")'),true)
+    }
+    await set('q','','input')
     await set('q','ＲＯＫＩ','input')
     assert.equal(await run('document.querySelectorAll("#list a").length'),1)
     await set('genre','ロック')
@@ -124,11 +136,18 @@ try {
     assert.equal(await run(`document.querySelectorAll('a[href*="vocal.html?id="]').length`),3)
     await open('song.html?id=ikiru','document.querySelector("iframe")')
     assert.equal(await run('!document.querySelector("main").textContent.includes("Remake ver.") && document.querySelector("main").textContent.includes("歌詞")'),true)
+    await open('song.html?id=melt','document.querySelector("iframe")')
+    assert.equal(await run('!document.querySelector(".dateLabel").textContent.includes("4:16")'),true)
     await open('song.html?id=viran-flower-teniwoha','document.title.startsWith("ヴィラン")')
     await open('song.html?id=unknown','document.querySelector("main").textContent.includes("見つかりません")')
     await open('recommend.html','document.querySelectorAll("#recTag option").length === 11')
+    assert.equal(await run('document.querySelector("#recTag").value === ""'),true)
+    assert.equal(await run('document.querySelector("#recTag option").textContent === "曲の特徴"'),true)
+    assert.equal(await run('document.querySelectorAll("#tagList a").length === Number.parseInt(document.querySelector("#tagHint").textContent,10)'),true)
     await set('recTag','中毒性')
     assert.ok(await run('document.querySelectorAll("#tagList a").length')>0)
+    assert.equal(await run('document.querySelector("#tagHint").textContent === document.querySelectorAll("#tagList a").length + "曲"'),true)
+    assert.equal(await run('!document.querySelector("#tagHint").textContent.includes("おすすめ")'),true)
     await open('new.html','document.querySelector(".archiveItem")')
     await open('vocals.html','document.querySelector("#list a")')
     assert.equal(await run('document.querySelector("#q").placeholder === "名前・エンジンで検索"'),true)
@@ -142,6 +161,15 @@ try {
     assert.equal(await run('document.querySelectorAll(".producerControl").length'),2)
     assert.equal(await run('innerWidth < 900 || Math.abs(document.querySelectorAll(".producerControl")[0].getBoundingClientRect().width - document.querySelectorAll(".producerControl")[1].getBoundingClientRect().width) < 2'),true)
     assert.equal(await run('innerWidth >= 900 || document.querySelectorAll(".producerControl")[1].getBoundingClientRect().top > document.querySelectorAll(".producerControl")[0].getBoundingClientRect().top'),true)
+    for (const keyword of ['ichirokuyon','itiroku yon']) {
+      await set('q',keyword,'input')
+      assert.equal(await run('document.querySelectorAll("#list a").length'),1)
+      assert.equal(await run('document.querySelector("#list a").href.endsWith("id=p164")'),true)
+    }
+    await set('q','yonzyu metoru pi','input')
+    assert.equal(await run('document.querySelectorAll("#list a").length'),1)
+    assert.equal(await run('document.querySelector("#list a").href.endsWith("id=p40mP")'),true)
+    await set('q','','input')
     for (const [mode,id] of [['new','mizunoatsu'],['old','hachi']]) {
       await set('sort',mode)
       assert.equal(await run('document.querySelector("#list a").href.endsWith("id='+id+'")'),true)
