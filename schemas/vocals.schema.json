@@ -1,0 +1,254 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z][A-Za-z0-9]*$"
+      },
+      "legacyIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "updatedAt": {
+        "type": "string",
+        "format": "date"
+      },
+      "checkedAt": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "date"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https?://"
+            },
+            "fields": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "checkedAt": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          "required": [
+            "url",
+            "fields",
+            "checkedAt"
+          ]
+        },
+        "uniqueItems": true
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "nameEn": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "nameKana": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "aliases": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "summary": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "released": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "date"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "birthday": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^\\d{2}-\\d{2}$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "developer": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "publisher": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "voiceProvider": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "links": {
+        "type": "object",
+        "properties": {
+          "official": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "wikipedia": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "official",
+          "wikipedia"
+        ]
+      },
+      "voiceSystems": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "enum": [
+                "song",
+                "talk"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "type"
+          ]
+        },
+        "uniqueItems": true,
+        "contains": {
+          "properties": {
+            "type": {
+              "const": "song"
+            }
+          },
+          "required": [
+            "type"
+          ]
+        }
+      }
+    },
+    "required": [
+      "id",
+      "legacyIds",
+      "updatedAt",
+      "checkedAt",
+      "sources",
+      "name",
+      "nameEn",
+      "nameKana",
+      "aliases",
+      "summary",
+      "released",
+      "birthday",
+      "developer",
+      "publisher",
+      "voiceProvider",
+      "links",
+      "voiceSystems"
+    ]
+  },
+  "uniqueItems": true
+}

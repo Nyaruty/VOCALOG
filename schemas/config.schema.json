@@ -1,1 +1,50 @@
-
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "genres": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "ポップス",
+          "ロック",
+          "バラード",
+          "エレクトロポップ",
+          "EDM",
+          "ダンスミュージック",
+          "和風",
+          "ピアノ",
+          "メタル",
+          "ヒップホップ"
+        ]
+      }
+    },
+    "recommendTags": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "エモい",
+          "切ない",
+          "泣ける",
+          "明るい",
+          "かっこいい",
+          "かわいい",
+          "中毒性",
+          "疾走感",
+          "幻想的",
+          "初心者向け"
+        ]
+      }
+    }
+  },
+  "required": [
+    "genres",
+    "recommendTags"
+  ]
+}

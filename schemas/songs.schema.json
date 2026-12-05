@@ -1,0 +1,513 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z][A-Za-z0-9]*$"
+      },
+      "legacyIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "updatedAt": {
+        "type": "string",
+        "format": "date"
+      },
+      "checkedAt": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "date"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https?://"
+            },
+            "fields": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "checkedAt": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          "required": [
+            "url",
+            "fields",
+            "checkedAt"
+          ]
+        },
+        "uniqueItems": true
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "titleKana": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "released": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "date"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "producerIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-z][A-Za-z0-9]*$"
+        },
+        "uniqueItems": true
+      },
+      "vocalIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-z][A-Za-z0-9]*$"
+        },
+        "uniqueItems": true
+      },
+      "summary": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "links": {
+        "type": "object",
+        "properties": {
+          "youtube": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "niconico": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "lyrics": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "spotify": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "appleMusic": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "youtubeMusic": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "youtube",
+          "niconico",
+          "lyrics",
+          "spotify",
+          "appleMusic",
+          "youtubeMusic"
+        ]
+      },
+      "genres": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "recommendTags": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "aliases": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "recommended": {
+        "type": "boolean"
+      },
+      "duration": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "versions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][A-Za-z0-9]*$"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "released": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "duration": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "links": {
+              "type": "object",
+              "properties": {
+                "youtube": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https?://"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "niconico": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https?://"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lyrics": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https?://"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "youtube",
+                "niconico",
+                "lyrics"
+              ]
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "url": {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https?://"
+                  },
+                  "fields": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "uniqueItems": true,
+                    "minItems": 1
+                  },
+                  "checkedAt": {
+                    "type": "string",
+                    "format": "date"
+                  }
+                },
+                "required": [
+                  "url",
+                  "fields",
+                  "checkedAt"
+                ]
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "id",
+            "title",
+            "released",
+            "duration",
+            "links",
+            "sources"
+          ]
+        },
+        "uniqueItems": true
+      },
+      "publicationStatus": {
+        "enum": [
+          "published",
+          "unverified",
+          "private",
+          "notApplicable"
+        ]
+      },
+      "isPopular": {
+        "type": "boolean"
+      },
+      "isRepresentative": {
+        "type": "boolean"
+      },
+      "isNewWeeklyPick": {
+        "type": "boolean"
+      },
+      "isWeeklyPromoted": {
+        "type": "boolean"
+      },
+      "addedWeek": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}週$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "thumbnailUrl": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "legacyIds",
+      "updatedAt",
+      "checkedAt",
+      "sources",
+      "title",
+      "titleKana",
+      "released",
+      "producerIds",
+      "vocalIds",
+      "summary",
+      "links",
+      "genres",
+      "recommendTags",
+      "tags",
+      "aliases",
+      "recommended",
+      "duration",
+      "versions",
+      "publicationStatus",
+      "isPopular",
+      "isRepresentative",
+      "isNewWeeklyPick",
+      "isWeeklyPromoted",
+      "addedWeek"
+    ],
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "publicationStatus": {
+              "const": "published"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "titleKana": {
+              "type": "string",
+              "minLength": 1
+            },
+            "released": {
+              "type": "string",
+              "format": "date"
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 1
+            },
+            "genres": {
+              "minItems": 1
+            },
+            "producerIds": {
+              "minItems": 1
+            },
+            "vocalIds": {
+              "minItems": 1
+            },
+            "sources": {
+              "minItems": 1
+            },
+            "checkedAt": {
+              "type": "string",
+              "format": "date"
+            },
+            "links": {
+              "anyOf": [
+                {
+                  "properties": {
+                    "youtube": {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https?://"
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "niconico": {
+                      "type": "string",
+                      "format": "uri",
+                      "pattern": "^https?://"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  "uniqueItems": true
+}
