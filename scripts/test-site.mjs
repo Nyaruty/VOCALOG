@@ -97,6 +97,11 @@ await page('index','','songlist')
 assert.equal(element('count').textContent,expected+' 曲')
 assert.equal(element('genre').options.length,10)
 assert.equal(element('feature').options.length,10)
+const filterValues = id => element(id).options.map(option => option.value)
+assert.ok(filterValues('tag').includes('可不'))
+assert.deepEqual(filterValues('tag').filter(value =>
+  [...filterValues('genre'), ...filterValues('feature')].includes(value)
+), [])
 for(const keyword of ['VOCALOID','バラード','かっこいい']){
   element('q').fire('input',keyword)
   assert.equal(element('count').textContent,'0 曲')
