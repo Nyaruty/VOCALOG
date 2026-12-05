@@ -51,6 +51,7 @@ export async function loadJson(path) {
 
 export function headerHtml(active){
   const a = (x)=> x===active ? 'style="color:var(--text);font-weight:600;"' : ""
+  const themeIcon = document.documentElement?.getAttribute("data-theme") === "dark" ? "☀️" : "🌙"
   return `
   <header class="header">
     <div class="wrap">
@@ -59,7 +60,7 @@ export function headerHtml(active){
           <h1 class="logo">VOCALOG</h1>
           <span class="sub">ボカロを探す辞典</span>
         </a>
-        <button id="themeToggle" class="btn" aria-label="配色切り替え">🌙</button>
+        <button id="themeToggle" class="btn" aria-label="配色切り替え">${themeIcon}</button>
       </div>
       <nav class="nav">
         <a ${a("songs")} href="./index.html">曲</a>
