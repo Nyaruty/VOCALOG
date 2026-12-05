@@ -26,8 +26,7 @@
     "links": {
       "official": "https://ia-aria.com/",
       "wikipedia": "https://ja.wikipedia.org/wiki/IA_-ARIA_ON_THE_PLANETES-"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "otomachiUna",
@@ -67,8 +66,7 @@
     "links": {
       "official": "https://www.ssw.co.jp/products/vocaloid4/una",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E9%9F%B3%E8%A1%97%E3%82%A6%E3%83%8A"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "kaaiYuki",
@@ -96,8 +94,7 @@
     "links": {
       "official": "https://www.ah-soft.com/vocaloid/yuki/",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E6%AD%8C%E6%84%9B%E3%83%A6%E3%82%AD"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "kaito",
@@ -126,8 +123,7 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov3",
       "wikipedia": "https://ja.wikipedia.org/wiki/KAITO"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "kagamineRin",
@@ -159,8 +155,7 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3%E3%83%BB%E3%83%AC%E3%83%B3"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "kagamineLen",
@@ -192,8 +187,7 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3%E3%83%BB%E3%83%AC%E3%83%B3"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "kasaneTeto",
@@ -229,8 +223,7 @@
     "links": {
       "official": "https://kasaneteto.jp/",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "kafu",
@@ -258,8 +251,7 @@
     "links": {
       "official": "https://musical-isotope.kamitsubaki.jp/product/kafu/",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E5%8F%AF%E4%B8%8D"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "kamuiGakupo",
@@ -295,8 +287,7 @@
     "links": {
       "official": "https://www.ssw.co.jp/products/vocaloid4/gackpoid/",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A8%81%E3%81%8C%E3%81%8F%E3%81%BD"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "gumi",
@@ -333,8 +324,7 @@
     "links": {
       "official": "https://www.ssw.co.jp/products/vocal/gumi",
       "wikipedia": "https://ja.wikipedia.org/wiki/GUMI"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "zundamon",
@@ -382,8 +372,7 @@
     "links": {
       "official": "https://zunko.jp/",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%8C%97%E3%81%9A%E3%82%93%E5%AD%90%E3%83%BB%E3%81%9A%E3%82%93%E3%81%A0%E3%82%82%E3%82%93%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "sekai",
@@ -411,8 +400,7 @@
     "links": {
       "official": "https://musical-isotope.kamitsubaki.jp/product/sekai",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E6%98%9F%E7%95%8C"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "hatsuneMiku",
@@ -452,8 +440,7 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/mikuv6",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "flower",
@@ -480,8 +467,7 @@
     "links": {
       "official": "https://www.gynoid.co.jp/items/view/8",
       "wikipedia": "https://ja.wikipedia.org/wiki/v_flower"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "meiko",
@@ -510,8 +496,7 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3",
       "wikipedia": "https://ja.wikipedia.org/wiki/MEIKO"
-    },
-    "updatedAt": "2026-12-07"
+    }
   },
   {
     "id": "megurineLuka",
@@ -543,7 +528,6 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/lukav4x",
       "wikipedia": "https://ja.wikipedia.org/wiki/%E5%B7%A1%E9%9F%B3%E3%83%AB%E3%82%AB"
-    },
-    "updatedAt": "2026-12-07"
+    }
   }
 ]
