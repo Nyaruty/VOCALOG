@@ -33,17 +33,10 @@ function buildRecTagOptions(){
   const tags = featureTags
   
   recTagSel.innerHTML =
-    `<option value="" disabled selected hidden>タグを選択</option>` +
+    `<option value="">曲の特徴</option>` +
     tags.map(t=>`<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join("")
-
-  if(!tags.length){
-    tagHint.textContent = "まだ全体おすすめタグがありません"
-    tagListEl.innerHTML = ""
-    return
-  }
-
-  recTagSel.value = tags[0]
-  renderTag(tags[0])
+  recTagSel.value = ""
+  renderTag("")
 }
 
 function renderWeeklyPicks(){
@@ -54,16 +47,13 @@ function renderWeeklyPicks(){
 }
 
 function renderTag(tag){
-  if(!tag){
-    tagHint.textContent = "タグを選択してください"
-    tagListEl.innerHTML = `<p class="muted">上の「タグを選択」からおすすめタグを選んでね</p>`
-    return
-  }
-  const items = songs.filter(s=> s.recommended && (s.recommendTags||[]).includes(tag))
+  const items = tag
+    ? songs.filter(s=>(s.recommendTags||[]).includes(tag))
+    : songs
   const sortedItems = sortByReleasedDesc(items)
   
-  tagHint.textContent = `「${tag}」おすすめ（${items.length}曲）`
-  tagListEl.innerHTML = sortedItems.map(card).join("") || `<p class="muted">このタグの曲がまだありません</p>`
+  tagHint.textContent = `${items.length}曲`
+  tagListEl.innerHTML = sortedItems.map(card).join("") || `<p class="muted">曲がまだありません</p>`
 }
 
 async function main(){

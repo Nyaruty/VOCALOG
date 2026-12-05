@@ -1,4 +1,4 @@
-import { ja, reading, searchWords, reportError } from "./catalog.js"
+import { ja, matchesSearch, reading, searchWords, reportError } from "./catalog.js"
 import { escapeHtml, norm, qs, loadJson, headerHtml } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("producers")
@@ -29,7 +29,7 @@ function filter(){
   const items = producers
     .filter(p=>{
       const target = norm([...searchWords(p),p.summary].map(safe).join(" "))
-      return word ? target.includes(word) : true
+      return word ? matchesSearch(target,word) : true
     })
     .sort((a,b) => {
       const kana = ja(a.nameKana || a.name,b.nameKana || b.name)

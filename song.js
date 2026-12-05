@@ -29,13 +29,12 @@ async function main() {
   document.title = s.title + " - VOCALOG"
   const youtube = videoId(s.links.youtube,"youtube")
   const niconico = videoId(s.links.niconico,"niconico")
-  const duration = s.duration === null ? "" : ` · ${Math.floor(s.duration/60)}:${String(s.duration%60).padStart(2,"0")}`
   content.innerHTML = `
     <div class="songTitleLine"><h2 class="title songTitle"><span class="songTitleText">${e(s.title)}</span>
       ${reading(s.title, s.titleKana)}</h2></div>
     <p class="muted">${creditLinks(related(s.producerIds,producers),"producer")} /
       ${creditLinks(related(s.vocalIds,vocals),"vocal")}</p>
-    <p class="muted dateLabel">公開：${e(s.released)}${duration}</p>
+    <p class="muted dateLabel">公開：${e(s.released)}</p>
     <p>${e(s.summary)}</p>
     <div class="links">${links(s.links)}</div>
     <div class="tags">${[...new Set([...s.tags,...s.genres,...s.recommendTags])].map(t=>`<span class="tag">${e(t)}</span>`).join("")}</div>
