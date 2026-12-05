@@ -90,7 +90,72 @@ const ja = (a, b) => String(a || "").localeCompare(String(b || ""), "ja")
 const newest = (a,b) => (b.released || "").localeCompare(a.released || "") || ja(a.titleKana,b.titleKana)
 const related = (ids, map) => ids.map(id => map.get(id)).filter(Boolean)
 const names = rows => rows.map(row => row.name).join("・")
-const searchWords = row => [row.name,row.nameEn,row.nameKana,...(row.aliases || [])]
+const kanaPairs = {
+  きゃ:"kya",きゅ:"kyu",きょ:"kyo",ぎゃ:"gya",ぎゅ:"gyu",ぎょ:"gyo",
+  しゃ:"sha",しゅ:"shu",しょ:"sho",じゃ:"ja",じゅ:"ju",じょ:"jo",
+  ちゃ:"cha",ちゅ:"chu",ちょ:"cho",にゃ:"nya",にゅ:"nyu",にょ:"nyo",
+  ひゃ:"hya",ひゅ:"hyu",ひょ:"hyo",びゃ:"bya",びゅ:"byu",びょ:"byo",
+  ぴゃ:"pya",ぴゅ:"pyu",ぴょ:"pyo",みゃ:"mya",みゅ:"myu",みょ:"myo",
+  りゃ:"rya",りゅ:"ryu",りょ:"ryo",ふぁ:"fa",ふぃ:"fi",ふぇ:"fe",ふぉ:"fo",
+  てぃ:"ti",でぃ:"di",うぃ:"wi",うぇ:"we",うぉ:"wo",
+  ゔぁ:"va",ゔぃ:"vi",ゔぇ:"ve",ゔぉ:"vo"
+}
+const kanaSingles = {
+  あ:"a",い:"i",う:"u",え:"e",お:"o",か:"ka",き:"ki",く:"ku",け:"ke",こ:"ko",
+  が:"ga",ぎ:"gi",ぐ:"gu",げ:"ge",ご:"go",さ:"sa",し:"shi",す:"su",せ:"se",そ:"so",
+  ざ:"za",じ:"ji",ず:"zu",ぜ:"ze",ぞ:"zo",た:"ta",ち:"chi",つ:"tsu",て:"te",と:"to",
+  だ:"da",ぢ:"ji",づ:"zu",で:"de",ど:"do",な:"na",に:"ni",ぬ:"nu",ね:"ne",の:"no",
+  は:"ha",ひ:"hi",ふ:"fu",へ:"he",ほ:"ho",ば:"ba",び:"bi",ぶ:"bu",べ:"be",ぼ:"bo",
+  ぱ:"pa",ぴ:"pi",ぷ:"pu",ぺ:"pe",ぽ:"po",ま:"ma",み:"mi",む:"mu",め:"me",も:"mo",
+  や:"ya",ゆ:"yu",よ:"yo",ら:"ra",り:"ri",る:"ru",れ:"re",ろ:"ro",わ:"wa",を:"o",
+  ん:"n",ゔ:"vu",ぁ:"a",ぃ:"i",ぅ:"u",ぇ:"e",ぉ:"o"
+}
+const toHiragana = value => String(value || "").replace(/[ァ-ヶ]/g, char =>
+  String.fromCharCode(char.charCodeAt(0) - 0x60)
+)
+function romanizeKana(value) {
+  const kana = toHiragana(value)
+  let result = ""
+  let doubleNext = false
+  for (let index = 0; index < kana.length; index += 1) {
+    const char = kana[index]
+    if (char === "っ") {
+      doubleNext = true
+      continue
+    }
+    if (char === "ー") {
+      const vowel = result.match(/[aeiou]$/)?.[0]
+      if (vowel) result += vowel
+      continue
+    }
+    const pair = kanaPairs[kana.slice(index,index + 2)]
+    const syllable = pair || kanaSingles[char] || char
+    if (pair) index += 1
+    if (doubleNext) {
+      result += syllable.startsWith("ch") ? "t" : syllable.match(/^[bcdfghjklmnpqrstvwxyz]/)?.[0] || ""
+      doubleNext = false
+    }
+    result += syllable
+  }
+  return result
+}
+const searchWords = row => [
+  row.name,row.nameEn,row.nameKana,romanizeKana(row.nameKana),row.id,
+  ...(row.aliases || []),...(row.legacyIds || [])
+]
+function searchKey(value) {
+  return norm(String(value || "").normalize("NFKD").replace(/\p{M}/gu,""))
+    .replace(/[^\p{L}\p{N}]+/gu, "")
+    .replace(/(?:c|t)ya/g,"cha").replace(/(?:c|t)yu/g,"chu").replace(/(?:c|t)yo/g,"cho")
+    .replace(/sya/g,"sha").replace(/syu/g,"shu").replace(/syo/g,"sho")
+    .replace(/(?:j|z)ya/g,"ja").replace(/(?:j|z)yu/g,"ju").replace(/(?:j|z)yo/g,"jo")
+    .replace(/si/g,"shi").replace(/ti/g,"chi").replace(/tu/g,"tsu").replace(/hu/g,"fu")
+    .replace(/zi/g,"ji").replace(/di/g,"ji").replace(/du/g,"zu").replace(/d?zu/g,"zu").replace(/wo/g,"o")
+    .replace(/l/g,"r").replace(/v/g,"b").replace(/n{2,}/g,"n")
+    .replace(/aa/g,"a").replace(/ee/g,"e").replace(/ei/g,"e")
+    .replace(/ou/g,"o").replace(/oo/g,"o").replace(/uu/g,"u").replace(/ii/g,"i")
+}
+const matchesSearch = (target, query) => searchKey(target).includes(searchKey(query))
 const systems = row => row.voiceSystems.map(x => x.name).join(" / ")
 const empty = '<p class="muted">該当するデータはありません。</p>'
 const isKanaOnly = value => /^(?:[ぁ-ゖー・･\s]+|[ァ-ヺー・･\s]+)$/.test(String(value || ""))
@@ -141,11 +206,11 @@ function songCard(song, producers, vocals) {
 }
 
 
-return {byId,lookup,ja,newest,related,names,searchWords,systems,empty,isKanaOnly,reading,link,options,loadCatalog,reportError,songCard}
+return {byId,lookup,ja,newest,related,names,romanizeKana,searchWords,searchKey,matchesSearch,systems,empty,isKanaOnly,reading,link,options,loadCatalog,reportError,songCard}
 })()
 const pages = {"songlist":()=>{
 const { headerHtml, norm, qs } = modules.app
-const { empty, ja, loadCatalog, newest, options, related, reportError, searchWords, songCard } = modules.catalog
+const { empty, ja, loadCatalog, matchesSearch, newest, options, related, reportError, romanizeKana, searchWords, songCard } = modules.catalog
 qs("header").innerHTML = headerHtml("songs")
 
 async function main() {
@@ -156,13 +221,13 @@ async function main() {
   options(genre, config.genres)
   options(feature, config.recommendTags)
   const search = new Map(songs.map(s => [s.id, norm([
-    s.title,s.titleKana,...s.aliases,
+    s.title,s.titleKana,romanizeKana(s.titleKana),s.id,...s.aliases,...(s.legacyIds || []),
     ...related(s.producerIds,producers).flatMap(searchWords),
     ...related(s.vocalIds,vocals).flatMap(searchWords)
   ].join(" "))]))
   function render() {
     const word = norm(q.value.trim())
-    const rows = songs.filter(s => search.get(s.id).includes(word)
+    const rows = songs.filter(s => matchesSearch(search.get(s.id),word)
       && (!tag.value || s.tags.includes(tag.value))
       && (!genre.value || s.genres.includes(genre.value))
       && (!feature.value || s.recommendTags.includes(feature.value)))
@@ -212,13 +277,12 @@ async function main() {
   document.title = s.title + " - VOCALOG"
   const youtube = videoId(s.links.youtube,"youtube")
   const niconico = videoId(s.links.niconico,"niconico")
-  const duration = s.duration === null ? "" : ` · ${Math.floor(s.duration/60)}:${String(s.duration%60).padStart(2,"0")}`
   content.innerHTML = `
     <div class="songTitleLine"><h2 class="title songTitle"><span class="songTitleText">${e(s.title)}</span>
       ${reading(s.title, s.titleKana)}</h2></div>
     <p class="muted">${creditLinks(related(s.producerIds,producers),"producer")} /
       ${creditLinks(related(s.vocalIds,vocals),"vocal")}</p>
-    <p class="muted dateLabel">公開：${e(s.released)}${duration}</p>
+    <p class="muted dateLabel">公開：${e(s.released)}</p>
     <p>${e(s.summary)}</p>
     <div class="links">${links(s.links)}</div>
     <div class="tags">${[...new Set([...s.tags,...s.genres,...s.recommendTags])].map(t=>`<span class="tag">${e(t)}</span>`).join("")}</div>
@@ -380,17 +444,10 @@ function buildRecTagOptions(){
   const tags = featureTags
   
   recTagSel.innerHTML =
-    `<option value="" disabled selected hidden>タグを選択</option>` +
+    `<option value="">曲の特徴</option>` +
     tags.map(t=>`<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join("")
-
-  if(!tags.length){
-    tagHint.textContent = "まだ全体おすすめタグがありません"
-    tagListEl.innerHTML = ""
-    return
-  }
-
-  recTagSel.value = tags[0]
-  renderTag(tags[0])
+  recTagSel.value = ""
+  renderTag("")
 }
 
 function renderWeeklyPicks(){
@@ -401,16 +458,13 @@ function renderWeeklyPicks(){
 }
 
 function renderTag(tag){
-  if(!tag){
-    tagHint.textContent = "タグを選択してください"
-    tagListEl.innerHTML = `<p class="muted">上の「タグを選択」からおすすめタグを選んでね</p>`
-    return
-  }
-  const items = songs.filter(s=> s.recommended && (s.recommendTags||[]).includes(tag))
+  const items = tag
+    ? songs.filter(s=>(s.recommendTags||[]).includes(tag))
+    : songs
   const sortedItems = sortByReleasedDesc(items)
   
-  tagHint.textContent = `「${tag}」おすすめ（${items.length}曲）`
-  tagListEl.innerHTML = sortedItems.map(card).join("") || `<p class="muted">このタグの曲がまだありません</p>`
+  tagHint.textContent = `${items.length}曲`
+  tagListEl.innerHTML = sortedItems.map(card).join("") || `<p class="muted">曲がまだありません</p>`
 }
 
 async function main(){
@@ -912,7 +966,7 @@ return {}
 
 },
 "producers":()=>{
-const { ja, reading, searchWords, reportError } = modules.catalog
+const { ja, matchesSearch, reading, searchWords, reportError } = modules.catalog
 const { escapeHtml, norm, qs, loadJson, headerHtml } = modules.app
 document.getElementById("header").innerHTML = headerHtml("producers")
 
@@ -942,7 +996,7 @@ function filter(){
   const items = producers
     .filter(p=>{
       const target = norm([...searchWords(p),p.summary].map(safe).join(" "))
-      return word ? target.includes(word) : true
+      return word ? matchesSearch(target,word) : true
     })
     .sort((a,b) => {
       const kana = ja(a.nameKana || a.name,b.nameKana || b.name)
