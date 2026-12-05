@@ -33,7 +33,7 @@ function buildRecTagOptions(){
   const tags = featureTags
   
   recTagSel.innerHTML =
-    `<option value="">曲の特徴</option>` +
+    `<option value="">特徴</option>` +
     tags.map(t=>`<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join("")
   recTagSel.value = ""
   renderTag("")
