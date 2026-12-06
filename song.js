@@ -32,8 +32,7 @@ async function main() {
   content.innerHTML = `
     <div class="songTitleLine"><h2 class="title songTitle"><span class="songTitleText">${e(s.title)}</span>
       ${reading(s.title, s.titleKana)}</h2></div>
-    <p class="muted">${creditLinks(related(s.producerIds,producers),"producer")}／
-    　${creditLinks(related(s.vocalIds,vocals),"vocal")}</p>
+    <p class="muted">${creditLinks(related(s.producerIds,producers),"producer")}／${creditLinks(related(s.vocalIds,vocals),"vocal")}</p>
     <p class="muted dateLabel">公開：${e(s.released)}</p>
     <p>${e(s.summary)}</p>
     <div class="links">${links(s.links)}</div>
