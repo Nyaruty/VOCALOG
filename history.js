@@ -1,4 +1,5 @@
 import { escapeHtml, norm, qs, loadJson, headerHtml } from "./app.js"
+import { matchesSearch, searchAliases } from "./catalog.js"
 
 document.getElementById("header").innerHTML = headerHtml("history")
 
@@ -59,7 +60,9 @@ function filter(){
   const rows = items.filter(x=>{
     const hitYear = y ? x.date.startsWith(`${y}-`) : true
     const target = norm(`${x.date} ${formatYear(x.date)} ${formatMonthDay(x.date)} ${x.title} ${x.summary||""}`)
-    const hitWord = word ? target.includes(word) : true
+    const hitWord = !word || target.includes(word) ||
+      /[a-z0-9ぁ-ゖ]/i.test(word) &&
+      [target, ...searchAliases(x)].some(value => matchesSearch(value, word))
     return hitYear && hitWord
   }).sort((a,b)=> b.date.localeCompare(a.date) || a.id.localeCompare(b.id))
 

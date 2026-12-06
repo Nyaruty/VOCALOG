@@ -55,9 +55,12 @@ export function romanizeKana(value) {
   }
   return result
 }
+export const searchAliases = row => (row.aliases || []).flatMap(alias => [
+  alias, romanizeKana(norm(alias))
+])
 export const searchWords = row => [
   row.name,row.nameEn,row.nameKana,romanizeKana(row.nameKana),row.id,
-  ...(row.aliases || []),...(row.legacyIds || [])
+  ...searchAliases(row),...(row.legacyIds || [])
 ]
 export function searchKey(value) {
   return norm(String(value || "").normalize("NFKD").replace(/\p{M}/gu,""))
