@@ -13,7 +13,6 @@
     "voiceProvider": "Lia",
     "released": "2012-01-27",
     "developer": "1st PLACE",
-    "publisher": "",
     "summary": "透明感のある高音と伸びやかな歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://ia-aria.com",
@@ -36,7 +35,6 @@
     "voiceProvider": "田中あいみ",
     "released": "2016-07-30",
     "developer": "インターネット",
-    "publisher": "インターネット",
     "summary": "明るく元気な歌声と甘くかわいらしい歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://otomachiuna.jp",
@@ -56,7 +54,6 @@
     "voiceProvider": "非公開",
     "released": "2009-12-04",
     "developer": "AH-Software",
-    "publisher": "AH-Software",
     "summary": "幼く素朴で柔らかな歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://www.ah-soft.com/vocaloid/yuki",
@@ -76,7 +73,6 @@
     "voiceProvider": "風雅なおと",
     "released": "2006-02-17",
     "developer": "ヤマハ / クリプトン・フューチャー・メディア",
-    "publisher": "クリプトン・フューチャー・メディア",
     "summary": "優しく温かみのある伸びやかな男性の歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov3",
@@ -92,47 +88,35 @@
     "voiceSystems": [
       {"name": "VOCALOID2","type": "song"},
       {"name": "VOCALOID4","type": "song"}
+      {"name": "NT","type": "song"}
     ],
+    "voiceProvider": "下田麻美",
     "released": "2007-12-27",
     "developer": "クリプトン・フューチャー・メディア",
-    "publisher": "クリプトン・フューチャー・メディア",
-    "voiceProvider": "下田麻美",
-    "summary": "明るく張りがあり、高音が鮮やかに響きます",
+    "summary": "明るく力強い歌声と張りのある高音が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
-      "wikipedia": "https://ja.wikipedia.org/wiki/%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3%E3%83%BB%E3%83%AC%E3%83%B3"
+      "wikipedia": "https://ja.wikipedia.org/wiki/鏡音リン・レン"
     }
   },
   {
     "id": "kagamineLen",
-    "legacyIds": [
-      "KagamineLen"
-    ],
     "name": "鏡音レン",
     "nameEn": "Kagamine Len",
     "nameKana": "かがみねれん",
-    "aliases": [
-      "鏡音レン (Kagamine Len)",
-      "Kagamine Len"
-    ],
+    "aliases": [""],
     "voiceSystems": [
-      {
-        "name": "VOCALOID2",
-        "type": "song"
-      },
-      {
-        "name": "VOCALOID4",
-        "type": "song"
-      }
+      {"name": "VOCALOID2","type": "song"},
+      {"name": "VOCALOID4","type": "song"}
+      {"name": "NT","type": "song"}
     ],
+    "voiceProvider": "下田麻美",
     "released": "2007-12-27",
     "developer": "クリプトン・フューチャー・メディア",
-    "publisher": "クリプトン・フューチャー・メディア",
-    "voiceProvider": "下田麻美",
-    "summary": "歯切れのよい発音と力のある少年風の声が特徴",
+    "summary": "少年らしい爽やかで力強い歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
-      "wikipedia": "https://ja.wikipedia.org/wiki/%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3%E3%83%BB%E3%83%AC%E3%83%B3"
+      "wikipedia": "https://ja.wikipedia.org/wiki/鏡音リン・レン"
     }
   },
   {
