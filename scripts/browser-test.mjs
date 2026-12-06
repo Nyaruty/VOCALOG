@@ -67,7 +67,6 @@ try {
   await cdp('Runtime.enable')
   await cdp('Page.enable')
   await cdp('Network.enable')
-  // The offline UI test deliberately blocks third-party embeds and links.
   await cdp('Network.setBlockedURLs',{urls:['https://*','http://www.*']})
   const run=async expression=>{
     const response=await cdp('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true})
