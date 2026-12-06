@@ -18,7 +18,10 @@ function render(items){
         ${escapeHtml(v.name)}
         ${reading(v.name, v.nameKana)}
       </h2>
-      <p class="muted">${escapeHtml(systems(v))}</p>
+      <p class="muted">${escapeHtml(v.voiceSystems
+        .filter(system => system.type === "song")
+        .map(system => system.name)
+        .join(" / "))}</p>
     </a>
   `).join("")
 }
