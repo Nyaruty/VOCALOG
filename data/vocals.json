@@ -6,9 +6,9 @@
     "nameKana": "いあ",
     "aliases": ["イア"],
     "voiceSystems": [
-      {"name": "VOCALOID3","type": "song"},
-      {"name": "CeVIO Creative Studio","type": "talk"},
-      {"name": "CeVIO AI","type": "both"}
+      {"name": "VOCALOID3", "type": "song"},
+      {"name": "CeVIO Creative Studio", "type": "talk"},
+      {"name": "CeVIO AI", "type": "both"}
     ],
     "voiceProvider": "Lia",
     "released": "2012-01-27",
@@ -24,13 +24,13 @@
     "name": "音街ウナ",
     "nameEn": "Otomachi Una",
     "nameKana": "おとまちうな",
-    "aliases": [""],
+    "aliases": ["OtomatiUna"],
     "voiceSystems": [
-      {"name": "VOCALOID4","type": "song"},
-      {"name": "VOCALOID6 AI","type": "song"},
-      {"name": "VOICEROID2","type": "talk"},
-      {"name": "Synthesizer V AI","type": "song"},
-      {"name": "VOICEPEAK","type": "talk"}
+      {"name": "VOCALOID4", "type": "song"},
+      {"name": "VOCALOID6 AI", "type": "song"},
+      {"name": "VOICEROID2", "type": "talk"},
+      {"name": "Synthesizer V AI", "type": "song"},
+      {"name": "VOICEPEAK", "type": "talk"}
     ],
     "voiceProvider": "田中あいみ",
     "released": "2016-07-30",
@@ -48,8 +48,8 @@
     "nameKana": "かあいゆき",
     "aliases": [""],
     "voiceSystems": [
-      {"name": "VOCALOID2","type": "song"},
-      {"name": "VOCALOID4","type": "song"}
+      {"name": "VOCALOID2", "type": "song"},
+      {"name": "VOCALOID4", "type": "song"}
     ],
     "voiceProvider": "非公開",
     "released": "2009-12-04",
@@ -67,8 +67,8 @@
     "nameKana": "かいと",
     "aliases": ["カイト"],
     "voiceSystems": [
-      {"name": "VOCALOID","type": "song"},
-      {"name": "VOCALOID3","type": "song"}
+      {"name": "VOCALOID", "type": "song"},
+      {"name": "VOCALOID3", "type": "song"}
     ],
     "voiceProvider": "風雅なおと",
     "released": "2006-02-17",
@@ -84,11 +84,11 @@
     "name": "鏡音リン",
     "nameEn": "Kagamine Rin",
     "nameKana": "かがみねりん",
-    "aliases": [""],
+    "aliases": ["KagamineLin"],
     "voiceSystems": [
-      {"name": "VOCALOID2","type": "song"},
-      {"name": "VOCALOID4","type": "song"}
-      {"name": "NT","type": "song"}
+      {"name": "VOCALOID2", "type": "song"},
+      {"name": "VOCALOID4", "type": "song"}
+      {"name": "NT", "type": "song"}
     ],
     "voiceProvider": "下田麻美",
     "released": "2007-12-27",
@@ -104,11 +104,11 @@
     "name": "鏡音レン",
     "nameEn": "Kagamine Len",
     "nameKana": "かがみねれん",
-    "aliases": [""],
+    "aliases": ["KagamineRen"],
     "voiceSystems": [
-      {"name": "VOCALOID2","type": "song"},
-      {"name": "VOCALOID4","type": "song"}
-      {"name": "NT","type": "song"}
+      {"name": "VOCALOID2", "type": "song"},
+      {"name": "VOCALOID4", "type": "song"}
+      {"name": "NT", "type": "song"}
     ],
     "voiceProvider": "下田麻美",
     "released": "2007-12-27",
@@ -126,10 +126,10 @@
     "nameKana": "かさねてと",
     "aliases": [""],
     "voiceSystems": [
-      {"name": "UTAU","type": "song"},
-      {"name": "Synthesizer V AI","type": "song"},
-      {"name": "Synthesizer V 2 AI","type": "song"},
-      {"name": "TALQu","type": "talk"},
+      {"name": "UTAU", "type": "song"},
+      {"name": "Synthesizer V AI", "type": "song"},
+      {"name": "Synthesizer V 2 AI", "type": "song"},
+      {"name": "TALQu", "type": "talk"},
       {"name": "VOICEPEAK", "type": "talk"}
     ],
     "voiceProvider": "小山乃舞世",
