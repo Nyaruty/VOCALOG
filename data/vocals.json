@@ -24,7 +24,7 @@
     "name": "音街ウナ",
     "nameEn": "Otomachi Una",
     "nameKana": "おとまちうな",
-    "aliases": ["ウナ"],
+    "aliases": [""],
     "voiceSystems": [
       {"name": "VOCALOID4","type": "song"},
       {"name": "VOCALOID6 AI","type": "song"},
@@ -46,7 +46,7 @@
     "name": "歌愛ユキ",
     "nameEn": "Kaai Yuki",
     "nameKana": "かあいゆき",
-    "aliases": ["ユキ"],
+    "aliases": [""],
     "voiceSystems": [
       {"name": "VOCALOID2","type": "song"},
       {"name": "VOCALOID4","type": "song"}
@@ -84,7 +84,7 @@
     "name": "鏡音リン",
     "nameEn": "Kagamine Rin",
     "nameKana": "かがみねりん",
-    "aliases": ["リン"],
+    "aliases": [""],
     "voiceSystems": [
       {"name": "VOCALOID2","type": "song"},
       {"name": "VOCALOID4","type": "song"}
@@ -121,52 +121,32 @@
   },
   {
     "id": "kasaneTeto",
-    "legacyIds": [
-      "KasaneTeto"
-    ],
     "name": "重音テト",
     "nameEn": "Kasane Teto",
     "nameKana": "かさねてと",
-    "aliases": [
-      "重音テト (Kasane Teto)",
-      "Kasane Teto"
-    ],
+    "aliases": [""],
     "voiceSystems": [
-      {
-        "name": "UTAU",
-        "type": "song"
-      },
-      {
-        "name": "Synthesizer V AI",
-        "type": "song"
-      },
-      {
-        "name": "Synthesizer V 2 AI",
-        "type": "song"
-      }
+      {"name": "UTAU","type": "song"},
+      {"name": "Synthesizer V AI","type": "song"},
+      {"name": "Synthesizer V 2 AI","type": "song"},
+      {"name": "TALQu","type": "talk"},
+      {"name": "VOICEPEAK", "type": "talk"}
     ],
-    "released": "2008-04-01",
-    "developer": null,
-    "publisher": null,
     "voiceProvider": "小山乃舞世",
-    "summary": "明るい輪郭と個性的な抑揚が耳に残る歌声",
+    "released": "2008-04-01",
+    "developer": "ツインドリル / AH-Software",
+    "summary": "明るく力強い歌声と独特の響きが特徴のバーチャル・シンガー",
     "links": {
-      "official": "https://kasaneteto.jp/",
-      "wikipedia": "https://ja.wikipedia.org/wiki/%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88"
+      "official": "https://kasaneteto.jp",
+      "wikipedia": "https://ja.wikipedia.org/wiki/重音テト"
     }
   },
   {
     "id": "kafu",
-    "legacyIds": [
-      "KAFU"
-    ],
     "name": "可不",
     "nameEn": "KAFU",
     "nameKana": "かふ",
-    "aliases": [
-      "可不 (KAFU)",
-      "KAFU"
-    ],
+    "aliases": ["カフ"],
     "voiceSystems": [
       {
         "name": "CeVIO AI",
