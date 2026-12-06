@@ -37,7 +37,7 @@ export async function loadJson(path) {
       const valid = key === "config"
         ? Array.isArray(data?.genres) && Array.isArray(data?.recommendTags)
         : Array.isArray(data) && (key !== "songs" || data.every(song => typeof song?.publicationStatus === "string"))
-          && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems)))
+          && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems) && vocal.voiceSystems.length > 0 && vocal.voiceSystems.every(name => typeof name === "string" && name.trim())))
       if (!valid) throw new Error("データ形式が異なります")
     } catch {
       data = (await fallbackData())?.[key]
@@ -45,7 +45,6 @@ export async function loadJson(path) {
   }
   if (data === undefined) throw new Error(path + " のデータがありません")
   if (key === "songs") return data.filter(song => song.publicationStatus === "published")
-  if (key === "vocals") return data.filter(vocal => vocal.voiceSystems.some(system => system.type === "song" || system.type === "both"))
   return data
 }
 

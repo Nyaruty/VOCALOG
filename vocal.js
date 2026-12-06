@@ -26,8 +26,6 @@ async function main(){
 
     document.title = `${v.name} - VOCALOG`
 
-    const singing = v.voiceSystems.filter(system => system.type === "song" || system.type === "both")
-    const talking = v.voiceSystems.filter(system => system.type === "talk" || system.type === "both")
     const links = v.links || {}
     const linkHtml = `
       <div class="links">
@@ -41,7 +39,7 @@ async function main(){
         ${escapeHtml(v.name)}
         ${reading(v.name, v.nameKana)}
       </h2>
-      ${singing.length ? `<p class="muted">エンジン：${escapeHtml(singing.map(system => system.name).join("／"))}</p>` : ""}
+      <p class="muted">エンジン：${escapeHtml(v.voiceSystems.join("／"))}</p>
       ${v.voiceProvider ? `<p class="muted">声：${escapeHtml(v.voiceProvider)}</p>` : ""}
       ${v.released ? `<p class="muted">発売：${escapeHtml(v.released)}</p>` : ""}
       ${v.developer ? `<p class="muted">開発：${escapeHtml(v.developer)}</p>` : ""}

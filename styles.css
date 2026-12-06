@@ -210,20 +210,6 @@ iframe{
   border-radius:10px;
 }
 
-.footer{
-  margin:24px 0 40px;
-  color:var(--muted);
-  font-size:12px;
-}
-
-.notice{
-  padding:12px;
-  border:1px dashed var(--border);
-  border-radius:12px;
-  margin-top:14px;
-  color:var(--muted);
-}
-
 .reading{
   font-size:0.75em;
   color:var(--muted);
@@ -285,15 +271,6 @@ iframe{
 
 .songTitleLine .songTitleText{
   font-weight:800;
-}
-
-.songTitleLine .titleArrow{
-  color:var(--muted);
-  font-weight:600;
-}
-
-.songTitleLine .songBadges .pill{
-  margin-left:0;
 }
 
 .selectWrap{
@@ -376,7 +353,6 @@ html {
 
 .songMedia iframe { display:block; width:100%; aspect-ratio:16/9; height:auto; margin-top:12px; }
 .songFallback { width:100%; height:auto; margin-top:12px; }
-.sourceDetails { margin-top:12px; overflow-wrap:anywhere; }
 .row { flex-wrap:wrap; }
 .producerControls { display:grid; grid-template-columns:1fr; gap:14px; }
 .producerControl { display:flex; flex-direction:column; gap:8px; min-width:0; }

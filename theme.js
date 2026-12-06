@@ -15,12 +15,10 @@ function applyTheme(t){
   setIcon()
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-  let saved = "light"
-  try { saved = localStorage.getItem(key) || saved } catch {}
-  root.setAttribute("data-theme", saved)
-  setIcon()
-})
+let saved = "light"
+try { saved = localStorage.getItem(key) || saved } catch {}
+root.setAttribute("data-theme", saved)
+
 
 document.addEventListener("click", (e)=>{
   if(e.target && e.target.id === "themeToggle"){

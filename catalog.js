@@ -75,9 +75,8 @@ export function searchKey(value) {
     .replace(/ou/g,"o").replace(/oo/g,"o").replace(/uu/g,"u").replace(/ii/g,"i")
 }
 export const matchesSearch = (target, query) => searchKey(target).includes(searchKey(query))
-export const systems = row => row.voiceSystems.map(x => x.name).join(" / ")
 export const empty = '<p class="muted">該当するデータはありません。</p>'
-export const isKanaOnly = value => /^(?:[ぁ-ゖー・･\s]+|[ァ-ヺー・･\s]+)$/.test(String(value || ""))
+const isKanaOnly = value => /^(?:[ぁ-ゖー・･\s]+|[ァ-ヺー・･\s]+)$/.test(String(value || ""))
 export const reading = (name, nameKana) =>
   nameKana && !isKanaOnly(name)
     ? `<span class="reading">（${e(nameKana)}）</span>`

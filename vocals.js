@@ -1,4 +1,4 @@
-import { reading, systems, searchWords, reportError, matchesSearch } from "./catalog.js"
+import { reading, searchWords, reportError, matchesSearch } from "./catalog.js"
 import { escapeHtml, norm, qs, loadJson, headerHtml } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("vocals")
@@ -18,10 +18,7 @@ function render(items){
         ${escapeHtml(v.name)}
         ${reading(v.name, v.nameKana)}
       </h2>
-      <p class="muted">${escapeHtml(v.voiceSystems
-        .filter(system => system.type === "song" || system.type === "both")
-        .map(system => system.name)
-        .join("／"))}</p>
+      <p class="muted">${escapeHtml(v.voiceSystems.join("／"))}</p>
     </a>
   `).join("")
 }
@@ -30,11 +27,7 @@ function filter(){
   const word = norm(q.value.trim())
   const items = vocals
     .filter(v=>{
-      const engineNames = v.voiceSystems
-        .filter(system => system.type === "song" || system.type === "both")
-        .map(system => system.name)
-
-      const target = norm([...searchWords(v), ...engineNames].join(" "))
+      const target = norm([...searchWords(v), ...v.voiceSystems].join(" "))
       return word ? matchesSearch(target, word) : true
     })
     .sort((a,b)=> safe(a.nameKana||a.name).localeCompare(safe(b.nameKana||b.name),"ja"))

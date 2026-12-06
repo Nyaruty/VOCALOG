@@ -5,13 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ボカロP - VOCALOG</title>
 
-  <script>
-    (function() {
-      let saved = "light";
-      try { saved = localStorage.getItem("vocalog-theme") || saved; } catch {}
-      document.documentElement.setAttribute("data-theme", saved);
-    })();
-  </script>
+  <script src="./theme.js"></script>
   
   <link rel="stylesheet" href="./styles.css" />
 </head>
@@ -36,7 +30,6 @@
     </div>
   </main>
 
-  <script src="./theme.js"></script>
   <script src="./page-loader.js" data-page="producer" defer></script>
 </body>
 </html>
