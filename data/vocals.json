@@ -1,26 +1,14 @@
 [
   {
     "id": "ia",
-    "legacyIds": [
-      "IA"
-    ],
     "name": "IA",
     "nameEn": "IA",
     "nameKana": "いあ",
     "aliases": [],
-    "voiceSystems": [
-      {
-        "name": "VOCALOID3",
-        "type": "song"
-      },
-      {
-        "name": "CeVIO AI",
-        "type": "song"
-      }
-    ],
+    "voiceSystems": [{"name": "VOCALOID3","type": "song"},{"name": "CeVIO AI","type": "both"}],
     "released": "2012-01-27",
     "developer": "1st PLACE",
-    "publisher": null,
+    "publisher": "",
     "voiceProvider": "Lia",
     "summary": "透明感のある高音と伸びやかな響きが特徴",
     "links": {
