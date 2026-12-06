@@ -21,7 +21,7 @@ function render(items){
       <p class="muted">${escapeHtml(v.voiceSystems
         .filter(system => system.type === "song" || system.type === "both")
         .map(system => system.name)
-        .join(" / "))}</p>
+        .join("／"))}</p>
     </a>
   `).join("")
 }
