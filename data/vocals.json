@@ -87,7 +87,7 @@
     "aliases": ["KagamineLin"],
     "voiceSystems": [
       {"name": "VOCALOID2", "type": "song"},
-      {"name": "VOCALOID4", "type": "song"}
+      {"name": "VOCALOID4", "type": "song"},
       {"name": "NT", "type": "song"}
     ],
     "voiceProvider": "下田麻美",
