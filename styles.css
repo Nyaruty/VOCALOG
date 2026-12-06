@@ -12,6 +12,9 @@ html {
   --link:#8a285c;
   --accent:#a73372;
   --tint:#f9deec;
+  --select-bg:#d5efff;
+  --select-text:#223853;
+  --select-border:#789ab2;
   --shadow:0 6px 20px #35226c0c;
 }
 
@@ -19,12 +22,12 @@ html {
   color-scheme:dark;
   --bg:#211530;
   --card:#302042;
-  --text:#f5efff;
-  --muted:#c3bad7;
-  --border:#413959;
+  --text:#fff7ff;
+  --muted:#e2d4ef;
+  --border:#8a70a2;
   --link:#cbb7ff;
   --accent:#d1aaff;
-  --tint:#352852;
+  --tint:#4b3566;
   --shadow:0 6px 20px #09071b42;
 }
 
@@ -309,10 +312,10 @@ iframe{
   appearance:none;
   -webkit-appearance:none;
   -moz-appearance:none;
-  background:var(--card);
+  background:var(--select-bg);
   background-image:none !important;
-  color:var(--text);
-  border:1px solid var(--border);
+  color:var(--select-text);
+  border:1px solid var(--select-border);
   border-radius:10px;
   font-size:16px;
 }
@@ -325,7 +328,7 @@ iframe{
   transform:translateY(-50%);
   border-left:6px solid transparent;
   border-right:6px solid transparent;
-  border-top:8px solid var(--text);
+  border-top:8px solid var(--select-text);
   pointer-events:none;
 }
 
@@ -398,10 +401,12 @@ html {
 }
 
 @media (max-width:899px){
-  .producerControls,
-  .historyControls{ grid-template-columns:minmax(0,2fr) minmax(0,3fr); }
   .producerControls .input,
-  .historyControls .input{ padding-inline:8px; }
+  .historyControls .input{ padding-inline:6px; font-size:14px; }
+  .producerControls select,
+  .historyControls select{ padding:12px 24px 12px 6px; font-size:14px; }
+  .producerControls .selectWrap::after,
+  .historyControls .selectWrap::after{ right:9px; border-left-width:4px; border-right-width:4px; border-top-width:6px; }
 }
 
 
