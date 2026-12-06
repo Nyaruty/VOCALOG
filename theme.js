@@ -5,7 +5,7 @@ function setIcon() {
   const btn = document.getElementById("themeToggle")
   if (!btn) return
   const theme = root.getAttribute("data-theme") || "light"
-  btn.textContent = theme === "dark" ? "❤️" : "💜"
+  btn.textContent = theme === "dark" ? "🩷" : "💜"
   btn.setAttribute("aria-label", theme === "dark" ? "ライトモードに切り替え" : "ダークモードに切り替え")
 }
 

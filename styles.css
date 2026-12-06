@@ -10,9 +10,8 @@ html {
   --muted:#6c4e65;
   --border:#ead0df;
   --link:#8a285c;
-  --accent:#28799c;
+  --accent:#a73372;
   --tint:#f9deec;
-  --sky:#e0f5ff;
   --shadow:0 6px 20px #35226c0c;
 }
 
@@ -24,9 +23,8 @@ html {
   --muted:#c3bad7;
   --border:#413959;
   --link:#cbb7ff;
-  --accent:#91dfff;
+  --accent:#d1aaff;
   --tint:#352852;
-  --sky:#23465c;
   --shadow:0 6px 20px #09071b42;
 }
 
@@ -102,7 +100,7 @@ body{
 }
 
 .nav a:hover{
-  background:var(--sky);
+  background:var(--tint);
   color:var(--text);
 }
 
@@ -383,8 +381,27 @@ html {
 .producerControl { display:flex; flex-direction:column; gap:8px; min-width:0; }
 .producerControl label { color:var(--muted); font-size:14px; font-weight:700; }
 .producerControl select, .producerControl .input { width:100%; min-height:46px; }
-@media (min-width:900px) {
-  .producerControls { grid-template-columns:1fr 1fr; }
+.producerControls,
+.historyControls,
+.recommendControls{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:center;
+}
+
+.producerControls .selectWrap,
+.historyControls .selectWrap,
+.recommendControls .selectWrap{ min-width:0; }
+
+.recommendControls .selectWrap{
+  justify-self:end;
+  width:min(100%,240px);
+}
+
+@media (max-width:899px){
+  .producerControls,
+  .historyControls{ grid-template-columns:minmax(0,2fr) minmax(0,3fr); }
+  .producerControls .input,
+  .historyControls .input{ padding-inline:8px; }
 }
 
 
@@ -401,10 +418,6 @@ html {
 :where(a,button,input,select,textarea):focus-visible{
   outline:2px solid var(--accent);
   outline-offset:3px;
-}
-
-@media (min-width:900px){
-  .songFilters .row{ grid-template-columns:repeat(4,minmax(0,1fr)); }
 }
 
 @media (max-width:899px){

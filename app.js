@@ -52,7 +52,7 @@ export async function loadJson(path) {
 export function headerHtml(active){
   const a = (x)=> x===active ? 'aria-current="page"' : ""
   const dark = document.documentElement?.getAttribute("data-theme") === "dark"
-  const themeIcon = dark ? "❤️" : "💜"
+  const themeIcon = dark ? "🩷" : "💜"
   return `
   <header class="header">
     <div class="wrap">
