@@ -83,17 +83,6 @@
           }
         ]
       },
-      "publisher": {
-        "anyOf": [
-          {
-            "type": "string",
-            "minLength": 1
-          },
-          {
-            "type": "null"
-          }
-        ]
-      },
       "voiceProvider": {
         "anyOf": [
           {
@@ -183,7 +172,6 @@
       "summary",
       "released",
       "developer",
-      "publisher",
       "voiceProvider",
       "links",
       "voiceSystems"
