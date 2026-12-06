@@ -45,7 +45,7 @@ export async function loadJson(path) {
   }
   if (data === undefined) throw new Error(path + " のデータがありません")
   if (key === "songs") return data.filter(song => song.publicationStatus === "published")
-  if (key === "vocals") return data.filter(vocal => vocal.voiceSystems.some(system => system.type === "song"))
+  if (key === "vocals") return data.filter(vocal => vocal.voiceSystems.some(system => system.type === "song" || system.type === "both"))
   return data
 }
 
