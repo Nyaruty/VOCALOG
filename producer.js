@@ -16,7 +16,7 @@ function getVocalText(song, vMap) {
     return song.vocalIds
       .map(id => vMap.get(id))
       .filter(Boolean)
-      .join(" / ")
+      .join("／")
   }
   return "不明"
 }
