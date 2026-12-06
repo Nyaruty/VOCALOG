@@ -7,13 +7,13 @@
     "aliases": ["イア"],
     "voiceSystems": [
       {"name": "VOCALOID3","type": "song"},
-      {"name": "CeVIO Creative Studio", "type": "talk"},
+      {"name": "CeVIO Creative Studio","type": "talk"},
       {"name": "CeVIO AI","type": "both"}
     ],
+    "voiceProvider": "Lia",
     "released": "2012-01-27",
     "developer": "1st PLACE",
     "publisher": "",
-    "voiceProvider": "Lia",
     "summary": "透明感のある高音と伸びやかな歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://ia-aria.com",
@@ -29,14 +29,14 @@
     "voiceSystems": [
       {"name": "VOCALOID4","type": "song"},
       {"name": "VOCALOID6 AI","type": "song"},
-      {"name": "VOICEROID2", "type": "talk"},
+      {"name": "VOICEROID2","type": "talk"},
       {"name": "Synthesizer V AI","type": "song"},
       {"name": "VOICEPEAK","type": "talk"}
     ],
+    "voiceProvider": "田中あいみ",
     "released": "2016-07-30",
     "developer": "インターネット",
     "publisher": "インターネット",
-    "voiceProvider": "田中あいみ",
     "summary": "明るく元気な歌声と甘くかわいらしい歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://otomachiuna.jp",
@@ -45,56 +45,39 @@
   },
   {
     "id": "kaaiYuki",
-    "legacyIds": [
-      "KaaiYuki"
-    ],
     "name": "歌愛ユキ",
     "nameEn": "Kaai Yuki",
     "nameKana": "かあいゆき",
-    "aliases": [
-      "歌愛ユキ (Kaai Yuki)",
-      "Kaai Yuki"
-    ],
+    "aliases": ["ユキ"],
     "voiceSystems": [
-      {
-        "name": "VOCALOID2",
-        "type": "song"
-      }
+      {"name": "VOCALOID2","type": "song"},
+      {"name": "VOCALOID4","type": "song"}
     ],
+    "voiceProvider": "非公開",
     "released": "2009-12-04",
     "developer": "AH-Software",
-    "publisher": null,
-    "voiceProvider": "非公開",
-    "summary": "息を含んだ素朴で柔らかな歌声が特徴",
+    "publisher": "AH-Software",
+    "summary": "幼く素朴で柔らかな歌声が特徴のバーチャル・シンガー",
     "links": {
-      "official": "https://www.ah-soft.com/vocaloid/yuki/",
-      "wikipedia": "https://ja.wikipedia.org/wiki/%E6%AD%8C%E6%84%9B%E3%83%A6%E3%82%AD"
+      "official": "https://www.ah-soft.com/vocaloid/yuki",
+      "wikipedia": "https://ja.wikipedia.org/wiki/歌愛ユキ"
     }
   },
   {
     "id": "kaito",
-    "legacyIds": [
-      "KAITO"
-    ],
     "name": "KAITO",
     "nameEn": "KAITO",
     "nameKana": "かいと",
-    "aliases": [],
+    "aliases": ["カイト"],
     "voiceSystems": [
-      {
-        "name": "VOCALOID",
-        "type": "song"
-      },
-      {
-        "name": "VOCALOID3",
-        "type": "song"
-      }
+      {"name": "VOCALOID","type": "song"},
+      {"name": "VOCALOID3","type": "song"}
     ],
-    "released": "2006-02-17",
-    "developer": null,
-    "publisher": "クリプトン・フューチャー・メディア",
     "voiceProvider": "風雅なおと",
-    "summary": "穏やかな低中音と丸みのある響きが特徴",
+    "released": "2006-02-17",
+    "developer": "ヤマハ / クリプトン・フューチャー・メディア",
+    "publisher": "クリプトン・フューチャー・メディア",
+    "summary": "優しく温かみのある伸びやかな男性の歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov3",
       "wikipedia": "https://ja.wikipedia.org/wiki/KAITO"
@@ -102,25 +85,13 @@
   },
   {
     "id": "kagamineRin",
-    "legacyIds": [
-      "KagamineRin"
-    ],
     "name": "鏡音リン",
     "nameEn": "Kagamine Rin",
     "nameKana": "かがみねりん",
-    "aliases": [
-      "鏡音リン (Kagamine Rin)",
-      "Kagamine Rin"
-    ],
+    "aliases": ["リン"],
     "voiceSystems": [
-      {
-        "name": "VOCALOID2",
-        "type": "song"
-      },
-      {
-        "name": "VOCALOID4",
-        "type": "song"
-      }
+      {"name": "VOCALOID2","type": "song"},
+      {"name": "VOCALOID4","type": "song"}
     ],
     "released": "2007-12-27",
     "developer": "クリプトン・フューチャー・メディア",
