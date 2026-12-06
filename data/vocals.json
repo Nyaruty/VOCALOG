@@ -146,21 +146,17 @@
     "name": "可不",
     "nameEn": "KAFU",
     "nameKana": "かふ",
-    "aliases": ["カフ"],
+    "aliases": ["カフ", "KAHU"],
     "voiceSystems": [
-      {
-        "name": "CeVIO AI",
-        "type": "song"
-      }
+      {"name": "CeVIO AI", "type": "song"}
     ],
+    "voiceProvider": "花譜",
     "released": "2021-07-07",
     "developer": "KAMITSUBAKI STUDIO",
-    "publisher": null,
-    "voiceProvider": "花譜",
-    "summary": "息の混じった柔らかい響きと繊細な語尾が特徴",
+    "summary": "透明感のある繊細で儚い歌声が特徴のバーチャル・シンガー",
     "links": {
-      "official": "https://musical-isotope.kamitsubaki.jp/product/kafu/",
-      "wikipedia": "https://ja.wikipedia.org/wiki/%E5%8F%AF%E4%B8%8D"
+      "official": "https://musical-isotope.kamitsubaki.jp/product/kafu",
+      "wikipedia": "https://ja.wikipedia.org/wiki/可不"
     }
   },
   {
