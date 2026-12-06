@@ -80,7 +80,7 @@ export const empty = '<p class="muted">該当するデータはありません�
 export const isKanaOnly = value => /^(?:[ぁ-ゖー・･\s]+|[ァ-ヺー・･\s]+)$/.test(String(value || ""))
 export const reading = (name, nameKana) =>
   nameKana && !isKanaOnly(name)
-    ? `<span class="reading">(${e(nameKana)})</span>`
+    ? `<span class="reading">（${e(nameKana)}）</span>`
     : ""
 
 export function link(url, label) {
@@ -118,7 +118,7 @@ export function songCard(song, producers, vocals) {
   const credits = [names(related(song.producerIds, producers)), names(related(song.vocalIds, vocals))]
   return `<a class="card cardLink" href="./song.html?id=${encodeURIComponent(song.id)}">
     <h2 class="title">${e(song.title)} ${reading(song.title, song.titleKana)}</h2>
-    <p class="muted">${e(credits.join(" / "))}</p>
+    <p class="muted">${e(credits.join("／"))}</p>
     <p class="muted dateLabel">公開：${e(song.released)}</p>
     <p class="muted">${e(song.summary)}</p>
   </a>`
