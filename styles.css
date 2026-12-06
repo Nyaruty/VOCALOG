@@ -415,6 +415,16 @@ html {
 
 @media (min-width:900px){
   .recommendControls .selectWrap{ width:100%; }
+
+  .songFilters .selectWrap::after,
+  .recommendControls .selectWrap::after{
+    top:0;
+    bottom:0;
+    margin-block:auto;
+    transform:none;
+    clip-path:none;
+    mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M0 0H12L6 8Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  }
 }
 
 .cardLink:hover{
