@@ -51,7 +51,8 @@ export async function loadJson(path) {
 
 export function headerHtml(active){
   const a = (x)=> x===active ? 'aria-current="page"' : ""
-  const themeIcon = document.documentElement?.getAttribute("data-theme") === "dark" ? "☀️" : "🌙"
+  const dark = document.documentElement?.getAttribute("data-theme") === "dark"
+  const themeIcon = dark ? "❤️" : "💜"
   return `
   <header class="header">
     <div class="wrap">
@@ -60,7 +61,7 @@ export function headerHtml(active){
           <h1 class="logo">VOCALOG</h1>
           <span class="sub">ボカロを探す辞典</span>
         </a>
-        <button id="themeToggle" class="btn" aria-label="配色切り替え">${themeIcon}</button>
+        <button id="themeToggle" class="btn" aria-label="${dark ? "ライトモードに切り替え" : "ダークモードに切り替え"}">${themeIcon}</button>
       </div>
       <nav class="nav">
         <a ${a("songs")} href="./index.html">曲</a>
@@ -70,6 +71,7 @@ export function headerHtml(active){
         <a ${a("new")} href="./new.html">新着</a>
         <a ${a("recommend")} href="./recommend.html">おすすめ</a>
         <a ${a("request")} href="./request.html">リクエスト</a>
+        <a ${a("contact")} href="./contact.html">お問い合わせ</a>
       </nav>
     </div>
   </header>
