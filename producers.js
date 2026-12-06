@@ -9,7 +9,6 @@ const count = qs("count")
 const sort = qs("sort")
 
 let producers = []
-const safe = (v)=> v==null ? "" : String(v)
 
 function render(items){
   count.textContent = `${items.length} 人`
@@ -28,7 +27,7 @@ function filter(){
   const word = norm(q.value.trim())
   const items = producers
     .filter(p=>{
-      const target = norm([...searchWords(p),p.summary].map(safe).join(" "))
+      const target = norm(searchWords(p).join(" "))
       return word ? matchesSearch(target,word) : true
     })
     .sort((a,b) => {
