@@ -31,7 +31,7 @@ function filter(){
   const items = vocals
     .filter(v=>{
       const target = norm([...searchWords(v),systems(v),v.summary].map(safe).join(" "))
-      return word ? target.includes(word) : true
+      return word ? matchesSearch(target, word) : true
     })
     .sort((a,b)=> safe(a.nameKana||a.name).localeCompare(safe(b.nameKana||b.name),"ja"))
 
