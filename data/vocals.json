@@ -4,56 +4,43 @@
     "name": "IA",
     "nameEn": "IA",
     "nameKana": "いあ",
-    "aliases": [],
-    "voiceSystems": [{"name": "VOCALOID3","type": "song"},{"name": "CeVIO AI","type": "both"}],
+    "aliases": ["イア"],
+    "voiceSystems": [
+      {"name": "VOCALOID3","type": "song"},
+      {"name": "CeVIO Creative Studio", "type": "talk"},
+      {"name": "CeVIO AI","type": "both"}
+    ],
     "released": "2012-01-27",
     "developer": "1st PLACE",
     "publisher": "",
     "voiceProvider": "Lia",
-    "summary": "透明感のある高音と伸びやかな響きが特徴",
+    "summary": "透明感のある高音と伸びやかな歌声が特徴のバーチャル・シンガー",
     "links": {
-      "official": "https://ia-aria.com/",
+      "official": "https://ia-aria.com",
       "wikipedia": "https://ja.wikipedia.org/wiki/IA_-ARIA_ON_THE_PLANETES-"
     }
   },
   {
     "id": "otomachiUna",
-    "legacyIds": [
-      "OtomachiUna"
-    ],
     "name": "音街ウナ",
     "nameEn": "Otomachi Una",
     "nameKana": "おとまちうな",
-    "aliases": [
-      "音街ウナ (Otomachi Una)",
-      "Otomachi Una"
-    ],
+    "aliases": ["ウナ"],
     "voiceSystems": [
-      {
-        "name": "VOCALOID4",
-        "type": "song"
-      },
-      {
-        "name": "VOCALOID6 AI",
-        "type": "song"
-      },
-      {
-        "name": "Synthesizer V AI",
-        "type": "song"
-      },
-      {
-        "name": "VOICEPEAK",
-        "type": "talk"
-      }
+      {"name": "VOCALOID4","type": "song"},
+      {"name": "VOCALOID6 AI","type": "song"},
+      {"name": "VOICEROID2", "type": "talk"},
+      {"name": "Synthesizer V AI","type": "song"},
+      {"name": "VOICEPEAK","type": "talk"}
     ],
     "released": "2016-07-30",
-    "developer": null,
+    "developer": "インターネット",
     "publisher": "インターネット",
     "voiceProvider": "田中あいみ",
-    "summary": "張りのある明るい声から甘く柔らかい声まで使い分けられます",
+    "summary": "明るく元気な歌声と甘くかわいらしい歌声が特徴のバーチャル・シンガー",
     "links": {
-      "official": "https://www.ssw.co.jp/products/vocaloid4/una",
-      "wikipedia": "https://ja.wikipedia.org/wiki/%E9%9F%B3%E8%A1%97%E3%82%A6%E3%83%8A"
+      "official": "https://otomachiuna.jp",
+      "wikipedia": "https://ja.wikipedia.org/wiki/音街ウナ"
     }
   },
   {
