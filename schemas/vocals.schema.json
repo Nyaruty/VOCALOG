@@ -129,36 +129,12 @@
       },
       "voiceSystems": {
         "type": "array",
-        "items": {
-          "type": "object",
-          "properties": {
-            "name": {
-              "type": "string",
-              "minLength": 1
-            },
-            "type": {
-              "enum": [
-                "song",
-                "talk",
-                "both"
-              ]
-            }
-          },
-          "required": [
-            "name",
-            "type"
-          ]
-        },
+        "minItems": 1,
         "uniqueItems": true,
-        "contains": {
-          "properties": {
-            "type": {
-              "enum": ["song", "both"]
-            }
-          },
-          "required": [
-            "type"
-          ]
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
         }
       }
     },
