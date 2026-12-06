@@ -1,7 +1,6 @@
 [
   {
     "id": "ia",
-    "legacyIds": ["IA"],
     "name": "IA",
     "nameEn": "IA",
     "nameKana": "いあ",
@@ -14,7 +13,7 @@
     "voiceProvider": "Lia",
     "released": "2012-01-27",
     "developer": "1st PLACE",
-    "summary": "透明感のある高音と伸びやかな歌声が特徴のバーチャル・シンガー",
+    "summary": "透明感のある伸びやかな歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://ia-aria.com",
       "wikipedia": "https://ja.wikipedia.org/wiki/IA_-ARIA_ON_THE_PLANETES-"
@@ -22,22 +21,21 @@
   },
   {
     "id": "otomachiUna",
-    "legacyIds": ["OtomachiUna"],
     "name": "音街ウナ",
     "nameEn": "Otomachi Una",
     "nameKana": "おとまちうな",
     "aliases": ["OtomatiUna"],
     "voiceSystems": [
       {"name": "VOCALOID4", "type": "song"},
-      {"name": "VOCALOID6 AI", "type": "song"},
       {"name": "VOICEROID2", "type": "talk"},
-      {"name": "Synthesizer V AI", "type": "song"},
+      {"name": "VOCALOID6 AI", "type": "song"},
       {"name": "VOICEPEAK", "type": "talk"}
+      {"name": "Synthesizer V AI", "type": "song"},
     ],
     "voiceProvider": "田中あいみ",
     "released": "2016-07-30",
     "developer": "インターネット",
-    "summary": "明るく元気な歌声と甘くかわいらしい歌声が特徴のバーチャル・シンガー",
+    "summary": "甘くかわいらしい歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://otomachiuna.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/音街ウナ"
@@ -45,7 +43,6 @@
   },
   {
     "id": "kaaiYuki",
-    "legacyIds": ["KaaiYuki"],
     "name": "歌愛ユキ",
     "nameEn": "Kaai Yuki",
     "nameKana": "かあいゆき",
@@ -57,7 +54,7 @@
     "voiceProvider": "非公開",
     "released": "2009-12-04",
     "developer": "AH-Software",
-    "summary": "幼く素朴で柔らかな歌声が特徴のバーチャル・シンガー",
+    "summary": "幼く素朴で優しい歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://www.ah-soft.com/vocaloid/yuki",
       "wikipedia": "https://ja.wikipedia.org/wiki/歌愛ユキ"
@@ -65,7 +62,6 @@
   },
   {
     "id": "kaito",
-    "legacyIds": ["KAITO"],
     "name": "KAITO",
     "nameEn": "KAITO",
     "nameKana": "かいと",
@@ -77,7 +73,7 @@
     "voiceProvider": "風雅なおと",
     "released": "2006-02-17",
     "developer": "ヤマハ / クリプトン・フューチャー・メディア",
-    "summary": "優しく温かみのある伸びやかな男性の歌声が特徴のバーチャル・シンガー",
+    "summary": "優しく温かみのある歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov3",
       "wikipedia": "https://ja.wikipedia.org/wiki/KAITO"
@@ -85,7 +81,6 @@
   },
   {
     "id": "kagamineRin",
-    "legacyIds": ["KagamineRin"],
     "name": "鏡音リン",
     "nameEn": "Kagamine Rin",
     "nameKana": "かがみねりん",
@@ -98,7 +93,7 @@
     "voiceProvider": "下田麻美",
     "released": "2007-12-27",
     "developer": "クリプトン・フューチャー・メディア",
-    "summary": "明るく力強い歌声と張りのある高音が特徴のバーチャル・シンガー",
+    "summary": "明るく元気な歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
       "wikipedia": "https://ja.wikipedia.org/wiki/鏡音リン・レン"
@@ -106,7 +101,6 @@
   },
   {
     "id": "kagamineLen",
-    "legacyIds": ["KagamineLen"],
     "name": "鏡音レン",
     "nameEn": "Kagamine Len",
     "nameKana": "かがみねれん",
@@ -119,7 +113,7 @@
     "voiceProvider": "下田麻美",
     "released": "2007-12-27",
     "developer": "クリプトン・フューチャー・メディア",
-    "summary": "少年らしい爽やかで力強い歌声が特徴のバーチャル・シンガー",
+    "summary": "爽やかな歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
       "wikipedia": "https://ja.wikipedia.org/wiki/鏡音リン・レン"
@@ -127,7 +121,6 @@
   },
   {
     "id": "kasaneTeto",
-    "legacyIds": ["KasaneTeto"],
     "name": "重音テト",
     "nameEn": "Kasane Teto",
     "nameKana": "かさねてと",
@@ -142,7 +135,7 @@
     "voiceProvider": "小山乃舞世",
     "released": "2008-04-01",
     "developer": "ツインドリル / AH-Software",
-    "summary": "明るく力強い歌声と独特の響きが特徴のバーチャル・シンガー",
+    "summary": "力強い歌声と独特の響きが特徴のバーチャル・シンガー",
     "links": {
       "official": "https://kasaneteto.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/重音テト"
@@ -150,215 +143,132 @@
   },
   {
     "id": "kafu",
-    "legacyIds": ["KAFU"],
     "name": "可不",
-    "nameEn": "KAFU",
+    "nameEn": "KAHU",
     "nameKana": "かふ",
-    "aliases": ["カフ", "KAHU"],
+    "aliases": ["カフ"],
     "voiceSystems": [
       {"name": "CeVIO AI", "type": "song"}
     ],
     "voiceProvider": "花譜",
     "released": "2021-07-07",
     "developer": "KAMITSUBAKI STUDIO",
-    "summary": "透明感のある繊細で儚い歌声が特徴のバーチャル・シンガー",
+    "summary": "少し息が混じった柔らかい歌声が特徴のバーチャル・シンガー",
     "links": {
-      "official": "https://musical-isotope.kamitsubaki.jp/product/kafu",
+      "official": "https://kaf-u.kamitsubaki.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/可不"
     }
   },
   {
     "id": "kamuiGakupo",
-    "legacyIds": [
-      "KamuiGakupo"
-    ],
     "name": "神威がくぽ",
-    "nameEn": "Kamui Gakupo",
+    "nameEn": "",
     "nameKana": "かむいがくぽ",
-    "aliases": [
-      "神威がくぽ (Kamui Gakupo)",
-      "Kamui Gakupo"
-    ],
+    "aliases": ["カムイガクポ", "がくっぽいど", "Gackpoid"],
     "voiceSystems": [
-      {
-        "name": "VOCALOID2",
-        "type": "song"
-      },
-      {
-        "name": "VOCALOID3",
-        "type": "song"
-      },
-      {
-        "name": "VOCALOID4",
-        "type": "song"
-      }
+      {"name": "VOCALOID2", "type": "song"},
+      {"name": "VOCALOID3", "type": "song"},
+      {"name": "VOCALOID4", "type": "song"}
     ],
+    "voiceProvider": "GACKT",
     "released": "2008-07-31",
     "developer": "インターネット",
-    "publisher": null,
-    "voiceProvider": "GACKT",
-    "summary": "深みのある低音と落ち着いた響きが特徴",
+    "summary": "低音がよく響く落ち着いた歌声が特徴のバーチャル・シンガー",
     "links": {
-      "official": "https://www.ssw.co.jp/products/vocaloid4/gackpoid/",
-      "wikipedia": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A8%81%E3%81%8C%E3%81%8F%E3%81%BD"
+      "official": "https://www.ssw.co.jp/products/vocaloid4/gackpoid",
+      "wikipedia": "https://ja.wikipedia.org/wiki/がくっぽいど"
     }
   },
   {
     "id": "gumi",
-    "legacyIds": [
-      "GUMI"
-    ],
     "name": "GUMI",
     "nameEn": "GUMI",
     "nameKana": "ぐみ",
-    "aliases": [],
+    "aliases": ["グミ", "メグッポイド", "Megpoid"],
     "voiceSystems": [
-      {
-        "name": "VOCALOID2",
-        "type": "song"
-      },
-      {
-        "name": "VOCALOID3",
-        "type": "song"
-      },
-      {
-        "name": "VOCALOID4",
-        "type": "song"
-      },
-      {
-        "name": "Synthesizer V AI",
-        "type": "song"
-      }
+      {"name": "VOCALOID2", "type": "song"},
+      {"name": "VOCALOID3", "type": "song"},
+      {"name": "VOCALOID4", "type": "song"},
+      {"name": "VOCALOID6 AI", "type": "song"},
+      {"name": "A.I.VOICE", "type": "talk"},
+      {"name": "Synthesizer V AI", "type": "song"}
+      {"name": "Synthesizer V 2 AI", "type": "song"}
     ],
+    "voiceProvider": "中島愛",
     "released": "2009-06-26",
     "developer": "インターネット",
-    "publisher": null,
-    "voiceProvider": "中島愛",
-    "summary": "自然な発音と軽やかな響きが特徴",
+    "summary": "人間に近い自然な歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://www.ssw.co.jp/products/vocal/gumi",
-      "wikipedia": "https://ja.wikipedia.org/wiki/GUMI"
+      "wikipedia": "https://ja.wikipedia.org/wiki/メグッポイド"
     }
   },
   {
     "id": "zundamon",
-    "legacyIds": [
-      "Zundamon"
-    ],
     "name": "ずんだもん",
     "nameEn": "Zundamon",
     "nameKana": "ずんだもん",
-    "aliases": [
-      "ずんだもん (Zundamon)",
-      "Zundamon"
-    ],
+    "aliases": ["ズンダモン"],
     "voiceSystems": [
-      {
-        "name": "CeVIO AI",
-        "type": "song"
-      },
-      {
-        "name": "NEUTRINO",
-        "type": "song"
-      },
-      {
-        "name": "UTAU",
-        "type": "song"
-      },
-      {
-        "name": "VOICEVOX",
-        "type": "talk"
-      },
-      {
-        "name": "Voiceger",
-        "type": "talk"
-      },
-      {
-        "name": "VOICEPEAK",
-        "type": "talk"
-      }
+      {"name": "UTAU", "type": "song"},
+      {"name": "VOICEVOX", "type": "both"},
+      {"name": "NEUTRINO", "type": "song"},
+      {"name": "Seiren Voice", "type": "talk"},
+      {"name": "VOICEPEAK", "type": "talk"},
+      {"name": "CeVIO AI", "type": "song"},
+      {"name": "VoiSona", "type": "song"}
     ],
-    "released": null,
-    "developer": null,
-    "publisher": null,
     "voiceProvider": "伊藤ゆいな",
-    "summary": "明るく軽い響きと弾むような発音が特徴",
+    "released": "2021-06-17",
+    "developer": "SSS合同会社",
+    "summary": "弾むような発音と少し幼い歌声が特徴のバーチャル・シンガー",
     "links": {
-      "official": "https://zunko.jp/",
-      "wikipedia": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%8C%97%E3%81%9A%E3%82%93%E5%AD%90%E3%83%BB%E3%81%9A%E3%82%93%E3%81%A0%E3%82%82%E3%82%93%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88"
+      "official": "https://zunko.jp",
+      "wikipedia": "https://ja.wikipedia.org/wiki/東北ずん子・ずんだもんプロジェクト"
     }
   },
   {
     "id": "sekai",
-    "legacyIds": [
-      "SEKAI"
-    ],
     "name": "星界",
     "nameEn": "SEKAI",
     "nameKana": "せかい",
-    "aliases": [
-      "星界 (SEKAI)",
-      "SEKAI"
-    ],
+    "aliases": ["セカイ"],
     "voiceSystems": [
-      {
-        "name": "CeVIO AI",
-        "type": "song"
-      }
+      {"name": "CeVIO AI",　"type": "song"}
     ],
-    "released": null,
-    "developer": "KAMITSUBAKI STUDIO",
-    "publisher": null,
     "voiceProvider": "ヰ世界情緒",
-    "summary": "澄んだ響きと繊細なニュアンスが特徴",
+    "released": "2022-04-29",
+    "developer": "KAMITSUBAKI STUDIO",
+    "summary": "繊細で少し儚げな歌声が特徴のバーチャル・シンガー",
     "links": {
       "official": "https://musical-isotope.kamitsubaki.jp/product/sekai",
-      "wikipedia": "https://ja.wikipedia.org/wiki/%E6%98%9F%E7%95%8C"
+      "wikipedia": "https://ja.wikipedia.org/wiki/星界_(CeVIO)"
     }
   },
   {
     "id": "hatsuneMiku",
-    "legacyIds": [
-      "HatsuneMiku"
-    ],
     "name": "初音ミク",
-    "nameEn": "Hatsune Miku",
+    "nameEn": "HatuneMiku",
     "nameKana": "はつねみく",
-    "aliases": [
-      "初音ミク (Hatsune Miku)",
-      "Hatsune Miku"
-    ],
+    "aliases": ["ハツネミク"],
     "voiceSystems": [
-      {
-        "name": "VOCALOID2",
-        "type": "song"
-      },
-      {
-        "name": "VOCALOID3",
-        "type": "song"
-      },
-      {
-        "name": "VOCALOID4",
-        "type": "song"
-      },
-      {
-        "name": "Piapro Studio NT",
-        "type": "song"
-      }
+      {"name": "VOCALOID2", "type": "song"},
+      {"name": "VOCALOID3", "type": "song"},
+      {"name": "VOCALOID4", "type": "song"},
+      {"name": "NT", "type": "song"},
+      {"name": "VOCALOID6 AI", "type": "song"}
     ],
+    "voiceProvider": "藤田咲",
     "released": "2007-08-31",
     "developer": "クリプトン・フューチャー・メディア",
-    "publisher": "クリプトン・フューチャー・メディア",
-    "voiceProvider": "藤田咲",
-    "summary": "明るく抜けのよい高音と軽やかな発音が特徴",
+    "summary": "透き通った高音が特徴のバーチャル・シンガー",
     "links": {
-      "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/mikuv6",
-      "wikipedia": "https://ja.wikipedia.org/wiki/%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF"
+      "official": "https://piapro.net",
+      "wikipedia": "https://ja.wikipedia.org/wiki/初音ミク"
     }
   },
   {
     "id": "flower",
-    "legacyIds": [],
     "name": "flower",
     "nameEn": "flower",
     "nameKana": "ふらわ",
@@ -385,9 +295,6 @@
   },
   {
     "id": "meiko",
-    "legacyIds": [
-      "MEIKO"
-    ],
     "name": "MEIKO",
     "nameEn": "MEIKO",
     "nameKana": "めいこ",
@@ -414,9 +321,6 @@
   },
   {
     "id": "megurineLuka",
-    "legacyIds": [
-      "MegurineLuka"
-    ],
     "name": "巡音ルカ",
     "nameEn": "Megurine Luka",
     "nameKana": "めぐりねるか",
