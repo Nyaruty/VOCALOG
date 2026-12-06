@@ -1,4 +1,4 @@
-import { reading, systems, searchWords, reportError } from "./catalog.js"
+import { reading, systems, searchWords, reportError, matchesSearch } from "./catalog.js"
 import { escapeHtml, norm, qs, loadJson, headerHtml } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("vocals")
@@ -19,7 +19,7 @@ function render(items){
         ${reading(v.name, v.nameKana)}
       </h2>
       <p class="muted">${escapeHtml(v.voiceSystems
-        .filter(system => system.type === "song")
+        .filter(system => system.type === "song" || system.type === "both")
         .map(system => system.name)
         .join(" / "))}</p>
     </a>
