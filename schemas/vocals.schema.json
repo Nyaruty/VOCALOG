@@ -150,7 +150,8 @@
             "type": {
               "enum": [
                 "song",
-                "talk"
+                "talk",
+                "both"
               ]
             }
           },
@@ -163,7 +164,7 @@
         "contains": {
           "properties": {
             "type": {
-              "const": "song"
+              "const": ["song", "both"]
             }
           },
           "required": [
