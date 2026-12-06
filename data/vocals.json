@@ -1,6 +1,7 @@
 [
   {
     "id": "ia",
+    "legacyIds": ["IA"],
     "name": "IA",
     "nameEn": "IA",
     "nameKana": "いあ",
@@ -21,6 +22,7 @@
   },
   {
     "id": "otomachiUna",
+    "legacyIds": ["OtomachiUna"],
     "name": "音街ウナ",
     "nameEn": "Otomachi Una",
     "nameKana": "おとまちうな",
@@ -43,10 +45,11 @@
   },
   {
     "id": "kaaiYuki",
+    "legacyIds": ["KaaiYuki"],
     "name": "歌愛ユキ",
     "nameEn": "Kaai Yuki",
     "nameKana": "かあいゆき",
-    "aliases": [""],
+    "aliases": [],
     "voiceSystems": [
       {"name": "VOCALOID2", "type": "song"},
       {"name": "VOCALOID4", "type": "song"}
@@ -62,6 +65,7 @@
   },
   {
     "id": "kaito",
+    "legacyIds": ["KAITO"],
     "name": "KAITO",
     "nameEn": "KAITO",
     "nameKana": "かいと",
@@ -81,6 +85,7 @@
   },
   {
     "id": "kagamineRin",
+    "legacyIds": ["KagamineRin"],
     "name": "鏡音リン",
     "nameEn": "Kagamine Rin",
     "nameKana": "かがみねりん",
@@ -101,13 +106,14 @@
   },
   {
     "id": "kagamineLen",
+    "legacyIds": ["KagamineLen"],
     "name": "鏡音レン",
     "nameEn": "Kagamine Len",
     "nameKana": "かがみねれん",
     "aliases": ["KagamineRen"],
     "voiceSystems": [
       {"name": "VOCALOID2", "type": "song"},
-      {"name": "VOCALOID4", "type": "song"}
+      {"name": "VOCALOID4", "type": "song"},
       {"name": "NT", "type": "song"}
     ],
     "voiceProvider": "下田麻美",
@@ -121,10 +127,11 @@
   },
   {
     "id": "kasaneTeto",
+    "legacyIds": ["KasaneTeto"],
     "name": "重音テト",
     "nameEn": "Kasane Teto",
     "nameKana": "かさねてと",
-    "aliases": [""],
+    "aliases": [],
     "voiceSystems": [
       {"name": "UTAU", "type": "song"},
       {"name": "Synthesizer V AI", "type": "song"},
@@ -143,6 +150,7 @@
   },
   {
     "id": "kafu",
+    "legacyIds": ["KAFU"],
     "name": "可不",
     "nameEn": "KAFU",
     "nameKana": "かふ",
