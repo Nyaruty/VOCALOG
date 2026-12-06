@@ -140,9 +140,12 @@ function romanizeKana(value) {
   }
   return result
 }
+const searchAliases = row => (row.aliases || []).flatMap(alias => [
+  alias, romanizeKana(norm(alias))
+])
 const searchWords = row => [
   row.name,row.nameEn,row.nameKana,romanizeKana(row.nameKana),row.id,
-  ...(row.aliases || []),...(row.legacyIds || [])
+  ...searchAliases(row),...(row.legacyIds || [])
 ]
 function searchKey(value) {
   return norm(String(value || "").normalize("NFKD").replace(/\p{M}/gu,""))
@@ -207,11 +210,11 @@ function songCard(song, producers, vocals) {
 }
 
 
-return {byId,lookup,ja,newest,related,names,romanizeKana,searchWords,searchKey,matchesSearch,systems,empty,isKanaOnly,reading,link,options,loadCatalog,reportError,songCard}
+return {byId,lookup,ja,newest,related,names,romanizeKana,searchAliases,searchWords,searchKey,matchesSearch,systems,empty,isKanaOnly,reading,link,options,loadCatalog,reportError,songCard}
 })()
 const pages = {"songlist":()=>{
 const { headerHtml, norm, qs } = modules.app
-const { empty, ja, loadCatalog, matchesSearch, newest, options, related, reportError, romanizeKana, searchWords, songCard } = modules.catalog
+const { empty, ja, loadCatalog, matchesSearch, newest, options, related, reportError, romanizeKana, searchAliases, searchWords, songCard } = modules.catalog
 qs("header").innerHTML = headerHtml("songs")
 
 async function main() {
@@ -224,7 +227,7 @@ async function main() {
   options(genre, config.genres)
   options(feature, config.recommendTags)
   const search = new Map(songs.map(s => [s.id, norm([
-    s.title,s.titleKana,romanizeKana(s.titleKana),s.id,...s.aliases,...(s.legacyIds || []),
+    s.title,s.titleKana,romanizeKana(norm(s.titleKana)),s.id,...searchAliases(s),...(s.legacyIds || []),
     ...related(s.producerIds,producers).flatMap(searchWords),
     ...related(s.vocalIds,vocals).flatMap(searchWords)
   ].join(" "))]))
@@ -494,7 +497,7 @@ return {}
 },
 "history":()=>{
 const { escapeHtml, norm, qs, loadJson, headerHtml } = modules.app
-const { matchesSearch, romanizeKana } = modules.catalog
+const { matchesSearch, searchAliases } = modules.catalog
 document.getElementById("header").innerHTML = headerHtml("history")
 
 const yearSel = qs("year")
@@ -554,10 +557,9 @@ function filter(){
   const rows = items.filter(x=>{
     const hitYear = y ? x.date.startsWith(`${y}-`) : true
     const target = norm(`${x.date} ${formatYear(x.date)} ${formatMonthDay(x.date)} ${x.title} ${x.summary||""}`)
-    const aliases = x.aliases || []
     const hitWord = !word || target.includes(word) ||
       /[a-z0-9ぁ-ゖ]/i.test(word) &&
-      [target, ...aliases, ...aliases.map(romanizeKana)].some(value => matchesSearch(value, word))
+      [target, ...searchAliases(x)].some(value => matchesSearch(value, word))
     return hitYear && hitWord
   }).sort((a,b)=> b.date.localeCompare(a.date) || a.id.localeCompare(b.id))
 
