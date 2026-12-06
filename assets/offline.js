@@ -167,7 +167,7 @@ const empty = '<p class="muted">該当するデータはありません。</p>'
 const isKanaOnly = value => /^(?:[ぁ-ゖー・･\s]+|[ァ-ヺー・･\s]+)$/.test(String(value || ""))
 const reading = (name, nameKana) =>
   nameKana && !isKanaOnly(name)
-    ? `<span class="reading">(${e(nameKana)})</span>`
+    ? `<span class="reading">（${e(nameKana)}）</span>`
     : ""
 
 function link(url, label) {
@@ -205,7 +205,7 @@ function songCard(song, producers, vocals) {
   const credits = [names(related(song.producerIds, producers)), names(related(song.vocalIds, vocals))]
   return `<a class="card cardLink" href="./song.html?id=${encodeURIComponent(song.id)}">
     <h2 class="title">${e(song.title)} ${reading(song.title, song.titleKana)}</h2>
-    <p class="muted">${e(credits.join(" / "))}</p>
+    <p class="muted">${e(credits.join("／"))}</p>
     <p class="muted dateLabel">公開：${e(song.released)}</p>
     <p class="muted">${e(song.summary)}</p>
   </a>`
@@ -288,8 +288,7 @@ async function main() {
   content.innerHTML = `
     <div class="songTitleLine"><h2 class="title songTitle"><span class="songTitleText">${e(s.title)}</span>
       ${reading(s.title, s.titleKana)}</h2></div>
-    <p class="muted">${creditLinks(related(s.producerIds,producers),"producer")} /
-      ${creditLinks(related(s.vocalIds,vocals),"vocal")}</p>
+    <p class="muted">${creditLinks(related(s.producerIds,producers),"producer")}／${creditLinks(related(s.vocalIds,vocals),"vocal")}</p>
     <p class="muted dateLabel">公開：${e(s.released)}</p>
     <p>${e(s.summary)}</p>
     <div class="links">${links(s.links)}</div>
@@ -628,8 +627,8 @@ async function main(){
         ${escapeHtml(v.name)}
         ${reading(v.name, v.nameKana)}
       </h2>
-      ${singing.length ? `<p class="muted">歌声合成：${escapeHtml(singing.map(system => system.name).join(" / "))}</p>` : ""}
-      ${talking.length ? `<p class="muted">読み上げ：${escapeHtml(talking.map(system => system.name).join(" / "))}</p>` : ""}
+      ${singing.length ? `<p class="muted">歌声合成：${escapeHtml(singing.map(system => system.name).join("／"))}</p>` : ""}
+      ${talking.length ? `<p class="muted">読み上げ：${escapeHtml(talking.map(system => system.name).join("／"))}</p>` : ""}
       ${v.voiceProvider ? `<p class="muted">声の提供：${escapeHtml(v.voiceProvider)}</p>` : ""}
       ${v.released ? `<p class="muted">発売：${escapeHtml(v.released)}</p>` : ""}
       ${v.developer ? `<p class="muted">開発：${escapeHtml(v.developer)}</p>` : ""}
@@ -767,7 +766,7 @@ function render(items){
       <p class="muted">${escapeHtml(v.voiceSystems
         .filter(system => system.type === "song" || system.type === "both")
         .map(system => system.name)
-        .join(" / "))}</p>
+        .join("／"))}</p>
     </a>
   `).join("")
 }
@@ -813,7 +812,7 @@ function getVocalText(song, vMap) {
     return song.vocalIds
       .map(id => vMap.get(id))
       .filter(Boolean)
-      .join(" / ")
+      .join("／")
   }
   return "不明"
 }
