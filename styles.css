@@ -402,9 +402,7 @@ html {
   .producerControls .input,
   .historyControls .input{ padding-inline:6px; }
   .producerControls select,
-  .historyControls select{ padding:12px 29px 12px 6px; }
-  .producerControls .selectWrap::after,
-  .historyControls .selectWrap::after{ right:9px; }
+  .historyControls select{ padding:12px 32px 12px 6px; }
 }
 
 
@@ -412,8 +410,7 @@ html {
 .songFilters .selectWrap{ min-width:0; }
 
 @media (max-width:899px){
-  .songFilters select{ padding-right:30px; }
-  .songFilters .selectWrap::after{ right:12px; }
+  .songFilters select{ padding-right:32px; }
 }
 
 @media (min-width:900px){
