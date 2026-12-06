@@ -41,7 +41,7 @@ async function loadJson(path) {
       const valid = key === "config"
         ? Array.isArray(data?.genres) && Array.isArray(data?.recommendTags)
         : Array.isArray(data) && (key !== "songs" || data.every(song => typeof song?.publicationStatus === "string"))
-          && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems)))
+          && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems) && vocal.voiceSystems.length > 0 && vocal.voiceSystems.every(name => typeof name === "string" && name.trim())))
       if (!valid) throw new Error("データ形式が異なります")
     } catch {
       data = (await fallbackData())?.[key]
@@ -49,7 +49,6 @@ async function loadJson(path) {
   }
   if (data === undefined) throw new Error(path + " のデータがありません")
   if (key === "songs") return data.filter(song => song.publicationStatus === "published")
-  if (key === "vocals") return data.filter(vocal => vocal.voiceSystems.some(system => system.type === "song" || system.type === "both"))
   return data
 }
 
@@ -162,7 +161,6 @@ function searchKey(value) {
     .replace(/ou/g,"o").replace(/oo/g,"o").replace(/uu/g,"u").replace(/ii/g,"i")
 }
 const matchesSearch = (target, query) => searchKey(target).includes(searchKey(query))
-const systems = row => row.voiceSystems.map(x => x.name).join(" / ")
 const empty = '<p class="muted">該当するデータはありません。</p>'
 const isKanaOnly = value => /^(?:[ぁ-ゖー・･\s]+|[ァ-ヺー・･\s]+)$/.test(String(value || ""))
 const reading = (name, nameKana) =>
@@ -212,7 +210,7 @@ function songCard(song, producers, vocals) {
 }
 
 
-return {byId,lookup,ja,newest,related,names,romanizeKana,searchAliases,searchWords,searchKey,matchesSearch,systems,empty,isKanaOnly,reading,link,options,loadCatalog,reportError,songCard}
+return {byId,lookup,ja,newest,related,names,romanizeKana,searchAliases,searchWords,searchKey,matchesSearch,empty,reading,link,options,loadCatalog,reportError,songCard}
 })()
 const pages = {"songlist":()=>{
 const { headerHtml, norm, qs } = modules.app
@@ -612,8 +610,6 @@ async function main(){
 
     document.title = `${v.name} - VOCALOG`
 
-    const singing = v.voiceSystems.filter(system => system.type === "song" || system.type === "both")
-    const talking = v.voiceSystems.filter(system => system.type === "talk" || system.type === "both")
     const links = v.links || {}
     const linkHtml = `
       <div class="links">
@@ -627,9 +623,8 @@ async function main(){
         ${escapeHtml(v.name)}
         ${reading(v.name, v.nameKana)}
       </h2>
-      ${singing.length ? `<p class="muted">歌声合成：${escapeHtml(singing.map(system => system.name).join("／"))}</p>` : ""}
-      ${talking.length ? `<p class="muted">読み上げ：${escapeHtml(talking.map(system => system.name).join("／"))}</p>` : ""}
-      ${v.voiceProvider ? `<p class="muted">声の提供：${escapeHtml(v.voiceProvider)}</p>` : ""}
+      <p class="muted">エンジン：${escapeHtml(v.voiceSystems.join("／"))}</p>
+      ${v.voiceProvider ? `<p class="muted">声：${escapeHtml(v.voiceProvider)}</p>` : ""}
       ${v.released ? `<p class="muted">発売：${escapeHtml(v.released)}</p>` : ""}
       ${v.developer ? `<p class="muted">開発：${escapeHtml(v.developer)}</p>` : ""}
       ${v.summary ? `<p>${escapeHtml(v.summary)}</p>` : ""}
@@ -744,7 +739,7 @@ return {}
 
 },
 "vocals":()=>{
-const { reading, systems, searchWords, reportError, matchesSearch } = modules.catalog
+const { reading, searchWords, reportError, matchesSearch } = modules.catalog
 const { escapeHtml, norm, qs, loadJson, headerHtml } = modules.app
 document.getElementById("header").innerHTML = headerHtml("vocals")
 
@@ -763,10 +758,7 @@ function render(items){
         ${escapeHtml(v.name)}
         ${reading(v.name, v.nameKana)}
       </h2>
-      <p class="muted">${escapeHtml(v.voiceSystems
-        .filter(system => system.type === "song" || system.type === "both")
-        .map(system => system.name)
-        .join("／"))}</p>
+      <p class="muted">${escapeHtml(v.voiceSystems.join("／"))}</p>
     </a>
   `).join("")
 }
@@ -775,7 +767,7 @@ function filter(){
   const word = norm(q.value.trim())
   const items = vocals
     .filter(v=>{
-      const target = norm([...searchWords(v),systems(v),v.summary].map(safe).join(" "))
+      const target = norm([...searchWords(v), ...v.voiceSystems].join(" "))
       return word ? matchesSearch(target, word) : true
     })
     .sort((a,b)=> safe(a.nameKana||a.name).localeCompare(safe(b.nameKana||b.name),"ja"))
@@ -1036,7 +1028,11 @@ return {}
 
 },
 "request":()=>{
-modules.app.qs("header").innerHTML = modules.app.headerHtml("request")
+const { headerHtml, qs } = modules.app
+qs("header").innerHTML = headerHtml("request")
+
+return {}
+
 },
 "contact":()=>{
 const { qs, headerHtml } = modules.app
