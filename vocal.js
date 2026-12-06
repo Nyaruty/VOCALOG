@@ -26,8 +26,8 @@ async function main(){
 
     document.title = `${v.name} - VOCALOG`
 
-    const singing = v.voiceSystems.filter(system => system.type === "song")
-    const talking = v.voiceSystems.filter(system => system.type === "talk")
+    const singing = v.voiceSystems.filter(system => system.type === "song" || system.type === "both")
+    const talking = v.voiceSystems.filter(system => system.type === "talk" || system.type === "both")
     const links = v.links || {}
     const linkHtml = `
       <div class="links">
