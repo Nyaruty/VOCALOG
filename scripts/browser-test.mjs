@@ -90,7 +90,7 @@ try {
   for(const [width,height] of [[1366,900],[320,740],[390,844],[430,932]]){
     await cdp('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<500})
     await open('index.html','document.querySelector("#list .card")')
-    assert.equal(await run('document.querySelector("#q").placeholder === "曲名 / ボカロP / ボカロで検索"'),true)
+    assert.equal(await run('document.querySelector("#q").placeholder === "曲名／ボカロP／ボカロで検索"'),true)
     const total=await run('document.querySelectorAll("#list .card").length')
     assert.ok(total>=17)
     assert.equal(await run('document.documentElement.scrollWidth <= innerWidth'),true)

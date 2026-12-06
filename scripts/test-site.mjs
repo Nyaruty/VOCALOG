@@ -87,7 +87,7 @@ for(const producer of producerData.filter(item=>item.nameKana)){
   const romaji=romanizeKana(producer.nameKana)
   for(const variant of variants(romaji)) assert.ok(matchesSearch(romaji,variant),`${producer.id}: ${variant}`)
 }
-assert.match(await read('index.html'),/placeholder="曲名 \/ ボカロP \/ ボカロで検索"/)
+assert.match(await read('index.html'),/placeholder="曲名／ボカロP／ボカロで検索"/)
 assert.match(await read('vocals.html'),/placeholder="名前・エンジンで検索"/)
 const producersHtml=await read('producers.html')
 assert.doesNotMatch(producersHtml,/<label/)
