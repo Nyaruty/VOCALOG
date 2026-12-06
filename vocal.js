@@ -43,10 +43,10 @@ async function main(){
       </h2>
       ${singing.length ? `<p class="muted">歌声合成：${escapeHtml(singing.map(system => system.name).join(" / "))}</p>` : ""}
       ${talking.length ? `<p class="muted">読み上げ：${escapeHtml(talking.map(system => system.name).join(" / "))}</p>` : ""}
-      ${v.publisher ? `<p class="muted">発売元：${escapeHtml(v.publisher)}</p>` : ""}
+      ${v.voiceProvider ? `<p class="muted">声：${escapeHtml(v.voiceProvider)}</p>` : ""}
       ${v.released ? `<p class="muted">発売：${escapeHtml(v.released)}</p>` : ""}
       ${v.developer ? `<p class="muted">開発：${escapeHtml(v.developer)}</p>` : ""}
-      ${v.voiceProvider ? `<p class="muted">声：${escapeHtml(v.voiceProvider)}</p>` : ""}
+      ${v.publisher ? `<p class="muted">発売元：${escapeHtml(v.publisher)}</p>` : ""}
       ${v.summary ? `<p>${escapeHtml(v.summary)}</p>` : ""}
       ${linkHtml}
     `
