@@ -6,7 +6,7 @@ const read = path => readFile(new URL(path,root),'utf8')
 const write = (path,body) => writeFile(new URL(path,root),body)
 const pages = {
   index:'songlist', song:'song', new:'new', recommend:'recommend', history:'history',
-  vocal:'vocal', vocals:'vocals', producer:'producer', producers:'producers', request:'request'
+  vocal:'vocal', vocals:'vocals', producer:'producer', producers:'producers', request:'request', contact:'contact'
 }
 const datasets = Object.fromEntries(await Promise.all(
   ['songs','vocals','producers','config','history'].map(async name=>[name,JSON.parse(await read('data/'+name+'.json'))])

@@ -87,7 +87,7 @@ try {
   }
   const set=(id,value,event='change')=>run(`document.getElementById(${JSON.stringify(id)}).value=${JSON.stringify(value)};
     document.getElementById(${JSON.stringify(id)}).dispatchEvent(new Event(${JSON.stringify(event)}))`)
-  for(const [width,height] of [[1366,900],[390,844]]){
+  for(const [width,height] of [[1366,900],[320,740],[390,844],[430,932]]){
     await cdp('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<500})
     await open('index.html','document.querySelector("#list .card")')
     assert.equal(await run('document.querySelector("#q").placeholder === "曲名 / ボカロP / ボカロで検索"'),true)
@@ -134,7 +134,7 @@ try {
     const savedTheme=await run('document.documentElement.dataset.theme')
     await open('index.html','document.querySelector("#list .card")')
     assert.equal(await run('document.documentElement.dataset.theme === '+JSON.stringify(savedTheme)),true)
-    assert.equal(await run('document.querySelector("#themeToggle").textContent === (document.documentElement.dataset.theme === "dark" ? "☀️" : "🌙")'),true)
+    assert.equal(await run('document.querySelector("#themeToggle").textContent === (document.documentElement.dataset.theme === "dark" ? "❤️" : "💜")'),true)
     await open('song.html?id=noda','document.querySelector("iframe")')
     assert.equal(await run(`document.querySelectorAll('a[href*="vocal.html?id="]').length`),3)
     await open('song.html?id=ikiru','document.querySelector("iframe")')
@@ -186,6 +186,11 @@ try {
     assert.equal(await run('[...document.querySelectorAll("#list h2")].every(x=>x.textContent.startsWith("2022"))'),true)
     await open('request.html','document.querySelector("main a")')
     assert.equal(await run('document.querySelector("main a").href.startsWith("https://forms.gle/")'),true)
+    assert.equal(await run('!document.querySelector("main a[href*=vocalog_jp]")'),true)
+    await open('contact.html','document.querySelector(".nav [aria-current]")')
+    assert.equal(await run('document.querySelector("main a").href'), 'https://x.com/vocalog_jp')
+    assert.equal(await run('document.querySelectorAll(".nav a").length'),8)
+    assert.equal(await run('new Set([...document.querySelectorAll(".nav a")].map(a=>a.offsetTop)).size'),width<900?2:1)
     console.log(width+' px: navigation, lists, filters, sorts, detail pages, theme and legacy links passed')
   }
   assert.deepEqual(missing,[])
