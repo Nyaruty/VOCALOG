@@ -427,9 +427,11 @@ html {
   }
 }
 
-.cardLink:hover{
-  border-color:var(--accent);
-  box-shadow:var(--shadow),0 0 0 1px var(--accent);
+@media (hover:hover) and (pointer:fine){
+  .cardLink:hover{
+    border-color:var(--accent);
+    box-shadow:var(--shadow),0 0 0 1px var(--accent);
+  }
 }
 
 :where(a,button,input,select,textarea):focus-visible{
