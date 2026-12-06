@@ -134,7 +134,7 @@ try {
     const savedTheme=await run('document.documentElement.dataset.theme')
     await open('index.html','document.querySelector("#list .card")')
     assert.equal(await run('document.documentElement.dataset.theme === '+JSON.stringify(savedTheme)),true)
-    assert.equal(await run('document.querySelector("#themeToggle").textContent === (document.documentElement.dataset.theme === "dark" ? "❤️" : "💜")'),true)
+    assert.equal(await run('document.querySelector("#themeToggle").textContent === (document.documentElement.dataset.theme === "dark" ? "🩷" : "💜")'),true)
     await open('song.html?id=noda','document.querySelector("iframe")')
     assert.equal(await run(`document.querySelectorAll('a[href*="vocal.html?id="]').length`),3)
     await open('song.html?id=ikiru','document.querySelector("iframe")')
@@ -163,7 +163,7 @@ try {
     assert.equal(await run('getComputedStyle(document.querySelector(".producerControls")).gap !== "normal"'),true)
     assert.equal(await run('document.querySelectorAll(".producerControl").length'),2)
     assert.equal(await run('innerWidth < 900 || Math.abs(document.querySelectorAll(".producerControl")[0].getBoundingClientRect().width - document.querySelectorAll(".producerControl")[1].getBoundingClientRect().width) < 2'),true)
-    assert.equal(await run('innerWidth >= 900 || document.querySelectorAll(".producerControl")[1].getBoundingClientRect().top > document.querySelectorAll(".producerControl")[0].getBoundingClientRect().top'),true)
+    assert.equal(await run('Math.abs(document.querySelector("#sort").getBoundingClientRect().top - document.querySelector("#q").getBoundingClientRect().top) < 2'),true)
     for (const keyword of ['ichirokuyon','itiroku yon']) {
       await set('q',keyword,'input')
       assert.equal(await run('document.querySelectorAll("#list a").length'),1)
