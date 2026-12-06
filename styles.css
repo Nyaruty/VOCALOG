@@ -12,16 +12,13 @@ html {
   --link:#8a285c;
   --accent:#a73372;
   --tint:#f9deec;
-  --select-bg:#d5efff;
-  --select-text:#223853;
-  --select-border:#789ab2;
   --shadow:0 6px 20px #35226c0c;
 }
 
 [data-theme="dark"]{
   color-scheme:dark;
   --bg:#211530;
-  --card:#302042;
+  --card:#19171e;
   --text:#fff7ff;
   --muted:#e2d4ef;
   --border:#8a70a2;
@@ -312,10 +309,10 @@ iframe{
   appearance:none;
   -webkit-appearance:none;
   -moz-appearance:none;
-  background:var(--select-bg);
+  background:var(--card);
   background-image:none !important;
-  color:var(--select-text);
-  border:1px solid var(--select-border);
+  color:var(--text);
+  border:1px solid var(--border);
   border-radius:10px;
   font-size:16px;
 }
@@ -328,7 +325,7 @@ iframe{
   transform:translateY(-50%);
   border-left:6px solid transparent;
   border-right:6px solid transparent;
-  border-top:8px solid var(--select-text);
+  border-top:8px solid var(--text);
   pointer-events:none;
 }
 
@@ -402,9 +399,9 @@ html {
 
 @media (max-width:899px){
   .producerControls .input,
-  .historyControls .input{ padding-inline:6px; font-size:14px; }
+  .historyControls .input{ padding-inline:6px; }
   .producerControls select,
-  .historyControls select{ padding:12px 24px 12px 6px; font-size:14px; }
+  .historyControls select{ padding:12px 24px 12px 6px; }
   .producerControls .selectWrap::after,
   .historyControls .selectWrap::after{ right:9px; border-left-width:4px; border-right-width:4px; border-top-width:6px; }
 }
@@ -412,8 +409,15 @@ html {
 
 .songFilters .row{ grid-template-columns:repeat(2,minmax(0,1fr)); }
 .songFilters .selectWrap{ min-width:0; }
-.songFilters select{ padding-right:30px; }
-.songFilters .selectWrap::after{ right:12px; border-left-width:4px; border-right-width:4px; border-top-width:6px; }
+
+@media (max-width:899px){
+  .songFilters select{ padding-right:30px; }
+  .songFilters .selectWrap::after{ right:12px; border-left-width:4px; border-right-width:4px; border-top-width:6px; }
+}
+
+@media (min-width:900px){
+  .recommendControls .selectWrap{ width:100%; }
+}
 
 .cardLink:hover{
   border-color:var(--accent);
