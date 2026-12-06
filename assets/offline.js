@@ -54,7 +54,7 @@ async function loadJson(path) {
 }
 
 function headerHtml(active){
-  const a = (x)=> x===active ? 'style="color:var(--text);font-weight:600;"' : ""
+  const a = (x)=> x===active ? 'aria-current="page"' : ""
   const themeIcon = document.documentElement?.getAttribute("data-theme") === "dark" ? "☀️" : "🌙"
   return `
   <header class="header">
@@ -494,6 +494,7 @@ return {}
 },
 "history":()=>{
 const { escapeHtml, norm, qs, loadJson, headerHtml } = modules.app
+const { matchesSearch, romanizeKana } = modules.catalog
 document.getElementById("header").innerHTML = headerHtml("history")
 
 const yearSel = qs("year")
@@ -553,7 +554,10 @@ function filter(){
   const rows = items.filter(x=>{
     const hitYear = y ? x.date.startsWith(`${y}-`) : true
     const target = norm(`${x.date} ${formatYear(x.date)} ${formatMonthDay(x.date)} ${x.title} ${x.summary||""}`)
-    const hitWord = word ? target.includes(word) : true
+    const aliases = x.aliases || []
+    const hitWord = !word || target.includes(word) ||
+      /[a-z0-9ぁ-ゖ]/i.test(word) &&
+      [target, ...aliases, ...aliases.map(romanizeKana)].some(value => matchesSearch(value, word))
     return hitYear && hitWord
   }).sort((a,b)=> b.date.localeCompare(a.date) || a.id.localeCompare(b.id))
 
@@ -984,7 +988,6 @@ const count = qs("count")
 const sort = qs("sort")
 
 let producers = []
-const safe = (v)=> v==null ? "" : String(v)
 
 function render(items){
   count.textContent = `${items.length} 人`
@@ -1003,7 +1006,7 @@ function filter(){
   const word = norm(q.value.trim())
   const items = producers
     .filter(p=>{
-      const target = norm([...searchWords(p),p.summary].map(safe).join(" "))
+      const target = norm(searchWords(p).join(" "))
       return word ? matchesSearch(target,word) : true
     })
     .sort((a,b) => {
