@@ -12,7 +12,6 @@ const datasets = Object.fromEntries(await Promise.all(
   ['songs','vocals','producers','config','history'].map(async name=>[name,JSON.parse(await read('data/'+name+'.json'))])
 ))
 
-// The project uses named imports from its own two shared modules.
 function classicModule(source) {
   const exports = []
   const body = source
