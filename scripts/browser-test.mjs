@@ -145,7 +145,7 @@ try {
     await open('song.html?id=unknown','document.querySelector("main").textContent.includes("見つかりません")')
     await open('recommend.html','document.querySelectorAll("#recTag option").length === 11')
     assert.equal(await run('document.querySelector("#recTag").value === ""'),true)
-    assert.equal(await run('document.querySelector("#recTag option").textContent === "曲の特徴"'),true)
+    assert.equal(await run('document.querySelector("#recTag option").textContent === "特徴"'),true)
     assert.equal(await run('document.querySelectorAll("#tagList a").length === Number.parseInt(document.querySelector("#tagHint").textContent,10)'),true)
     await set('recTag','中毒性')
     assert.ok(await run('document.querySelectorAll("#tagList a").length')>0)
