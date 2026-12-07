@@ -97,22 +97,15 @@
   },
   {
     "id": "hachi",
-    "legacyIds": [],
     "name": "ハチ",
     "nameKana": "はち",
-    "nameEn": "HACHI",
-    "aliases": [
-      "米津玄師"
-    ],
+    "aliases": ["米津玄師"],
     "debuted": "2009",
-    "legacyActiveYears": "2009-",
     "summary": "独特な世界観とダークで中毒性のあるメロディが特徴のボカロP",
     "links": {
-      "official": "https://reissuerecords.net/",
       "youtube": "https://www.youtube.com/channel/UCUCeZaZeJbEYAAzvMgrKOPQ",
       "niconico": "https://www.nicovideo.jp/user/380847",
       "x": "https://x.com/hachi_08",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/6ptdMFoqgQZRoccAYK9Opd",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%83%8F%E3%83%81/727267782",
       "youtubeMusic": "https://music.youtube.com/@KenshiYonezu"
@@ -120,43 +113,31 @@
   },
   {
     "id": "rerulili",
-    "legacyIds": [],
     "name": "れるりり",
     "nameKana": "れるりり",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "debuted": "2009",
     "summary": "物語性のある楽曲やメッセージ性の強い歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@rerulili",
       "niconico": "https://www.nicovideo.jp/user/2591026",
       "x": "https://x.com/rerulili",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/0pe4oh93288gTffEVZWZ1H",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%82%8C%E3%82%8B%E3%82%8A%E3%82%8A/345355221",
       "youtubeMusic": "https://music.youtube.com/@rerulili"
     }
   },
   {
-    "id": "p164",
-    "legacyIds": [
-      "164"
-    ],
+    "id": "164",
     "name": "164",
     "nameKana": "いちろくよん",
-    "nameEn": "164",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "debuted": "2008",
     "summary": "力強いロックサウンドとエモーショナルなメロディが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@164203",
       "niconico": "https://www.nicovideo.jp/user/582229",
       "x": "https://x.com/164203",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/4q1k4Y6SroqGJopNP90hYQ",
       "appleMusic": "https://music.apple.com/jp/artist/164/341594606",
       "youtubeMusic": "https://music.youtube.com/@164203"
@@ -164,22 +145,15 @@
   },
   {
     "id": "kemu",
-    "legacyIds": [],
     "name": "kemu",
     "nameKana": "けむ",
-    "nameEn": "kemu",
-    "aliases": [
-      "kemu vox"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2011-",
+    "aliases": ["kemu vox"],
+    "debuted": "2011",
     "summary": "高速ロックサウンドとドラマ性の強い展開が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@keisanbeta",
       "niconico": "https://www.nicovideo.jp/user/24550889",
       "x": "https://x.com/keisanbeta",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/507QnVgC6ftR1n8a3eGbd3",
       "appleMusic": "https://music.apple.com/jp/artist/kemu/396881293",
       "youtubeMusic": "https://music.youtube.com/@keisanbeta"
@@ -187,22 +161,15 @@
   },
   {
     "id": "jin",
-    "legacyIds": [],
     "name": "じん",
     "nameKana": "じん",
-    "nameEn": null,
-    "aliases": [
-      "自然の敵P"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2011-",
+    "aliases": ["自然の敵P"],
+    "debuted": "2011",
     "summary": "物語性の強い楽曲と疾走感あるロックサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@officialyoutubechannel163",
       "niconico": "https://www.nicovideo.jp/user/15872264",
       "x": "https://x.com/jin_jin_suruyo",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/7to1UlTpu40h7CpjRPkGqA",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%81%98%E3%82%93/547921969",
       "youtubeMusic": "https://music.youtube.com/@officialyoutubechannel163"
@@ -210,22 +177,15 @@
   },
   {
     "id": "orangestar",
-    "legacyIds": [
-      "Orangestar"
-    ],
     "name": "Orangestar",
     "nameKana": "おれんじすたー",
-    "nameEn": "Orangestar",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2013-",
+    "debuted": "2013",
     "summary": "爽やかで疾走感のあるロックサウンドと切なさを帯びた青春的世界観が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@OrangestarAS",
       "niconico": "https://www.nicovideo.jp/user/32260190",
       "x": "https://x.com/MikanseiP",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/420aixNZr4paRQmuRXz3DS",
       "appleMusic": "https://music.apple.com/jp/artist/orangestar/1515449554",
       "youtubeMusic": "https://music.youtube.com/@OrangestarAS"
@@ -233,22 +193,15 @@
   },
   {
     "id": "balloon",
-    "legacyIds": [],
     "name": "バルーン",
     "nameKana": "ばるーん",
-    "nameEn": null,
-    "aliases": [
-      "須田景凪"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2013-",
+    "aliases": ["須田景凪"],
+    "debuted": "2013",
     "summary": "ダークで洗練されたサウンドと比喩的で印象的な歌詞が特徴のボカロP",
-    "links": {
-      "official": null,
+    "links": {,
       "youtube": "https://www.youtube.com/@KeinaSudaBalloon",
       "niconico": "https://www.nicovideo.jp/user/14203891",
       "x": "https://x.com/balloon0120",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/49sPDY14qlYMAdi6WDsvva",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%83%90%E3%83%AB%E3%83%BC%E3%83%B3/1271271748",
       "youtubeMusic": "https://music.youtube.com/@KeinaSudaBalloon"
@@ -256,20 +209,15 @@
   },
   {
     "id": "kanzakiiori",
-    "legacyIds": [],
     "name": "カンザキイオリ",
     "nameKana": "かんざきいおり",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2014-",
+    "debuted": "2014",
     "summary": "哲学的で痛みを伴う感情を描く歌詞とドラマチックな展開が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@IoriKanzaki",
       "niconico": "https://www.nicovideo.jp/user/41144290",
       "x": "https://x.com/kurogaki0311",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/54CcLaFcLnAElSbnjKGCm6",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%82%AB%E3%83%B3%E3%82%B6%E3%82%AD%E3%82%A4%E3%82%AA%E3%83%AA/1451625984",
       "youtubeMusic": "https://music.youtube.com/@IoriKanzaki"
@@ -277,22 +225,15 @@
   },
   {
     "id": "kanaria",
-    "legacyIds": [
-      "Kanaria"
-    ],
     "name": "Kanaria",
     "nameKana": "かなりあ",
-    "nameEn": "Kanaria",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2020-",
+    "debuted": "2020",
     "summary": "ダークでスタイリッシュなサウンドと強い中毒性を持つメロディが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@kanaria9704",
       "niconico": "https://www.nicovideo.jp/user/95303437",
       "x": "https://x.com/Kanaria390",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/1k5LyiTCRzPjORzcgHqJxF",
       "appleMusic": "https://music.apple.com/jp/artist/kanaria/1522309252",
       "youtubeMusic": "https://music.youtube.com/@kanaria9704"
@@ -300,20 +241,15 @@
   },
   {
     "id": "threee",
-    "legacyIds": [],
     "name": "すりぃ",
     "nameKana": "すりぃ",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2018-",
+    "debuted": "2018",
     "summary": "中毒性の高いメロディと軽快で癖のあるサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@THREEE_0303",
       "niconico": "https://www.nicovideo.jp/user/78655994",
       "x": "https://x.com/iii0303_8",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/29XdcKZcwr9ikcmxud5UEa",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%81%99%E3%82%8A%E3%81%83/1401778817",
       "youtubeMusic": "https://music.youtube.com/@THREEE_0303"
@@ -321,20 +257,15 @@
   },
   {
     "id": "teniwoha",
-    "legacyIds": [],
     "name": "てにをは",
     "nameKana": "てにをは",
-    "nameEn": "teniwoha",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2010-",
+    "debuted": "2010",
     "summary": "独特な言葉選びと中毒性のあるリズムが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/channel/UCQAdXyrF2fYcqdXUUW3YxUg",
       "niconico": "https://www.nicovideo.jp/user/5272155",
       "x": "https://x.com/edogawa_sampo",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/6agSBzJ9kJnlglVc271CLD",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%81%A6%E3%81%AB%E3%82%92%E3%81%AF/569453039",
       "youtubeMusic": "https://music.youtube.com/@teniwoha_official"
@@ -342,20 +273,15 @@
   },
   {
     "id": "kairikibear",
-    "legacyIds": [],
     "name": "かいりきベア",
     "nameKana": "かいりきべあ",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2011-",
+    "debuted": "2011",
     "summary": "攻撃的で中毒性の高いロックサウンドと感情をむき出しにした歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@kairikibear",
       "niconico": "https://www.nicovideo.jp/user/21990565",
       "x": "https://x.com/kairiki_bear",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/6PpaQ5s7sGyfCCL6l3yptE",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%81%8B%E3%81%84%E3%82%8A%E3%81%8D%E3%83%99%E3%82%A2/599887397",
       "youtubeMusic": "https://music.youtube.com/@kairikibear"
@@ -363,22 +289,15 @@
   },
   {
     "id": "chinozo",
-    "legacyIds": [
-      "Chinozo"
-    ],
     "name": "Chinozo",
     "nameKana": "ちのぞー",
-    "nameEn": "Chinozo",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2018-",
+    "debuted": "2018",
     "summary": "ポップで中毒性の高いメロディとキャッチーで疾走感あるサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@chinozo_",
       "niconico": "https://www.nicovideo.jp/user/55005244",
       "x": "https://x.com/chinozo_",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/205dGSmCjnFA0Mjptshdsx",
       "appleMusic": "https://music.apple.com/jp/artist/chinozo/1502789413",
       "youtubeMusic": "https://music.youtube.com/@chinozo_"
@@ -386,20 +305,15 @@
   },
   {
     "id": "tsumiki",
-    "legacyIds": [],
     "name": "ツミキ",
     "nameKana": "つみき",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2017-",
+    "debuted": "2017",
     "summary": "エモーショナルで疾走感のあるサウンドと文学的で比喩的な歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@tsumiki_NOMELONNOLEMON",
       "niconico": "https://www.nicovideo.jp/user/73543796",
       "x": "https://x.com/_23ki_",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/7ctyyNnO9O2dDD8bHjkCAh",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%83%84%E3%83%9F%E3%82%AD/1474196194",
       "youtubeMusic": "https://music.youtube.com/@tsumiki_NOMELONNOLEMON"
@@ -407,22 +321,15 @@
   },
   {
     "id": "pinocchiop",
-    "legacyIds": [],
     "name": "ピノキオピー",
     "nameKana": "ぴのきおぴー",
-    "nameEn": "PinocchioP",
-    "aliases": [
-      "PinocchioP"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "aliases": ["PinocchioP"],
+    "debuted": "2009",
     "summary": "独特な世界観と風刺的で哲学的な歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@pinocchiop",
       "niconico": "https://www.nicovideo.jp/user/865591",
       "x": "https://x.com/pinocchiop",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/3b7jPCedJ2VH4l4rcOTvNC",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%83%94%E3%83%8E%E3%82%AD%E3%82%AA%E3%83%94%E3%83%BC/473591721",
       "youtubeMusic": "https://music.youtube.com/@pinocchiop"
@@ -430,22 +337,15 @@
   },
   {
     "id": "iroha",
-    "legacyIds": [],
     "name": "iroha",
     "nameKana": "いろは",
-    "nameEn": "iroha",
-    "aliases": [
-      "sasaki"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "aliases": ["sasaki"],
+    "debuted": "2008",
     "summary": "重厚なロックサウンドと力強いギターアレンジが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@iroha_sasaki",
       "niconico": "https://www.nicovideo.jp/user/351409",
       "x": "https://x.com/iroha_sasaki",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/0ucp2eJpluVvW5qn53vIuc",
       "appleMusic": "https://music.apple.com/jp/artist/iroha-sasaki/319778364",
       "youtubeMusic": "https://music.youtube.com/@iroha_sasaki"
@@ -453,20 +353,15 @@
   },
   {
     "id": "noripy",
-    "legacyIds": [],
     "name": "のりぴー",
     "nameKana": "のりぴー",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "debuted": "2008",
     "summary": "爽やかなポップサウンドと親しみやすいメロディが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@noripy0929",
       "niconico": "https://www.nicovideo.jp/user/529223",
       "x": "https://x.com/noripy929",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/39d9m5GZSuy0uhtRcPdlL6",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%81%AE%E3%82%8A%E3%81%B4%E3%83%BC/322410748",
       "youtubeMusic": "https://music.youtube.com/@noripy0929"
@@ -474,22 +369,15 @@
   },
   {
     "id": "p40mP",
-    "legacyIds": [
-      "40mP"
-    ],
     "name": "40mP",
     "nameKana": "よんじゅうめーとるぴー",
-    "nameEn": "40mP",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "debuted": "2008",
     "summary": "等身大の感情を描く歌詞と温かみのあるポップサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@40mP",
       "niconico": "https://www.nicovideo.jp/user/3343223",
       "x": "https://x.com/40mp",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/69jNq4RZ3PvQJvMeqtdz7O",
       "appleMusic": "https://music.apple.com/jp/artist/40mp/334467964",
       "youtubeMusic": "https://music.youtube.com/@40mP"
@@ -497,22 +385,15 @@
   },
   {
     "id": "chouchouP",
-    "legacyIds": [],
     "name": "蝶々P",
     "nameKana": "ちょうちょうぴー",
-    "nameEn": "papiyon",
-    "aliases": [
-      "papiyon"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "aliases": ["papiyon"],
+    "debuted": "2009",
     "summary": "叙情的で美しいメロディと繊細で切ない歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@papiyon_cyoucyo",
       "niconico": "https://www.nicovideo.jp/user/1137213",
       "x": "https://x.com/papiyon_cyoucyo",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/7CXpI4kbhvfqUGd7LiXbUJ",
       "appleMusic": "https://music.apple.com/jp/artist/%E8%9D%B6%E3%80%85p/440646852",
       "youtubeMusic": "https://music.youtube.com/@papiyon_cyoucyo"
@@ -520,22 +401,15 @@
   },
   {
     "id": "dixieFlatline",
-    "legacyIds": [
-      "DixieFlatline"
-    ],
     "name": "Dixie Flatline",
     "nameKana": "でぃくしーふらっとらいん",
-    "nameEn": "Dixie Flatline",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "debuted": "2008",
     "summary": "ジャズやポップスの要素を取り入れた洗練されたサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@dixieflatlineVOC",
       "niconico": "https://www.nicovideo.jp/user/1169727",
       "x": "https://x.com/DixieF_Yeheyuan",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/4MHlylTNjedvcP4Hyroy80",
       "appleMusic": "https://music.apple.com/jp/artist/dixie-flatline/305322894",
       "youtubeMusic": "https://music.youtube.com/@dixieflatlineVOC"
@@ -543,20 +417,15 @@
   },
   {
     "id": "yuuyu",
-    "legacyIds": [],
     "name": "ゆうゆ",
     "nameKana": "ゆうゆ",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "debuted": "2008",
     "summary": "透明感のあるメロディと爽やかなポップサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@yuuyu_ssry",
       "niconico": "https://www.nicovideo.jp/user/325945",
       "x": "https://x.com/yuuyu_ssry",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/71zHJXISQcv3SrJ2ppR6dA",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%82%86%E3%81%86%E3%82%86/593822864",
       "youtubeMusic": "https://music.youtube.com/@yuuyu_ssry"
@@ -564,20 +433,15 @@
   },
   {
     "id": "jimmysamP",
-    "legacyIds": [],
     "name": "ジミーサムP",
     "nameKana": "じみーさむぴー",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "debuted": "2008",
     "summary": "英語詞を取り入れたクールなロックサウンドと洗練されたアレンジが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@jimmythumb",
       "niconico": "https://www.nicovideo.jp/user/7032706",
       "x": "https://x.com/jimmythumb",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/0SHnvufFixG9v3C7hRrW7U",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%82%B8%E3%83%9F%E3%83%BC%E3%82%B5%E3%83%A0p/1691676415",
       "youtubeMusic": "https://music.youtube.com/@jimmythumb"
@@ -585,20 +449,15 @@
   },
   {
     "id": "keeno",
-    "legacyIds": [],
     "name": "keeno",
     "nameKana": "きーの",
-    "nameEn": "keeno",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "debuted": "2009",
     "summary": "静かで儚いメロディと繊細で切実な感情を描く歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@keeno_official6365",
       "niconico": "https://www.nicovideo.jp/user/10821010",
       "x": "https://x.com/kee_no",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/2UCKzu3ECL4Qs8LLon6B3C",
       "appleMusic": "https://music.apple.com/jp/artist/keeno/865361282",
       "youtubeMusic": "https://music.youtube.com/@keeno_official6365"
@@ -606,22 +465,15 @@
   },
   {
     "id": "nanou",
-    "legacyIds": [],
     "name": "ナノウ",
     "nameKana": "なのう",
-    "nameEn": null,
-    "aliases": [
-      "ほえほえP"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "aliases": ["ほえほえP"],
+    "debuted": "2008",
     "summary": "切なさを帯びたメロディと叙情的な歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@NanouOfficial",
       "niconico": "https://www.nicovideo.jp/user/10108605",
       "x": "https://x.com/koyama_nanou",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/0jyBcr7uru5IocRAewL5c1",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%83%8A%E3%83%8E%E3%82%A6/404172744",
       "youtubeMusic": "https://music.youtube.com/@NanouOfficial"
@@ -629,20 +481,15 @@
   },
   {
     "id": "wowaka",
-    "legacyIds": [],
     "name": "wowaka",
     "nameKana": "をわか",
-    "nameEn": "wowaka",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "debuted": "2009",
     "summary": "鋭い言葉選びと疾走感あふれるロックサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@hitorie_JP",
       "niconico": "https://www.nicovideo.jp/user/11912389",
       "x": "https://x.com/wowaka",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/65MYE6R7PCyVAhHrQploNT",
       "appleMusic": "https://music.apple.com/jp/artist/wowaka/359584491",
       "youtubeMusic": "https://music.youtube.com/@hitorie_JP"
@@ -650,22 +497,15 @@
   },
   {
     "id": "junky",
-    "legacyIds": [
-      "Junky"
-    ],
     "name": "Junky",
     "nameKana": "じゃんきー",
-    "nameEn": "Junky",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "debuted": "2009",
     "summary": "キャッチーで可愛らしいポップサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@Junky_BOX",
       "niconico": "https://www.nicovideo.jp/user/11314366",
       "x": "https://x.com/Junky_Box",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/27zGTaNhRigZ38OMUWNPnm",
       "appleMusic": "https://music.apple.com/jp/artist/junky/396814786",
       "youtubeMusic": "https://music.youtube.com/@Junky_BOX"
@@ -673,22 +513,15 @@
   },
   {
     "id": "koyori",
-    "legacyIds": [],
     "name": "koyori",
     "nameKana": "こより",
-    "nameEn": "koyori",
-    "aliases": [
-      "電ポルP"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "aliases": ["電ポルP"],
+    "debuted": "2009",
     "summary": "繊細で内省的な歌詞と透明感のあるロックサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@koyori",
       "niconico": "https://www.nicovideo.jp/user/865371",
       "x": "https://x.com/koyokoyokoyori",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/1dBDN8LP56AoeoYy4KvgdN",
       "appleMusic": "https://music.apple.com/jp/artist/koyori/379031640",
       "youtubeMusic": "https://music.youtube.com/@koyori"
@@ -696,22 +529,15 @@
   },
   {
     "id": "neru",
-    "legacyIds": [
-      "Neru"
-    ],
     "name": "Neru",
     "nameKana": "ねる",
-    "nameEn": "Neru",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2010-",
+    "debuted": "2010",
     "summary": "攻撃的で社会風刺的な歌詞と疾走感のあるロックサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@NeruOFFICIAL",
       "niconico": "https://www.nicovideo.jp/user/112798",
       "x": "https://x.com/neru_sleep",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/0rhcL1Mw7J9YJRDpD6mhXr",
       "appleMusic": "https://music.apple.com/jp/artist/neru/320815306",
       "youtubeMusic": "https://music.youtube.com/@NeruOFFICIAL"
@@ -719,22 +545,15 @@
   },
   {
     "id": "mothy",
-    "legacyIds": [],
     "name": "mothy",
     "nameKana": "もっちー",
-    "nameEn": "mothy",
-    "aliases": [
-      "悪ノP"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "aliases": ["悪ノP"],
+    "debuted": "2008",
     "summary": "壮大な物語構成とクラシカルなサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@mothyakuno7098",
       "niconico": "https://www.nicovideo.jp/user/907343",
       "x": "https://x.com/mothy_akuno",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/7LOYTIZlvOwx83g2iBL3eM",
       "appleMusic": "https://music.apple.com/jp/artist/mothy/319643419",
       "youtubeMusic": "https://music.youtube.com/@mothyakuno7098"
@@ -742,20 +561,15 @@
   },
   {
     "id": "yanagi",
-    "legacyIds": [],
     "name": "yanagi",
     "nameKana": "やなぎ",
-    "nameEn": "yanagi",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2007-",
+    "debuted": "2007",
     "summary": "透明感のあるサウンドと叙情的なメロディが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": null,
       "niconico": "https://www.nicovideo.jp/user/330524",
       "x": null,
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/3X7Fn11Xfsp6VDP3kCGGWv",
       "appleMusic": null,
       "youtubeMusic": null
@@ -763,22 +577,15 @@
   },
   {
     "id": "minato",
-    "legacyIds": [],
     "name": "minato",
     "nameKana": "みなと",
-    "nameEn": "minato",
-    "aliases": [
-      "流星P"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "aliases": ["流星P"],
+    "debuted": "2008",
     "summary": "叙情的で壮大なバラードと切なさを帯びたメロディが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@minato_k",
       "niconico": "https://www.nicovideo.jp/user/912063",
       "x": "https://x.com/minato_k",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/7C6vy61uSAmyiHmeGo4xe8",
       "appleMusic": "https://music.apple.com/jp/artist/%E6%B9%8A%E8%B2%B4%E5%A4%A7-%E6%B5%81%E6%98%9Fp/1473380527",
       "youtubeMusic": "https://music.youtube.com/@minato_k"
@@ -786,20 +593,15 @@
   },
   {
     "id": "doriko",
-    "legacyIds": [],
     "name": "doriko",
     "nameKana": "どりこ",
-    "nameEn": "doriko",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2007-",
+    "debuted": "2007",
     "summary": "切なく美しいメロディと王道バラードが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@unformed2",
       "niconico": "https://www.nicovideo.jp/user/655340",
       "x": "https://x.com/doriko_",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/16YLTve2FXhfNIn0YO9yER",
       "appleMusic": "https://music.apple.com/jp/artist/doriko/327055033",
       "youtubeMusic": "https://music.youtube.com/@unformed2"
@@ -807,24 +609,15 @@
   },
   {
     "id": "tpocket",
-    "legacyIds": [
-      "TPOCKET"
-    ],
     "name": "T-POCKET",
     "nameKana": "てぃーぽけっと",
-    "nameEn": "T-POCKET",
-    "aliases": [
-      "とみー"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "aliases": ["とみー"],
+    "debuted": "2009",
     "summary": "ポップで親しみやすいメロディと可愛らしい世界観が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@Tpocket321",
       "niconico": "https://www.nicovideo.jp/user/3113117",
       "x": "https://x.com/Tommy_Po",
-      "wikipedia": null,
       "spotify": null,
       "appleMusic": "https://music.apple.com/jp/artist/%E5%86%A8%E7%94%B0%E6%82%A0%E6%96%97-%E3%81%A8%E3%81%BF%E3%83%BC-t-pocket/351748078",
       "youtubeMusic": "https://music.youtube.com/@Tpocket321"
@@ -832,20 +625,15 @@
   },
   {
     "id": "halyosy",
-    "legacyIds": [],
     "name": "halyosy",
     "nameKana": "はるよし",
-    "nameEn": "halyosy",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "debuted": "2008",
     "summary": "力強いメッセージ性と合唱的な広がりを持つ楽曲が特徴のクリエイター",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@halyosy",
       "niconico": "https://www.nicovideo.jp/user/1101042",
       "x": "https://x.com/halyosy",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/1n7bHz03w0ew7UNCw1dAiA",
       "appleMusic": "https://music.apple.com/jp/artist/halyosy/395156256",
       "youtubeMusic": "https://music.youtube.com/@halyosy"
@@ -853,20 +641,15 @@
   },
   {
     "id": "hinatadenko",
-    "legacyIds": [],
     "name": "日向電工",
     "nameKana": "ひなたでんこう",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2013-",
+    "debuted": "2013",
     "summary": "鋭く攻撃的なロックサウンドと中毒性の高いメロディが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": null,
       "niconico": "https://www.nicovideo.jp/user/28540911",
       "x": "https://x.com/hinataEW",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/7tOWLqvZMnDRMSceKrAwP8",
       "appleMusic": "https://music.apple.com/jp/artist/%E6%97%A5%E5%90%91%E9%9B%BB%E5%B7%A5/1204695021",
       "youtubeMusic": null
@@ -874,22 +657,15 @@
   },
   {
     "id": "nbuna",
-    "legacyIds": [],
     "name": "n-buna",
     "nameKana": "なぶな",
-    "nameEn": "n-buna",
-    "aliases": [
-      "ヨルシカ"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2012-",
+    "aliases": ["ヨルシカ"],
+    "debuted": "2012",
     "summary": "叙情的で文学性の高い歌詞と透明感のあるサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@nbuna",
       "niconico": "https://www.nicovideo.jp/user/26225387",
       "x": "https://x.com/nbuna_staff",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/5DvySD4yjxyj8NvBWNfImP",
       "appleMusic": "https://music.apple.com/jp/artist/n-buna/747234864",
       "youtubeMusic": "https://music.youtube.com/@nbuna"
@@ -897,20 +673,15 @@
   },
   {
     "id": "scop",
-    "legacyIds": [],
     "name": "すこっぷ",
     "nameKana": "すこっぷ",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "debuted": "2009",
     "summary": "等身大の感情を丁寧に描く歌詞と爽やかで温かみのあるポップサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@scopscop35",
       "niconico": "https://www.nicovideo.jp/user/8785358",
       "x": "https://x.com/scopscop",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/0nUd9oIcmVWMeYtx4sfJJv",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%81%99%E3%81%93%E3%81%A3%E3%81%B7/342874697",
       "youtubeMusic": "https://music.youtube.com/@scopscop35"
@@ -918,20 +689,15 @@
   },
   {
     "id": "hiiragikirai",
-    "legacyIds": [],
     "name": "柊キライ",
     "nameKana": "ひいらぎきらい",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2019-",
+    "debuted": "2019",
     "summary": "不穏でダークなサウンドと独特な言葉選びが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@kirai_iyaiya",
       "niconico": "https://www.nicovideo.jp/user/87208347",
       "x": "https://x.com/Kirai_dark",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/6enAUr8uYLFYHKDcnRUst2",
       "appleMusic": "https://music.apple.com/jp/artist/%E6%9F%8A%E3%82%AD%E3%83%A9%E3%82%A4/1455321114",
       "youtubeMusic": "https://music.youtube.com/@kirai_iyaiya"
@@ -939,20 +705,15 @@
   },
   {
     "id": "yurrycanon",
-    "legacyIds": [],
     "name": "ユリイ・カノン",
-    "nameKana": null,
-    "nameEn": null,
+    "nameKana": "ゆりいかのん",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2016-",
+    "debuted": "2016",
     "summary": "激しく感情を揺さぶるロックサウンドと文学的な歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@YurryCanon",
       "niconico": "https://www.nicovideo.jp/user/53435803",
       "x": "https://x.com/yurryCanon",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/1m34pv256vfYU7zY1vozJT",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%83%A6%E3%83%AA%E3%82%A4-%E3%82%AB%E3%83%8E%E3%83%B3/1178952734",
       "youtubeMusic": "https://music.youtube.com/@YurryCanon"
@@ -960,20 +721,15 @@
   },
   {
     "id": "nayutalien",
-    "legacyIds": [],
     "name": "ナユタン星人",
     "nameKana": "なゆたんせいじん",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2015-",
+    "debuted": "2015",
     "summary": "宇宙をモチーフにしたポップで中毒性の高いサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@officialnayutalien1318",
       "niconico": "https://www.nicovideo.jp/user/49716308",
       "x": "https://x.com/NayutalieN",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/0U2Emr9cdZNcbqSoKoWb8c",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%83%8A%E3%83%A6%E3%82%BF%E3%83%B3%E6%98%9F%E4%BA%BA/1072272327",
       "youtubeMusic": "https://music.youtube.com/@officialnayutalien1318"
@@ -981,20 +737,15 @@
   },
   {
     "id": "syudou",
-    "legacyIds": [],
     "name": "syudou",
     "nameKana": "しゅどう",
-    "nameEn": "syudou",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2012-",
+    "debuted": "2012",
     "summary": "ダークで中毒性のあるサウンドと攻撃的かつ内省的な歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@syudou_official",
       "niconico": "https://www.nicovideo.jp/user/3489219",
       "x": "https://x.com/tikandame",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/43XkWaoCS0wKjuMJrWFgoa",
       "appleMusic": "https://music.apple.com/jp/artist/syudou/1437504637",
       "youtubeMusic": "https://music.youtube.com/@syudou_official"
@@ -1002,22 +753,15 @@
   },
   {
     "id": "nuyuri",
-    "legacyIds": [],
     "name": "ぬゆり",
     "nameKana": "ぬゆり",
-    "nameEn": "Lanndo",
-    "aliases": [
-      "Lanndo"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2013-",
+    "aliases": ["Lanndo"],
+    "debuted": "2013",
     "summary": "洗練されたエレクトロサウンドと独特な言葉選びが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@LanndonulutOfficial",
       "niconico": "https://www.nicovideo.jp/user/10917285",
       "x": "https://x.com/nulut",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/3ZIOAB6YRggYj0LIG6JLXx",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%81%AC%E3%82%86%E3%82%8A/809636144",
       "youtubeMusic": "https://music.youtube.com/@LanndonulutOfficial"
@@ -1025,22 +769,15 @@
   },
   {
     "id": "eve",
-    "legacyIds": [
-      "Eve"
-    ],
     "name": "Eve",
     "nameKana": "いぶ",
-    "nameEn": "Eve",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "debuted": "2009",
     "summary": "歌い手出身のシンガーソングライター",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@ooo0eve0ooo",
       "niconico": "https://www.nicovideo.jp/user/10103681",
       "x": "https://x.com/oO0Eve0Oo",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/58oPVy7oihAEXE0Ott6JOf",
       "appleMusic": "https://music.apple.com/jp/artist/eve/1080967231",
       "youtubeMusic": "https://music.youtube.com/@ooo0eve0ooo"
@@ -1048,24 +785,15 @@
   },
   {
     "id": "tokotoko",
-    "legacyIds": [
-      "TOKOTOKO"
-    ],
     "name": "TOKOTOKO",
     "nameKana": "とことこ",
-    "nameEn": "TOKOTOKO",
-    "aliases": [
-      "西沢さんP"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2010-",
+    "aliases": ["西沢さんP"],
+    "debuted": "2010",
     "summary": "爽やかでポップなロックサウンドと等身大の恋愛感情を描く歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@ZawasoOfficial",
       "niconico": "https://www.nicovideo.jp/user/11450042",
       "x": "https://x.com/NishizawasanP",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/4D6R9IkfxEFHtLrm7D2LUH",
       "appleMusic": "https://music.apple.com/jp/artist/tokotoko-%E8%A5%BF%E6%B2%A2%E3%81%95%E3%82%93p/356832273",
       "youtubeMusic": "https://music.youtube.com/@ZawasoOfficial"
@@ -1073,24 +801,15 @@
   },
   {
     "id": "easyPop",
-    "legacyIds": [
-      "EasyPop"
-    ],
     "name": "EasyPop",
     "nameKana": "いーじーぽっぷ",
-    "nameEn": "EasyPop",
-    "aliases": [
-      "BETTI"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "aliases": ["BETTI"],
+    "debuted": "2009",
     "summary": "ダンサブルでキャッチーなエレクトロポップが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@EasyPop_BETTI",
       "niconico": "https://www.nicovideo.jp/user/2423537",
       "x": "https://x.com/easypop_betti",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/36VXnOjLVJQUy8xH9dk6Po",
       "appleMusic": "https://music.apple.com/jp/artist/easypop/379572016",
       "youtubeMusic": "https://music.youtube.com/@EasyPop_BETTI"
@@ -1098,22 +817,15 @@
   },
   {
     "id": "jesusP",
-    "legacyIds": [],
     "name": "じーざすP",
     "nameKana": "じーざすぴー",
-    "nameEn": null,
-    "aliases": [
-      "ワンダフル☆オポチュニティ！"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2010-",
+    "aliases": ["ワンダフル☆オポチュニティ！"],
+    "debuted": "2010",
     "summary": "エネルギッシュでコミカルな楽曲が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@WANOPOch",
       "niconico": "https://www.nicovideo.jp/user/13893300",
       "x": "https://x.com/WAN_OPO",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/1cgkHLxHyQfJnQcdByebKr",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%81%98%E3%83%BC%E3%81%96%E3%81%99-%E3%83%AF%E3%83%B3%E3%83%80%E3%83%95%E3%83%AB-%E3%82%AA%E3%83%9D%E3%83%81%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3/479197937",
       "youtubeMusic": "https://music.youtube.com/@WANOPOch"
