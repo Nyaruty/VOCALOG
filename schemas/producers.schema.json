@@ -72,14 +72,6 @@
           }
         ]
       },
-      "debutedPrecision": {
-        "enum": [
-          null,
-          "year",
-          "month",
-          "day"
-        ]
-      },
       "links": {
         "type": "object",
         "properties": {
@@ -209,7 +201,6 @@
       "aliases",
       "summary",
       "debuted",
-      "debutedPrecision",
       "links",
       "featuredSongIds"
     ]
