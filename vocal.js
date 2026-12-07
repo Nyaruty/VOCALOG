@@ -1,4 +1,4 @@
-import { lookup, names, reading, related, byId } from "./catalog.js"
+import { lookup, names, reading, related, byId, link } from "./catalog.js"
 import { escapeHtml, getParam, loadJson, headerHtml, currentMonth, recommendationMonth } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("vocals")
@@ -30,8 +30,8 @@ async function main(){
     const links = v.links || {}
     const linkHtml = `
       <div class="links">
-        ${links.official ? `<a class="link" target="_blank" rel="noopener" href="${links.official}">公式</a>` : ""}
-        ${links.wikipedia ? `<a class="link" target="_blank" rel="noopener" href="${links.wikipedia}">Wikipedia</a>` : ""}
+        ${link(links.official,"公式")}
+        ${link(links.wikipedia,"Wikipedia")}
       </div>
     `
 
@@ -44,6 +44,7 @@ async function main(){
       ${v.voiceProvider ? `<p class="muted">声：${escapeHtml(v.voiceProvider)}</p>` : ""}
       ${v.released ? `<p class="muted">発売：${escapeHtml(v.released)}</p>` : ""}
       ${v.developer ? `<p class="muted">開発：${escapeHtml(v.developer)}</p>` : ""}
+      ${v.aliases?.length ? `<p class="muted">別名：${v.aliases.map(escapeHtml).join("／")}</p>` : ""}
       ${v.summary ? `<p>${escapeHtml(v.summary)}</p>` : ""}
       ${linkHtml}
     `

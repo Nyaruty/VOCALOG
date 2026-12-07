@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="VOCALOGのボカロ一覧。名前や音声合成エンジンで検索できます。">
+  <link rel="canonical" href="https://vocalog.jp/vocals.html">
   <title>ボカロ - VOCALOG</title>
 
   <script src="./theme.js"></script>
@@ -14,8 +16,8 @@
 
   <main class="wrap">
     <div class="card">
-      <input id="q" class="input" placeholder="名前・エンジンで検索" />
-      <p class="muted" id="count"></p>
+      <input id="q" aria-label="ボカロを検索" class="input" placeholder="名前・エンジンで検索" />
+      <p class="muted" id="count" role="status"></p>
     </div>
     <div id="list" class="grid"></div>
   </main>

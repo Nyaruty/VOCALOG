@@ -48,12 +48,17 @@ export async function loadJson(path) {
   let data = globalThis.vocalogFallbackData?.[key]
   if (data === undefined) {
     try {
-      const response = await fetch(path)
+      const response = await fetch(path, {cache: "no-cache", signal: AbortSignal.timeout(8000)})
       if (!response.ok) throw new Error(path + " " + response.status)
       data = await response.json()
       const valid = key === "config"
         ? Array.isArray(data?.genres) && Array.isArray(data?.recommendTags)
-        : Array.isArray(data) && (key !== "songs" || data.every(song => song && typeof song === "object" && typeof song.id === "string"))
+        : Array.isArray(data) && data.every(row => typeof row?.id === "string"
+            && (row.aliases === undefined || Array.isArray(row.aliases)))
+          && (key !== "songs" || data.every(song => typeof song.title === "string" &&
+            [normalizeSong(song).producerIds, normalizeSong(song).vocalIds, song.genres, song.recommendTags, song.tags].every(Array.isArray)))
+          && (key !== "producers" || data.every(row => typeof row.name === "string"))
+          && (key !== "history" || data.every(row => typeof row.date === "string" && typeof row.title === "string"))
           && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems) && vocal.voiceSystems.length > 0 && vocal.voiceSystems.every(name => typeof name === "string" && name.trim())))
       if (!valid) throw new Error("データ形式が異なります")
     } catch {

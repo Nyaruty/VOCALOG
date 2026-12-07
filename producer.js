@@ -54,12 +54,12 @@ async function main() {
     const linkHtml = `
       <div class="links">
         ${link(links.official,"公式サイト")} ${link(links.wikipedia,"Wikipedia")}
-        ${links.youtube ? `<a class="link" target="_blank" rel="noopener" href="${links.youtube}">YouTube</a>` : ""}
-        ${links.niconico ? `<a class="link" target="_blank" rel="noopener" href="${links.niconico}">ニコニコ</a>` : ""}
-        ${links.spotify ? `<a class="link" target="_blank" rel="noopener" href="${links.spotify}">Spotify</a>` : ""}
-        ${links.appleMusic ? `<a class="link" target="_blank" rel="noopener" href="${links.appleMusic}">Apple Music</a>` : ""}
-        ${links.youtubeMusic ? `<a class="link" target="_blank" rel="noopener" href="${links.youtubeMusic}">YouTube Music</a>` : ""}
-        ${links.x ? `<a class="link" target="_blank" rel="noopener" href="${links.x}">X</a>` : ""}
+        ${link(links.youtube,"YouTube")}
+        ${link(links.niconico,"ニコニコ")}
+        ${link(links.spotify,"Spotify")}
+        ${link(links.appleMusic,"Apple Music")}
+        ${link(links.youtubeMusic,"YouTube Music")}
+        ${link(links.x,"X")}
       </div>
     `
 
@@ -77,14 +77,10 @@ async function main() {
     const vMap = new Map(vocals.map(v => [v.id, v.name]))
     const allSongs = songs.filter(s => s.producerIds.includes(p.id))
 
-    const repSongs = allSongs.filter(s => p.featuredSongIds.includes(s.id))
+    const repSongs = allSongs.filter(s => s.isRepresentative === true)
     const repItems = (repSongs.length ? repSongs : allSongs)
       .slice()
       .sort((a, b) => {
-        const ao = p.featuredSongIds.indexOf(a.id)
-        const bo = p.featuredSongIds.indexOf(b.id)
-        if (repSongs.length && ao !== bo) return ao - bo
-
         const ar = a.released || ""
         const br = b.released || ""
         if (ar !== br) return br.localeCompare(ar)

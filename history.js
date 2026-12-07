@@ -1,5 +1,5 @@
 import { escapeHtml, norm, qs, loadJson, headerHtml } from "./app.js"
-import { matchesSearch, searchAliases } from "./catalog.js"
+import { matchesSearch, searchAliases, link, reportError } from "./catalog.js"
 
 document.getElementById("header").innerHTML = headerHtml("history")
 
@@ -27,7 +27,7 @@ function render(rows){
       <h2 class="title">${escapeHtml(formatYear(x.date))} - ${escapeHtml(x.title)}</h2>
       <p class="muted">${escapeHtml(formatDescription(x))}</p>
       ${(x.links||[]).filter(Boolean).length
-        ? `<div class="links">${(x.links||[]).filter(Boolean).map(u=>`<a class="link" target="_blank" rel="noopener" href="${u}">参考</a>`).join(" ")}</div>`
+        ? `<div class="links">${(x.links||[]).filter(Boolean).map(u=>link(u,"参考")).join(" ")}</div>`
         : ""}
     </div>
   `).join("")
@@ -75,7 +75,7 @@ async function main(){
     buildYears()
     filter()
   }catch(err){
-    document.body.innerHTML = `<div style="padding:16px;font-family:sans-serif;">読み込み失敗: ${escapeHtml(err.message)}</div>`
+    reportError(err)
   }
 }
 main()

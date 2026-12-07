@@ -24,7 +24,9 @@
   }
   start().catch(error => {
     const target = document.getElementById("content") || document.getElementById("list") || document.querySelector("main")
-    if (target) target.textContent = "VOCALOGのファイルを読み込めません。ZIPをすべて展開し、展開先の index.html を開いてください。"
+    if (target) target.textContent = location.protocol === "file:"
+      ? "VOCALOGのファイルを読み込めません。ZIPをすべて展開し、展開先の index.html を開いてください。"
+      : "ページを読み込めませんでした。再読み込みしてください。"
     console.error(error)
   })
 })()

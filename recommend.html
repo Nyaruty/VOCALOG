@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="VOCALOGのおすすめ曲を特徴で絞り込めます。">
+  <link rel="canonical" href="https://vocalog.jp/recommend.html">
   <title>おすすめ - VOCALOG</title>
 
   <script src="./theme.js"></script>
@@ -22,11 +24,11 @@
     <section class="card">
       <div class="row recommendControls">
         <h3 class="title" style="margin:0;">全体のおすすめ</h3>
-        <select id="recTag">
+        <select id="recTag" aria-label="特徴で絞り込む">
           <option value="" selected>特徴</option>
         </select>
       </div>
-      <p class="muted" id="tagHint"></p>
+      <p class="muted" id="tagHint" role="status"></p>
       <div id="tagList" class="grid"></div>
     </section>
 

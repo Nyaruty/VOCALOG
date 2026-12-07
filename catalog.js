@@ -63,7 +63,7 @@ export const searchWords = row => [
   ...searchAliases(row),...(row.legacyIds || [])
 ]
 export function searchKey(value) {
-  return norm(String(value || "").normalize("NFKD").replace(/\p{M}/gu,""))
+  return norm(String(value || "").normalize("NFKC").replace(/\p{Script=Latin}/gu, char => char.normalize("NFD").replace(/\p{M}/gu,"")))
     .replace(/[^\p{L}\p{N}]+/gu, "")
     .replace(/(?:c|t)ya/g,"cha").replace(/(?:c|t)yu/g,"chu").replace(/(?:c|t)yo/g,"cho")
     .replace(/sya/g,"sha").replace(/syu/g,"shu").replace(/syo/g,"sho")

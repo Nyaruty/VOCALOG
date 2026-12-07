@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="VOCALOGのボカロ年表。年やキーワードで出来事を検索できます。">
+  <link rel="canonical" href="https://vocalog.jp/history.html">
   <title>歴史 - VOCALOG</title>
 
   <script src="./theme.js"></script>
@@ -15,12 +17,12 @@
   <main class="wrap">
     <div class="card">
       <div class="row historyControls">
-        <select id="year">
+        <select id="year" aria-label="年で絞り込む">
           <option value="">全ての年</option>
         </select>
-        <input id="q" class="input" placeholder="出来事を検索" />
+        <input id="q" aria-label="出来事を検索" class="input" placeholder="出来事を検索" />
       </div>
-      <p class="muted" id="count"></p>
+      <p class="muted" id="count" role="status"></p>
     </div>
 
     <div id="list" class="grid"></div>

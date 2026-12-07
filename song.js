@@ -9,8 +9,9 @@ const creditLinks = (rows,type) => rows.map(row =>
   `<a class="link" href="./${type}.html?id=${encodeURIComponent(row.id)}">${e(row.name)}</a>`).join("・")
 
 function videoId(url, platform) {
-  if (!url) return null
+  if (!URL.canParse(url)) return null
   const parsed = new URL(url)
+  if (parsed.protocol !== "https:" || parsed.username || parsed.password) return null
   if (platform === "youtube") {
     const id = parsed.searchParams.get("v")
     return parsed.hostname === "www.youtube.com" && /^[\w-]{11}$/.test(id || "") ? id : null
