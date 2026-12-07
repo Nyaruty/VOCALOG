@@ -36,14 +36,11 @@ function buildRecTagOptions(){
 function renderWeeklyPicks(){
   const month = currentMonth()
   const picks = songs.filter(song=>song.recommended && recommendationMonth(song) === month)
-  qs("allRecommended").innerHTML = sortByReleasedDesc(songs.filter(song=>song.recommended)).map(card).join("")
   weeklyPicksEl.innerHTML = picks.length ? picks.map(card).join("") : `<p class="muted">まだ選ばれていません</p>`
 }
 
 function renderTag(tag){
-  const items = tag
-    ? songs.filter(s=>(s.recommendTags||[]).includes(tag))
-    : songs
+  const items = songs.filter(song => song.recommended && (!tag || song.recommendTags.includes(tag)))
   const sortedItems = sortByReleasedDesc(items)
   
   tagHint.textContent = `${items.length}曲`

@@ -1,5 +1,5 @@
 import { headerHtml, norm, qs } from "./app.js"
-import { empty, ja, loadCatalog, matchesSearch, newest, options, related, reportError, romanizeKana, searchAliases, searchWords, songCard } from "./catalog.js"
+import { ja, loadCatalog, matchesSearch, newest, options, related, reportError, romanizeKana, searchAliases, searchWords, songCard } from "./catalog.js"
 
 qs("header").innerHTML = headerHtml("songs")
 
@@ -27,7 +27,7 @@ async function main() {
       kana:(a,b)=>ja(a.titleKana,b.titleKana)||ja(a.title,b.title)}
     rows.sort(comparisons[sort.value] || newest)
     qs("count").textContent = rows.length + " 曲"
-    qs("list").innerHTML = rows.map(s => songCard(s,producers,vocals)).join("") || empty
+    qs("list").innerHTML = rows.map(s => songCard(s,producers,vocals)).join("")
   }
   for (const control of controls) control.addEventListener(control === q ? "input" : "change",render)
   render()
