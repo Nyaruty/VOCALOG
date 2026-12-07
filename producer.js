@@ -53,7 +53,6 @@ async function main() {
     const links = p.links || {}
     const linkHtml = `
       <div class="links">
-        ${link(links.official,"公式サイト")} ${link(links.wikipedia,"Wikipedia")}
         ${link(links.youtube,"YouTube")}
         ${link(links.niconico,"ニコニコ")}
         ${link(links.spotify,"Spotify")}
