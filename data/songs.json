@@ -23,8 +23,8 @@
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "recommendedAddedDate": false,
+    "isNewWeeklyPick": true,
+    "recommendedAddedDate": true,
     "recommended": true
   },
   {
