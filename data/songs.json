@@ -3,18 +3,17 @@
     "id": "ikiru",
     "title": "生きる",
     "titleKana": "いきる",
-    "aliases": [],
     "producerIds": ["mizunoatsu"],
     "vocalIds": ["kafu"],
     "released": "2021-07-22",
     "summary": "静かに始まり、切実な歌声が広がるバラード",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=91R2hdV_-aQ",
-      "niconico": null,
-      "lyrics": "https://linkco.re/2PCCmyPA?lang=ja",
+      "niconico": "",
       "spotify": "https://open.spotify.com/intl-ja/track/4B6rDxockZoeeIw8Vx02T6",
       "appleMusic": "https://music.apple.com/jp/song/%E7%94%9F%E3%81%8D%E3%82%8B-feat-%E5%8F%AF%E4%B8%8D/1577298685",
-      "youtubeMusic": "https://music.youtube.com/watch?v=_3oqwklUSQ4&si=c-Rfy5zUQTpcc1mB"
+      "youtubeMusic": "https://music.youtube.com/watch?v=_3oqwklUSQ4&si=c-Rfy5zUQTpcc1mB",
+      "lyrics": "https://linkco.re/2PCCmyPA?lang=ja"
     },
     "tags": ["可不", "CeVIO AI"],
     "genres": ["バラード"],
@@ -37,82 +36,46 @@
     "links": {
       "youtube": "https://www.youtube.com/watch?v=shs0rAiwsGQ",
       "niconico": "https://www.nicovideo.jp/watch/sm15630734",
-      "lyrics": null,
       "spotify": "https://open.spotify.com/intl-ja/track/38mUTswfszVFQ952r89AP8",
-      "appleMusic": null,
-      "youtubeMusic": "https://music.youtube.com/watch?v=nHGW_wUfqkQ&si=iJyhmV5dIkIiZWQM"
+      "appleMusic": "",
+      "youtubeMusic": "https://music.youtube.com/watch?v=nHGW_wUfqkQ&si=iJyhmV5dIkIiZWQM",
+      "lyrics": ""
     },
-    "genres": [
-      "和風",
-      "ロック"
-    ],
-    "recommendTags": [
-      "初心者向け",
-      "中毒性",
-      "疾走感"
-    ],
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "和風",
-      "ロック"
-    ],
-    "aliases": [
-      "Senbonzakura"
-    ],
-    "recommended": true,
-    "duration": null,
-    "publicationStatus": "published",
-    "isRepresentative": true,
-    "isPopular": true,
+    "genres": ["和風", "ロック"],
+    "recommendTags": ["初心者向け", "中毒性", "疾走感"],
+    "tags": ["初音ミク", "VOCALOID", "和風", "ロック"],
+    "isRepresentative": false,
+    "isPopular": false,
     "addedWeek": "2026-12",
-    "isNewWeeklyPick": false
+    "isNewWeeklyPick": false,
+    "recommendedAddedDate": false,
+    "recommended": false
   },
   {
     "id": "hibana",
-    "legacyIds": [],
     "title": "ヒバナ",
     "titleKana": "ひばな",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsuneMiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2017-08-04",
     "summary": "鋭いギターと畳みかける歌声が疾走するロック",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=hxSg2Ioz3LM",
       "niconico": "https://www.nicovideo.jp/watch/sm31685272",
-      "lyrics": null,
       "spotify": "https://open.spotify.com/intl-ja/track/2Rn8WVUI9l4SkzjbfISX7p",
       "appleMusic": "https://music.apple.com/jp/song/%E3%83%92%E3%83%90%E3%83%8A-reloaded/1801477850",
-      "youtubeMusic": "https://music.youtube.com/watch?v=hxSg2Ioz3LM&si=mRdkFApcqBUBmiUa"
+      "youtubeMusic": "https://music.youtube.com/watch?v=hxSg2Ioz3LM&si=mRdkFApcqBUBmiUa",
+      "lyrics": ""
     },
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "疾走感",
-      "かっこいい"
-    ],
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "ロック"
-    ],
-    "aliases": [],
-    "recommended": true,
-    "duration": null,
-    "publicationStatus": "published",
-    "isRepresentative": true,
-    "isPopular": true,
+    "genres": ["ロック"],
+    "recommendTags": ["疾走感", "かっこいい"],
+    "tags": ["初音ミク", "VOCALOID", "ロック"],
+    "isRepresentative": false,
+    "isPopular": false,
     "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
-    "videoCandidates": {
-      "youtube": "https://www.youtube.com/watch?v=hxSg2Ioz3LM",
-      "niconico": "https://www.nicovideo.jp/watch/sm31685272"
-    }
+    "recommendedAddedDate": false,
+    "recommended": false
   },
   {
     "id": "tellYourWorld",
