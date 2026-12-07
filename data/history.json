@@ -17,7 +17,7 @@
   },
   {
     "id": "hatsuneMiku",
-    "aliases": ["HatuneMiku"],
+    "aliases": ["はつねみく", "ハツネミク", "hatunemiku"],
     "title": "初音ミク 発売",
     "summary": "2007年8月31日、クリプトン・フューチャー・メディアより「初音ミク」が発売。VOCALOID2エンジンを採用",
     "links": ["https://ec.crypton.co.jp/pages/prod/virtualsinger/mikuv6"],
@@ -25,7 +25,7 @@
   },
   {
     "id": "meltNiconico",
-    "aliases": ["meruto", "ryou", "HatuneMiku", "niconico", "nikoniko"],
+    "aliases": ["めると", "meruto", "りょう", "リョウ", "ryou", "hatunemiku", "にこにこ", "niconico", "nikoniko"],
     "title": "ryo「メルト」ニコニコ公開",
     "summary": "2007年12月07日、ニコニコにて「メルト（feat. 初音ミク）」公開",
     "links": ["https://www.nicovideo.jp/watch/sm1715919"],
@@ -33,7 +33,7 @@
   },
   {
     "id": "kagamineRinKagamineLen",
-    "aliases": [],
+    "aliases": ["", "", "", "", "", ""],
     "title": "鏡音リン・レン 発売",
     "summary": "2007年12月27日、クリプトン・フューチャー・メディアより「鏡音リン・レン」が発売。VOCALOID2エンジンを採用",
     "links": ["https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt"],
