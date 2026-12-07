@@ -1,14 +1,16 @@
 import { readFile } from 'node:fs/promises'
 import { validateSchema, validDate } from './schema-check.mjs'
 
+import { normalizeSong, recommendationMonth } from '../app.js'
+
 const read = async (file) => JSON.parse(await readFile(new URL('../'+file,import.meta.url),'utf8'))
 const names = ['songs','vocals','producers','history','config']
 const data = {}
 const errors = []
 for (const name of names) {
   const [rows,schema] = await Promise.all([read('data/'+name+'.json'),read('schemas/'+name+'.schema.json')])
-  data[name] = rows
-  errors.push(...validateSchema(schema,rows,name))
+  data[name] = name === "songs" ? rows.map(normalizeSong) : rows
+  errors.push(...validateSchema(schema,data[name],name))
 }
 function requireRule(ok,message) {
   if (!ok) errors.push(message)
@@ -36,7 +38,9 @@ if (!errors.length) {
     const {youtube,niconico} = s.links
     requireRule(!youtube || /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(youtube),s.id+': invalid YouTube video link')
     requireRule(!niconico || /^https:\/\/www\.nicovideo\.jp\/watch\/sm\d+$/.test(niconico),s.id+': invalid Niconico video link')
-    requireRule(!s.isWeeklyPromoted || s.recommended,s.id+': weekly recommendation needs recommended')
+    requireRule(!s.recommendedAddedDate || (s.recommended && recommendationMonth(s)),s.id+": recommendation month requires a recommended song and a month")
+    requireRule(!(s.producerId !== undefined && (s.producerIds.length !== 1 || s.producerIds[0] !== s.producerId)),s.id+": conflicting producer IDs")
+    requireRule(!(s.vocalId !== undefined && (s.vocalIds.length !== 1 || s.vocalIds[0] !== s.vocalId)),s.id+": conflicting vocal IDs")
   }
   for (const p of producers.values()) {
     for (const id of p.featuredSongIds) requireRule(songs.get(id)?.producerIds.includes(p.id),`${p.id}: invalid featured song ${id}`)

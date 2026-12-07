@@ -156,7 +156,7 @@ const addictiveCount=published.filter(song=>song.recommendTags.includes('中毒�
 assert.equal(element('tagHint').textContent,addictiveCount+'曲')
 assert.doesNotMatch(element('tagHint').textContent,/おすすめ/)
 await page('new')
-assert.match(element('archive').html,/new\.html\?week=/)
+assert.match(element('archive').html,/new\.html\?month=/)
 await page('history')
 const historyData=JSON.parse(await read('data/history.json'))
 assert.ok(historyData[0].date < historyData.at(-1).date)
