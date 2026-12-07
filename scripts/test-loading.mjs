@@ -26,7 +26,7 @@ const {loadJson} = await import("../app.js")
 const [songs, config, vocals] = await Promise.all(
   ["songs","config","vocals"].map(name=>loadJson("./data/"+name+".json"))
 )
-assert.equal(songs.length,globalThis.vocalogFallbackData.songs.filter(song=>song.publicationStatus==="published").length)
+assert.equal(songs.length,globalThis.vocalogFallbackData.songs.filter(song=>(song.publicationStatus ?? "published")==="published").length)
 assert.ok(songs.every(song=>song.publicationStatus==="published"))
 assert.equal(config.genres.length,11)
 assert.equal(vocals.length,globalThis.vocalogFallbackData.vocals.length)

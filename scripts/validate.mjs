@@ -9,7 +9,9 @@ const data = {}
 const errors = []
 for (const name of names) {
   const [rows,schema] = await Promise.all([read('data/'+name+'.json'),read('schemas/'+name+'.schema.json')])
-  data[name] = name === "songs" ? rows.map(normalizeSong) : rows
+  data[name] = name === "songs" && Array.isArray(rows)
+    ? rows.map(row => row && typeof row === "object" && !Array.isArray(row) ? normalizeSong(row) : row)
+    : rows
   errors.push(...validateSchema(schema,data[name],name))
 }
 function requireRule(ok,message) {
@@ -43,7 +45,7 @@ if (!errors.length) {
     requireRule(!(s.vocalId !== undefined && (s.vocalIds.length !== 1 || s.vocalIds[0] !== s.vocalId)),s.id+": conflicting vocal IDs")
   }
   for (const p of producers.values()) {
-    for (const id of p.featuredSongIds) requireRule(songs.get(id)?.producerIds.includes(p.id),`${p.id}: invalid featured song ${id}`)
+    requireRule(!Object.hasOwn(p, "featuredSongIds"), p.id+": use isRepresentative in songs.json")
     if (p.debuted?.length === 7) requireRule(/-(0[1-9]|1[0-2])$/.test(p.debuted),p.id+': invalid month')
     if (p.debuted?.length === 10) requireRule(validDate(p.debuted),p.id+': invalid debut date')
   }

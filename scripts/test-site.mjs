@@ -61,8 +61,10 @@ for(const file of files.filter(f=>f.endsWith('.html'))){
 }
 for(const file of files.filter(f=>f.endsWith('.js'))) execFileSync(process.execPath,['--check',new URL(file,root).pathname.replace(/^\/(\w:)/,'$1')])
 const data=JSON.parse(await read('data/songs.json'))
-const published=data.filter(s=>s.publicationStatus==='published')
+const published=data.filter(s=>(s.publicationStatus ?? 'published')==='published')
 const expected=published.length
+assert.ok(matchesSearch('バラード', 'ﾊﾞﾗｰﾄﾞ'))
+assert.ok(!matchesSearch('ハラード', 'バラード'))
 const variantRules = [
   [/sha/g,'sya'],[/shu/g,'syu'],[/sho/g,'syo'],
   [/cha/g,'tya'],[/chu/g,'tyu'],[/cho/g,'tyo'],
@@ -202,6 +204,10 @@ assert.match(element('list').html,/^\s*<a[^>]*id=hachi/)
 await page('producer','?id=mizunoatsu')
 assert.match(element('content').html,/2019/)
 assert.match(element('songs').html,/ikiru/)
+assert.equal(element('songsNote').textContent,'')
+await page('producer','?id=kurousaP')
+assert.match(element('songs').html,/senbonzakura/)
+assert.equal(element('songsNote').textContent,'')
 for(const s of published){
   await page('song','?id='+encodeURIComponent(s.id))
   assert.ok(element('content').html.includes('iframe'),s.id)
@@ -209,7 +215,7 @@ for(const s of published){
 }
 await page('song','?id=viran-flower-teniwoha')
 assert.match(element('content').html,/ヴィラン/)
-await page('song','?id='+encodeURIComponent(data.find(s=>s.publicationStatus!=='published').id))
+await page('song','?id='+encodeURIComponent(data.find(s=>(s.publicationStatus ?? 'published')!=='published').id))
 assert.match(element('content').textContent,/見つかりません/)
 await page('song','?id=ikiru')
 assert.doesNotMatch(element('content').html,/Remake ver\./)

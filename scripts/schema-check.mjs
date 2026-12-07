@@ -19,7 +19,11 @@ const types = {
 const supported = new Set("$schema type properties required anyOf allOf if then contains enum const minLength pattern format minItems maxItems uniqueItems items minimum".split(" "))
 const checks = {
   date: validDate,
-  uri: value => URL.canParse(value)
+  uri: value => {
+    if (!URL.canParse(value)) return false
+    const url = new URL(value)
+    return ["https:", "http:"].includes(url.protocol) && !url.username && !url.password
+  }
 }
 
 export function validateSchema(schema,value,path="$") {
