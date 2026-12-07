@@ -242,7 +242,7 @@ iframe{
 
 .archiveItem.active{
   background:var(--card);
-  border-color:var(--text);
+  border-color:var(--border);
 }
 
 .archiveTitle{
@@ -404,6 +404,7 @@ html {
 }
 
 @media (hover:hover) and (pointer:fine){
+  .archiveItem:hover,
   .cardLink:hover{
     border-color:var(--accent);
     box-shadow:var(--shadow),0 0 0 1px var(--accent);
@@ -411,6 +412,7 @@ html {
 }
 
 @media (hover:none) and (pointer:coarse){
+  .archiveItem:active,
   .cardLink:active{
     border-color:var(--accent);
     box-shadow:var(--shadow),0 0 0 1px var(--accent);
