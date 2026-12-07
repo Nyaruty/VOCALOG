@@ -231,7 +231,7 @@ return {byId,lookup,ja,newest,related,names,romanizeKana,searchAliases,searchWor
 })()
 const pages = {"songlist":()=>{
 const { headerHtml, norm, qs } = modules.app
-const { empty, ja, loadCatalog, matchesSearch, newest, options, related, reportError, romanizeKana, searchAliases, searchWords, songCard } = modules.catalog
+const { ja, loadCatalog, matchesSearch, newest, options, related, reportError, romanizeKana, searchAliases, searchWords, songCard } = modules.catalog
 qs("header").innerHTML = headerHtml("songs")
 
 async function main() {
@@ -258,7 +258,7 @@ async function main() {
       kana:(a,b)=>ja(a.titleKana,b.titleKana)||ja(a.title,b.title)}
     rows.sort(comparisons[sort.value] || newest)
     qs("count").textContent = rows.length + " 曲"
-    qs("list").innerHTML = rows.map(s => songCard(s,producers,vocals)).join("") || empty
+    qs("list").innerHTML = rows.map(s => songCard(s,producers,vocals)).join("")
   }
   for (const control of controls) control.addEventListener(control === q ? "input" : "change",render)
   render()
@@ -455,14 +455,11 @@ function buildRecTagOptions(){
 function renderWeeklyPicks(){
   const month = currentMonth()
   const picks = songs.filter(song=>song.recommended && recommendationMonth(song) === month)
-  qs("allRecommended").innerHTML = sortByReleasedDesc(songs.filter(song=>song.recommended)).map(card).join("")
   weeklyPicksEl.innerHTML = picks.length ? picks.map(card).join("") : `<p class="muted">まだ選ばれていません</p>`
 }
 
 function renderTag(tag){
-  const items = tag
-    ? songs.filter(s=>(s.recommendTags||[]).includes(tag))
-    : songs
+  const items = songs.filter(song => song.recommended && (!tag || song.recommendTags.includes(tag)))
   const sortedItems = sortByReleasedDesc(items)
   
   tagHint.textContent = `${items.length}曲`
