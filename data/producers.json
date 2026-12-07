@@ -3,6 +3,7 @@
     "id": "mizunoatsu",
     "name": "水野あつ",
     "nameKana": "みずのあつ",
+    "aliases": [""],
     "debuted": "2019",
     "summary": "繊細で透明感のあるメロディと心情を丁寧に描く歌詞が特徴のボカロP",
     "links": {
@@ -18,7 +19,8 @@
     "id": "kurousaP",
     "name": "黒うさP",
     "nameKana": "くろうさぴー",
-    "debuted": null,
+    "aliases": ["WhiteFlame"],
+    "debuted": "2008",
     "summary": "和風テイストと物語性の強い歌詞で知られるボカロP",
     "links": {
       "youtube": "https://www.youtube.com/@WhiteFlameOfficial",
@@ -31,45 +33,31 @@
   },
   {
     "id": "deco27",
-    "legacyIds": [
-      "DECO27"
-    ],
     "name": "DECO*27",
     "nameKana": "でこにーな",
-    "nameEn": "DECO*27",
-    "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "aliases": [""],
+    "debuted": "2008",
     "summary": "キャッチーで中毒性のあるメロディと現代的なポップサウンドが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@DECO27",
       "niconico": "https://www.nicovideo.jp/user/811012",
-      "x": "https://x.com/deco27",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/7kZTWx6cRLc0TSRPq1XBMP",
       "appleMusic": "https://music.apple.com/jp/artist/deco-27/353899348",
-      "youtubeMusic": "https://music.youtube.com/@DECO27"
+      "youtubeMusic": "https://music.youtube.com/@DECO27",
+      "x": "https://x.com/deco27"
     }
   },
   {
     "id": "kz",
-    "legacyIds": [],
     "name": "kz",
     "nameKana": "けーぜっと",
-    "nameEn": "kz",
-    "aliases": [
-      "livetune"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2007-",
+    "aliases": ["livetune"],
+    "debuted": "2007",
     "summary": "透明感のあるエレクトロサウンドと洗練されたメロディが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@kzlivetune",
       "niconico": "https://www.nicovideo.jp/user/186916",
       "x": "https://x.com/kz_lt",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/4YpCJjlm4apQ7kbQbP2iT4",
       "appleMusic": "https://music.apple.com/jp/artist/livetune/491599229",
       "youtubeMusic": "https://music.youtube.com/@kzlivetune"
@@ -77,22 +65,15 @@
   },
   {
     "id": "ryo",
-    "legacyIds": [],
     "name": "ryo",
     "nameKana": "りょう",
-    "nameEn": "ryo",
-    "aliases": [
-      "supercell"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2007-",
+    "aliases": ["supercell"],
+    "debuted": "2007",
     "summary": "透明感のあるエレクトロサウンドと洗練されたメロディが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@spclryo2673",
       "niconico": "https://www.nicovideo.jp/user/317063",
       "x": "https://x.com/ryo_spcl",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/5Ud2lekREUXjinNlIGjJIX",
       "appleMusic": "https://music.apple.com/jp/artist/ryo-supercell/457206921",
       "youtubeMusic": "https://music.youtube.com/@spclryo2673"
@@ -100,20 +81,15 @@
   },
   {
     "id": "mikitoP",
-    "legacyIds": [],
     "name": "みきとP",
     "nameKana": "みきとぴー",
-    "nameEn": "mikitoP",
-    "aliases": [],
-    "debuted": "2010-03",
-    "legacyActiveYears": "2010-",
+    "aliases": [""],
+    "debuted": "2010",
     "summary": "文学的で切なさを帯びた歌詞とバンドサウンドを基調とした叙情的な楽曲が特徴のボカロP",
     "links": {
-      "official": "https://mikitop.com/",
       "youtube": "https://www.youtube.com/@mikitop",
       "niconico": "https://www.nicovideo.jp/user/276638",
       "x": "https://x.com/mikito_p_",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/0iu8aSfeRUY5aUTLpEDo52",
       "appleMusic": "https://music.apple.com/jp/artist/%E3%81%BF%E3%81%8D%E3%81%A8p/509466458",
       "youtubeMusic": "https://music.youtube.com/@mikitop"
