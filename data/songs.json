@@ -5,27 +5,41 @@
     "titleEn": "",
     "titleKana": "いきる",
     "aliases": [],
-    "producerId": "mizunoatsu",
-    "vocalId": "kafu",
     "released": "2021-07-22",
     "summary": "静かに始まり、切実な歌声が広がるバラード",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=91R2hdV_-aQ",
-      "niconico": "",
+      "niconico": null,
       "lyrics": "https://linkco.re/2PCCmyPA?lang=ja",
       "spotify": "https://open.spotify.com/intl-ja/track/4B6rDxockZoeeIw8Vx02T6",
       "appleMusic": "https://music.apple.com/jp/song/%E7%94%9F%E3%81%8D%E3%82%8B-feat-%E5%8F%AF%E4%B8%8D/1577298685",
       "youtubeMusic": "https://music.youtube.com/watch?v=_3oqwklUSQ4&si=c-Rfy5zUQTpcc1mB"
     },
-    "tags": ["可不", "CeVIO AI"],
-    "genres": ["バラード"],
-    "recommendTags": ["初心者向け", "エモい", "切ない"],
+    "tags": [
+      "可不",
+      "CeVIO AI"
+    ],
+    "genres": [
+      "バラード"
+    ],
+    "recommendTags": [
+      "初心者向け",
+      "エモい",
+      "切ない"
+    ],
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2026-12",
     "isNewWeeklyPick": true,
     "recommendedAddedDate": true,
-    "recommended": true
+    "recommended": true,
+    "producerIds": [
+      "mizunoatsu"
+    ],
+    "vocalIds": [
+      "kafu"
+    ],
+    "publicationStatus": "published"
   },
   {
     "id": "senbonzakura",
@@ -71,9 +85,8 @@
     "publicationStatus": "published",
     "isRepresentative": true,
     "isPopular": true,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "hibana",
@@ -114,9 +127,8 @@
     "publicationStatus": "published",
     "isRepresentative": true,
     "isPopular": true,
-    "addedWeek": "2026-12-07週",
+    "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false,
     "videoCandidates": {
       "youtube": "https://www.youtube.com/watch?v=hxSg2Ioz3LM",
       "niconico": "https://www.nicovideo.jp/watch/sm31685272"
@@ -163,9 +175,8 @@
     "publicationStatus": "published",
     "isRepresentative": true,
     "isPopular": true,
-    "addedWeek": "2026-12-07週",
+    "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false,
     "videoCandidates": {
       "youtube": "https://www.youtube.com/watch?v=PqJNc9KVIZE",
       "niconico": null
@@ -193,8 +204,8 @@
       "youtubeMusic": null
     },
     "genres": [
-    "ポップス",
-    "恋愛"
+      "ポップス",
+      "恋愛"
     ],
     "recommendTags": [
       "初心者向け",
@@ -204,7 +215,7 @@
     "tags": [
       "初音ミク",
       "VOCALOID",
-    "ポップス"
+      "ポップス"
     ],
     "aliases": [],
     "recommended": true,
@@ -212,9 +223,8 @@
     "publicationStatus": "published",
     "isRepresentative": true,
     "isPopular": true,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "roki",
@@ -257,9 +267,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sunanowakusei",
@@ -299,9 +308,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "donuthole",
@@ -342,9 +350,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "matryoshka",
@@ -390,9 +397,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "noushouSakuretsuGirl",
@@ -437,9 +443,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "amanojaku",
@@ -480,9 +485,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "rokuchounentoichiyamonogatari",
@@ -524,9 +528,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kageroudays",
@@ -564,9 +567,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
+    "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false,
     "legacyReleaseCandidate": "2011-09-30"
   },
   {
@@ -608,9 +610,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "charles",
@@ -648,9 +649,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
+    "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false,
     "legacyReleaseCandidate": "2016-10-12"
   },
   {
@@ -692,9 +692,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "king",
@@ -734,9 +733,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
+    "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false,
     "legacyReleaseCandidate": "2020-08-02"
   },
   {
@@ -775,9 +773,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
+    "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false,
     "legacyReleaseCandidate": "2018-09-07"
   },
   {
@@ -822,9 +819,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "venom",
@@ -862,9 +858,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "gubbaisengen",
@@ -905,9 +900,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "phony",
@@ -950,9 +944,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kamiPpoiNa",
@@ -994,9 +987,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "syouzyorei",
@@ -1037,9 +1029,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "yobanashiDeceive",
@@ -1077,9 +1068,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "rosinyuukai",
@@ -1116,9 +1106,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "migikataNoChou",
@@ -1154,9 +1143,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "karakuripiero",
@@ -1193,9 +1181,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "torinokosityi",
@@ -1232,9 +1219,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "renaisaiban",
@@ -1271,9 +1257,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sinpakusuu0822",
@@ -1310,9 +1295,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "justbefriends",
@@ -1349,9 +1333,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "warudoizumain",
@@ -1388,9 +1371,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "burakkurokkusyuta",
@@ -1427,9 +1409,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sinkaisyouzyo",
@@ -1466,9 +1447,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "calc",
@@ -1505,9 +1485,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "glow",
@@ -1544,9 +1523,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "harohawayu",
@@ -1583,9 +1561,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "mozaikuroru",
@@ -1622,9 +1599,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "mousoukansyoudaisyourenmei",
@@ -1665,9 +1641,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "gosutoruru",
@@ -1709,9 +1684,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "nisokuhokou",
@@ -1748,9 +1722,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "aikotoba",
@@ -1787,9 +1760,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "yowamusimonburan",
@@ -1826,9 +1798,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "anhappirihurein",
@@ -1865,9 +1836,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "uwaomoterabazu",
@@ -1904,9 +1874,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "roringaru",
@@ -1943,9 +1912,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "merankorikku",
@@ -1982,9 +1950,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "iarufankurabu",
@@ -2021,9 +1988,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "siryokusensa",
@@ -2060,9 +2026,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "hitorinboenvi",
@@ -2099,9 +2064,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "toukyoutedyibea",
@@ -2138,9 +2102,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "rosutowannogoukoku",
@@ -2177,9 +2140,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "dappourokku",
@@ -2216,9 +2178,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "inotinoyusutyityia",
@@ -2255,9 +2216,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "akunomusume",
@@ -2294,9 +2254,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "akunomesitukai",
@@ -2333,9 +2292,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sennannodokusouka",
@@ -2372,9 +2330,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "cantarella",
@@ -2414,9 +2371,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "magnet",
@@ -2455,9 +2411,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "romiotosinderera",
@@ -2494,9 +2449,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "tPocket1925",
@@ -2533,9 +2487,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "fireflower",
@@ -2572,9 +2525,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sakuranohana",
@@ -2611,9 +2563,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "worldsEndDancehall",
@@ -2659,9 +2610,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "pandaHero",
@@ -2703,9 +2653,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "mrspumpkinnokokkeinayume",
@@ -2742,9 +2691,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "musundehiraiterasetutomukuro",
@@ -2786,9 +2734,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "rinne",
@@ -2825,9 +2772,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "burikiNoDance",
@@ -2865,9 +2811,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "toumaierezi",
@@ -2904,9 +2849,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "yoaketohotaru",
@@ -2943,9 +2887,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "aironi",
@@ -2982,9 +2925,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kokoronasi",
@@ -3021,9 +2963,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "mousouzei",
@@ -3060,9 +3001,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "otomekaibou",
@@ -3103,9 +3043,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "ribasiburukyanpen",
@@ -3142,9 +3081,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "terekyasutabiboi",
@@ -3181,9 +3119,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "zyankinaitotaunokesutora",
@@ -3220,9 +3157,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "bokaderaberita",
@@ -3259,9 +3195,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "darindansu",
@@ -3298,9 +3233,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sippaisakusyouzyo",
@@ -3337,9 +3271,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "darekanosinzouninaretanara",
@@ -3376,9 +3309,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "arihuretasekaiseihuku",
@@ -3415,9 +3347,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kimimowaruihitodeyokatta",
@@ -3454,9 +3385,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kamisamanezimaki",
@@ -3493,9 +3423,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "inbiziburu",
@@ -3534,9 +3463,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "tikyuusaigonokokuhakuwo",
@@ -3573,9 +3501,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "otukimirisaitaru",
@@ -3612,9 +3539,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "ayanonokouhukurinen",
@@ -3651,9 +3577,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "rosutaimumemori",
@@ -3690,9 +3615,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "tirudorenrekodo",
@@ -3729,9 +3653,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "samataimurekodo",
@@ -3768,9 +3691,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "eirianeirian",
@@ -3807,9 +3729,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "wakuseirupu",
@@ -3846,9 +3767,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "taiyoukeidesuko",
@@ -3885,9 +3805,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "bitatyokodekoresyon",
@@ -3924,9 +3843,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kyutonakanozyo",
@@ -3963,9 +3881,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "huraziru",
@@ -4002,9 +3919,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "inotibakari",
@@ -4041,9 +3957,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "doramaturugi",
@@ -4085,9 +4000,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "nansensubungaku",
@@ -4128,9 +4042,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "autosaida",
@@ -4167,9 +4080,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "yorumosugarakimiomohu",
@@ -4206,9 +4118,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "aimairetuzyoulover",
@@ -4245,9 +4156,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "koizorayohou",
@@ -4284,9 +4194,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sainousanpura",
@@ -4323,9 +4232,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "tengaku",
@@ -4362,9 +4270,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "happySynthesizer",
@@ -4404,9 +4311,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "suitomazikku",
@@ -4443,9 +4349,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "twuinkuru",
@@ -4482,9 +4387,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "rimokon",
@@ -4529,9 +4433,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "irohauta",
@@ -4568,9 +4471,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "wandarandotohituzinouta",
@@ -4607,9 +4509,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "aira",
@@ -4646,9 +4547,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "suroudauna",
@@ -4685,9 +4585,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "haidoandosiku",
@@ -4724,9 +4623,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "gurigurimeganetogekkoutyuu",
@@ -4763,9 +4661,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "toukyouretoro",
@@ -4802,9 +4699,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "koihasensou",
@@ -4841,9 +4737,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "adhisyonarumemori",
@@ -4880,9 +4775,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sutariminguhato",
@@ -4919,9 +4813,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "aimaierezi",
@@ -4958,9 +4851,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "raiadansu",
@@ -4997,9 +4889,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sizahanzu",
@@ -5036,9 +4927,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "burakkuauto",
@@ -5075,9 +4965,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kyuukurarin",
@@ -5119,9 +5008,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "ragutorein",
@@ -5158,9 +5046,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "torafikkuzyamu",
@@ -5197,9 +5084,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "guretohyiruta",
@@ -5237,9 +5123,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "mazikarudokuta",
@@ -5276,9 +5161,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "koinrokkabeibi",
@@ -5315,9 +5199,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "uminaosi",
@@ -5354,9 +5237,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "identity",
@@ -5396,9 +5278,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "envibeibi",
@@ -5435,9 +5316,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "andoroidogaru",
@@ -5474,9 +5354,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sinderera",
@@ -5513,9 +5392,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sukuranburukousai",
@@ -5552,9 +5430,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "vanpaia",
@@ -5596,9 +5473,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "buresuyuaburesu",
@@ -5635,9 +5511,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "boukennosyogakiemasita",
@@ -5676,9 +5551,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "badendnight",
@@ -5729,9 +5603,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "crazynight",
@@ -5782,9 +5655,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "acute",
@@ -5825,9 +5697,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sinkaisityiandaguraundo",
@@ -5864,9 +5735,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kiminoondo",
@@ -5903,9 +5773,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "rainstopsgoodbye",
@@ -5942,9 +5811,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "monokuroburusukai",
@@ -5981,9 +5849,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "palette",
@@ -6020,9 +5887,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "blackjack",
@@ -6059,9 +5925,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "happiendo",
@@ -6098,9 +5963,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "siwa",
@@ -6137,9 +6001,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "monokuroauto",
@@ -6176,9 +6039,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "toumaiansa",
@@ -6215,9 +6077,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "gekkousyokudou",
@@ -6254,9 +6115,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sayonaramemorizu",
@@ -6293,9 +6153,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "oddsends",
@@ -6332,9 +6191,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kiminosiranaimonogatari",
@@ -6371,9 +6229,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "antibito",
@@ -6410,9 +6267,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "hibari",
@@ -6449,9 +6305,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sekaizyumyoutosaigonoitiniti",
@@ -6488,9 +6343,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "saikyouiku",
@@ -6529,9 +6383,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "haropuranetto",
@@ -6568,9 +6421,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "wandarasuto",
@@ -6607,9 +6459,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "seventhheaven",
@@ -6646,9 +6497,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "lastnightgoodnight",
@@ -6685,9 +6535,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "yellow",
@@ -6724,9 +6573,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "decorator",
@@ -6763,9 +6611,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "handinhand",
@@ -6802,9 +6649,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "freelytomorrow",
@@ -6841,9 +6687,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "aidorusineitai",
@@ -6880,9 +6725,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sukiyukihonkimazikku",
@@ -6919,9 +6763,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "pozityibudansutaimu",
@@ -6958,9 +6801,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "bokuranorettoittobi",
@@ -6997,9 +6839,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "miraikeiinosensu",
@@ -7036,9 +6877,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "karahurumerodyi",
@@ -7075,9 +6915,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "hatunemikunosyousitu",
@@ -7114,9 +6953,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "hatunemikunogekisyou",
@@ -7153,9 +6991,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "noda",
@@ -7202,9 +7039,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "imasugurinne",
@@ -7241,9 +7077,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "starduster",
@@ -7280,9 +7115,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "warudoendoanburera",
@@ -7319,9 +7153,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "antikurorobenzen",
@@ -7358,9 +7191,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "puropozu",
@@ -7397,9 +7229,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "parazikurorobenzen",
@@ -7436,9 +7267,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "dabururariatto",
@@ -7475,9 +7305,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "meteo",
@@ -7514,9 +7343,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "pianoforutesukyandaru",
@@ -7553,9 +7381,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "warudoranpusyedo",
@@ -7592,9 +7419,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kokoro",
@@ -7631,9 +7457,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "sandoriyon",
@@ -7672,9 +7497,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "spica",
@@ -7711,9 +7535,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "toeto",
@@ -7750,9 +7573,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "eaasou",
@@ -7789,9 +7611,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kimiironisomaru",
@@ -7828,9 +7649,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "aikotobaii",
@@ -7867,9 +7687,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "aikotobaiii",
@@ -7911,9 +7730,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "aikotobaiv",
@@ -7950,9 +7768,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "aikotobav",
@@ -7989,9 +7806,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "bokarokorosiamu",
@@ -8028,9 +7844,8 @@
     "publicationStatus": "unverified",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "watashiYanderella",
@@ -8069,9 +7884,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "yararara",
@@ -8107,9 +7921,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "hanataba",
@@ -8146,9 +7959,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "marshmary",
@@ -8185,9 +7997,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "kuuNiNaru",
@@ -8225,9 +8036,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "imaWaIindayo",
@@ -8265,9 +8075,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "muriNiWarawanakuteIiYo",
@@ -8304,9 +8113,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "demoNe",
@@ -8343,9 +8151,8 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   },
   {
     "id": "shinjiruKotoGaKowai",
@@ -8382,8 +8189,7 @@
     "publicationStatus": "published",
     "isRepresentative": false,
     "isPopular": false,
-    "addedWeek": "2026-12-07週",
-    "isNewWeeklyPick": false,
-    "isWeeklyPromoted": false
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false
   }
 ]

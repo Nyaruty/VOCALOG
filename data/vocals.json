@@ -2,10 +2,15 @@
   {
     "id": "ia",
     "name": "IA",
-    "nameEn": "",
+    "nameEn": "IA",
     "nameKana": "いあ",
-    "aliases": ["イア"],
-    "voiceSystems": ["VOCALOID3", "CeVIO AI"],
+    "aliases": [
+      "イア"
+    ],
+    "voiceSystems": [
+      "VOCALOID3",
+      "CeVIO AI"
+    ],
     "voiceProvider": "Lia",
     "released": "2012-01-27",
     "developer": "1st PLACE",
@@ -13,15 +18,24 @@
     "links": {
       "official": "https://ia-aria.com",
       "wikipedia": "https://ja.wikipedia.org/wiki/IA_-ARIA_ON_THE_PLANETES-"
-    }
+    },
+    "legacyIds": [
+      "IA"
+    ]
   },
   {
     "id": "otomachiUna",
     "name": "音街ウナ",
     "nameEn": "OtomatiUna",
     "nameKana": "おとまちうな",
-    "aliases": ["オトマチウナ"],
-    "voiceSystems": ["VOCALOID4", "VOCALOID6 AI", "Synthesizer V AI"],
+    "aliases": [
+      "オトマチウナ"
+    ],
+    "voiceSystems": [
+      "VOCALOID4",
+      "VOCALOID6 AI",
+      "Synthesizer V AI"
+    ],
     "voiceProvider": "田中あいみ",
     "released": "2016-07-30",
     "developer": "インターネット",
@@ -29,15 +43,23 @@
     "links": {
       "official": "https://otomachiuna.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/音街ウナ"
-    }
+    },
+    "legacyIds": [
+      "OtomachiUna"
+    ]
   },
   {
     "id": "kaaiYuki",
     "name": "歌愛ユキ",
-    "nameEn": "",
+    "nameEn": "Kaai Yuki",
     "nameKana": "かあいゆき",
-    "aliases": ["カアイユキ"],
-    "voiceSystems": ["VOCALOID2", "VOCALOID4"],
+    "aliases": [
+      "カアイユキ"
+    ],
+    "voiceSystems": [
+      "VOCALOID2",
+      "VOCALOID4"
+    ],
     "voiceProvider": "非公開",
     "released": "2009-12-04",
     "developer": "AH-Software",
@@ -45,15 +67,23 @@
     "links": {
       "official": "https://www.ah-soft.com/vocaloid/yuki",
       "wikipedia": "https://ja.wikipedia.org/wiki/歌愛ユキ"
-    }
+    },
+    "legacyIds": [
+      "KaaiYuki"
+    ]
   },
   {
     "id": "kaito",
     "name": "KAITO",
-    "nameEn": "",
+    "nameEn": "KAITO",
     "nameKana": "かいと",
-    "aliases": ["カイト"],
-    "voiceSystems": ["VOCALOID", "VOCALOID3"],
+    "aliases": [
+      "カイト"
+    ],
+    "voiceSystems": [
+      "VOCALOID",
+      "VOCALOID3"
+    ],
     "voiceProvider": "風雅なおと",
     "released": "2006-02-17",
     "developer": "ヤマハ／クリプトン・フューチャー・メディア",
@@ -61,15 +91,24 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov3",
       "wikipedia": "https://ja.wikipedia.org/wiki/KAITO"
-    }
+    },
+    "legacyIds": [
+      "KAITO"
+    ]
   },
   {
     "id": "kagamineRin",
     "name": "鏡音リン",
     "nameEn": "KagamineLin",
     "nameKana": "かがみねりん",
-    "aliases": ["カガミネリン"],
-    "voiceSystems": ["VOCALOID2", "VOCALOID4", "NT"],
+    "aliases": [
+      "カガミネリン"
+    ],
+    "voiceSystems": [
+      "VOCALOID2",
+      "VOCALOID4",
+      "NT"
+    ],
     "voiceProvider": "下田麻美",
     "released": "2007-12-27",
     "developer": "クリプトン・フューチャー・メディア",
@@ -77,15 +116,24 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
       "wikipedia": "https://ja.wikipedia.org/wiki/鏡音リン・レン"
-    }
+    },
+    "legacyIds": [
+      "KagamineRin"
+    ]
   },
   {
     "id": "kagamineLen",
     "name": "鏡音レン",
     "nameEn": "KagamineRen",
     "nameKana": "かがみねれん",
-    "aliases": ["カガミネレン"],
-    "voiceSystems": ["VOCALOID2", "VOCALOID4", "NT"],
+    "aliases": [
+      "カガミネレン"
+    ],
+    "voiceSystems": [
+      "VOCALOID2",
+      "VOCALOID4",
+      "NT"
+    ],
     "voiceProvider": "下田麻美",
     "released": "2007-12-27",
     "developer": "クリプトン・フューチャー・メディア",
@@ -93,15 +141,24 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
       "wikipedia": "https://ja.wikipedia.org/wiki/鏡音リン・レン"
-    }
+    },
+    "legacyIds": [
+      "KagamineLen"
+    ]
   },
   {
     "id": "kasaneTeto",
     "name": "重音テト",
-    "nameEn": "",
+    "nameEn": "Kasane Teto",
     "nameKana": "かさねてと",
-    "aliases": ["カサネテト"],
-    "voiceSystems": ["UTAU", "Synthesizer V AI", "Synthesizer V 2 AI"],
+    "aliases": [
+      "カサネテト"
+    ],
+    "voiceSystems": [
+      "UTAU",
+      "Synthesizer V AI",
+      "Synthesizer V 2 AI"
+    ],
     "voiceProvider": "小山乃舞世",
     "released": "2008-04-01",
     "developer": "ツインドリル／AH-Software",
@@ -109,15 +166,22 @@
     "links": {
       "official": "https://kasaneteto.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/重音テト"
-    }
+    },
+    "legacyIds": [
+      "KasaneTeto"
+    ]
   },
   {
     "id": "kafu",
     "name": "可不",
     "nameEn": "KAHU",
     "nameKana": "かふ",
-    "aliases": ["カフ"],
-    "voiceSystems": ["CeVIO AI"],
+    "aliases": [
+      "カフ"
+    ],
+    "voiceSystems": [
+      "CeVIO AI"
+    ],
     "voiceProvider": "花譜",
     "released": "2021-07-07",
     "developer": "KAMITSUBAKI STUDIO",
@@ -125,15 +189,26 @@
     "links": {
       "official": "https://kaf-u.kamitsubaki.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/可不"
-    }
+    },
+    "legacyIds": [
+      "KAFU"
+    ]
   },
   {
     "id": "kamuiGakupo",
     "name": "神威がくぽ",
-    "nameEn": "",
+    "nameEn": "Kamui Gakupo",
     "nameKana": "かむいがくぽ",
-    "aliases": ["カムイガクポ", "がくっぽいど", "Gackpoid"],
-    "voiceSystems": ["VOCALOID2", "VOCALOID3", "VOCALOID4"],
+    "aliases": [
+      "カムイガクポ",
+      "がくっぽいど",
+      "Gackpoid"
+    ],
+    "voiceSystems": [
+      "VOCALOID2",
+      "VOCALOID3",
+      "VOCALOID4"
+    ],
     "voiceProvider": "GACKT",
     "released": "2008-07-31",
     "developer": "インターネット",
@@ -141,15 +216,29 @@
     "links": {
       "official": "https://www.ssw.co.jp/products/vocaloid4/gackpoid",
       "wikipedia": "https://ja.wikipedia.org/wiki/がくっぽいど"
-    }
+    },
+    "legacyIds": [
+      "KamuiGakupo"
+    ]
   },
   {
     "id": "gumi",
     "name": "GUMI",
-    "nameEn": "",
+    "nameEn": "GUMI",
     "nameKana": "ぐみ",
-    "aliases": ["グミ", "メグッポイド", "Megpoid"],
-    "voiceSystems": ["VOCALOID2", "VOCALOID3", "VOCALOID4", "VOCALOID6 AI", "Synthesizer V AI", "Synthesizer V 2 AI"],
+    "aliases": [
+      "グミ",
+      "メグッポイド",
+      "Megpoid"
+    ],
+    "voiceSystems": [
+      "VOCALOID2",
+      "VOCALOID3",
+      "VOCALOID4",
+      "VOCALOID6 AI",
+      "Synthesizer V AI",
+      "Synthesizer V 2 AI"
+    ],
     "voiceProvider": "中島愛",
     "released": "2009-06-26",
     "developer": "インターネット",
@@ -157,15 +246,26 @@
     "links": {
       "official": "https://www.ssw.co.jp/products/vocal/gumi",
       "wikipedia": "https://ja.wikipedia.org/wiki/メグッポイド"
-    }
+    },
+    "legacyIds": [
+      "GUMI"
+    ]
   },
   {
     "id": "zundamon",
     "name": "ずんだもん",
     "nameEn": "Zunndamonn",
     "nameKana": "ずんだもん",
-    "aliases": ["ズンダモン"],
-    "voiceSystems": ["UTAU", "VOICEVOX", "NEUTRINO", "CeVIO AI", "VoiSona"],
+    "aliases": [
+      "ズンダモン"
+    ],
+    "voiceSystems": [
+      "UTAU",
+      "VOICEVOX",
+      "NEUTRINO",
+      "CeVIO AI",
+      "VoiSona"
+    ],
     "voiceProvider": "伊藤ゆいな",
     "released": "2021-06-17",
     "developer": "SSS合同会社",
@@ -173,15 +273,22 @@
     "links": {
       "official": "https://zunko.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/東北ずん子・ずんだもんプロジェクト"
-    }
+    },
+    "legacyIds": [
+      "Zundamon"
+    ]
   },
   {
     "id": "sekai",
     "name": "星界",
-    "nameEn": "",
+    "nameEn": "SEKAI",
     "nameKana": "せかい",
-    "aliases": ["セカイ"],
-    "voiceSystems": ["CeVIO AI"],
+    "aliases": [
+      "セカイ"
+    ],
+    "voiceSystems": [
+      "CeVIO AI"
+    ],
     "voiceProvider": "ヰ世界情緒",
     "released": "2022-04-29",
     "developer": "KAMITSUBAKI STUDIO",
@@ -189,15 +296,26 @@
     "links": {
       "official": "https://musical-isotope.kamitsubaki.jp/product/sekai",
       "wikipedia": "https://ja.wikipedia.org/wiki/星界_(CeVIO)"
-    }
+    },
+    "legacyIds": [
+      "SEKAI"
+    ]
   },
   {
     "id": "hatsuneMiku",
     "name": "初音ミク",
     "nameEn": "HatuneMiku",
     "nameKana": "はつねみく",
-    "aliases": ["ハツネミク"],
-    "voiceSystems": ["VOCALOID2", "VOCALOID3", "VOCALOID4", "NT", "VOCALOID6 AI"],
+    "aliases": [
+      "ハツネミク"
+    ],
+    "voiceSystems": [
+      "VOCALOID2",
+      "VOCALOID3",
+      "VOCALOID4",
+      "NT",
+      "VOCALOID6 AI"
+    ],
     "voiceProvider": "藤田咲",
     "released": "2007-08-31",
     "developer": "クリプトン・フューチャー・メディア",
@@ -205,15 +323,24 @@
     "links": {
       "official": "https://piapro.net",
       "wikipedia": "https://ja.wikipedia.org/wiki/初音ミク"
-    }
+    },
+    "legacyIds": [
+      "HatsuneMiku"
+    ]
   },
   {
     "id": "flower",
     "name": "flower",
     "nameEn": "huwara",
     "nameKana": "ふらわ",
-    "aliases": ["フワラ"],
-    "voiceSystems": ["VOCALOID3", "VOCALOID4", "CeVIO AI"],
+    "aliases": [
+      "フワラ"
+    ],
+    "voiceSystems": [
+      "VOCALOID3",
+      "VOCALOID4",
+      "CeVIO AI"
+    ],
     "voiceProvider": "非公開",
     "released": "2014-05-09",
     "developer": "ガイノイド／インクストゥエンター",
@@ -221,15 +348,21 @@
     "links": {
       "official": "https://www.gynoid.co.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/V_flower"
-    }
+    },
+    "legacyIds": []
   },
   {
     "id": "meiko",
     "name": "MEIKO",
-    "nameEn": "",
+    "nameEn": "MEIKO",
     "nameKana": "めいこ",
-    "aliases": ["メイコ"],
-    "voiceSystems": ["VOCALOID", "VOCALOID3"],
+    "aliases": [
+      "メイコ"
+    ],
+    "voiceSystems": [
+      "VOCALOID",
+      "VOCALOID3"
+    ],
     "voiceProvider": "拝郷メイコ",
     "released": "2004-11-05",
     "developer": "ヤマハ／クリプトン・フューチャー・メディア",
@@ -237,15 +370,23 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3",
       "wikipedia": "https://ja.wikipedia.org/wiki/MEIKO"
-    }
+    },
+    "legacyIds": [
+      "MEIKO"
+    ]
   },
   {
     "id": "megurineLuka",
     "name": "巡音ルカ",
     "nameEn": "MegurineRuka",
     "nameKana": "めぐりねるか",
-    "aliases": ["メグリネルカ"],
-    "voiceSystems": ["VOCALOID2", "VOCALOID4"],
+    "aliases": [
+      "メグリネルカ"
+    ],
+    "voiceSystems": [
+      "VOCALOID2",
+      "VOCALOID4"
+    ],
     "voiceProvider": "浅川悠",
     "released": "2009-01-30",
     "developer": "クリプトン・フューチャー・メディア",
@@ -253,6 +394,9 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/lukav4x",
       "wikipedia": "https://ja.wikipedia.org/wiki/巡音ルカ"
-    }
+    },
+    "legacyIds": [
+      "MegurineLuka"
+    ]
   }
 ]
