@@ -67,7 +67,7 @@ async function main() {
         ${escapeHtml(p.name)}
         ${reading(p.name, p.nameKana)}
       </h2>
-      ${p.debuted ? `<p class="muted">活動開始：${escapeHtml(p.debuted)}</p>` : ""}
+      ${p.debuted ? `<p class="muted">活動：${escapeHtml(p.debuted)}</p>` : ""}
       ${p.aliases?.length ? `<p class="muted">別名：${p.aliases.map(escapeHtml).join(" / ")}</p>` : ""}
       ${p.summary ? `<p>${escapeHtml(p.summary)}</p>` : ""}
       ${linkHtml}
