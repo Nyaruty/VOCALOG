@@ -11,6 +11,23 @@ function norm(s){ return String(s||"").normalize("NFKC").toLowerCase().replace(/
 function qs(id){ return document.getElementById(id) }
 function getParam(name){ return new URLSearchParams(location.search).get(name) }
 
+function normalizeSong(song) {
+  return {
+    ...song,
+    publicationStatus: song.publicationStatus ?? "published",
+    producerIds: song.producerIds ?? (song.producerId === undefined ? [] : [song.producerId]),
+    vocalIds: song.vocalIds ?? (song.vocalId === undefined ? [] : [song.vocalId])
+  }
+}
+
+function currentMonth() {
+  return new Intl.DateTimeFormat("sv-SE", {timeZone:"Asia/Tokyo", year:"numeric", month:"2-digit"}).format(new Date())
+}
+
+function recommendationMonth(song) {
+  return song.recommendedAddedDate === true ? song.addedWeek : song.recommendedAddedDate
+}
+
 let fallbackPromise
 
 function fallbackData() {
@@ -40,7 +57,7 @@ async function loadJson(path) {
       data = await response.json()
       const valid = key === "config"
         ? Array.isArray(data?.genres) && Array.isArray(data?.recommendTags)
-        : Array.isArray(data) && (key !== "songs" || data.every(song => typeof song?.publicationStatus === "string"))
+        : Array.isArray(data) && (key !== "songs" || data.every(song => song && typeof song === "object" && typeof song.id === "string"))
           && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems) && vocal.voiceSystems.length > 0 && vocal.voiceSystems.every(name => typeof name === "string" && name.trim())))
       if (!valid) throw new Error("データ形式が異なります")
     } catch {
@@ -48,7 +65,7 @@ async function loadJson(path) {
     }
   }
   if (data === undefined) throw new Error(path + " のデータがありません")
-  if (key === "songs") return data.filter(song => song.publicationStatus === "published")
+  if (key === "songs") return data.map(normalizeSong).filter(song => song.publicationStatus === "published")
   return data
 }
 
@@ -81,7 +98,7 @@ function headerHtml(active){
   `
 }
 
-return {escapeHtml,norm,qs,getParam,loadJson,headerHtml}
+return {escapeHtml,norm,qs,getParam,normalizeSong,currentMonth,recommendationMonth,loadJson,headerHtml}
 })()
 
 modules.catalog = (()=>{
@@ -227,7 +244,7 @@ async function main() {
   options(genre, config.genres)
   options(feature, config.recommendTags)
   const search = new Map(songs.map(s => [s.id, norm([
-    s.title,s.titleKana,romanizeKana(norm(s.titleKana)),s.id,...searchAliases(s),...(s.legacyIds || []),
+    s.title,s.titleEn,s.titleKana,romanizeKana(norm(s.titleKana)),s.id,...searchAliases(s),...(s.legacyIds || []),
     ...related(s.producerIds,producers).flatMap(searchWords),
     ...related(s.vocalIds,vocals).flatMap(searchWords)
   ].join(" "))]))
@@ -314,7 +331,7 @@ return {}
 },
 "new":()=>{
 const { songCard, reportError } = modules.catalog
-const { escapeHtml, qs, loadJson, headerHtml, getParam } = modules.app
+const { escapeHtml, qs, loadJson, headerHtml, getParam, currentMonth } = modules.app
 document.getElementById("header").innerHTML = headerHtml("new")
 
 const sub = qs("sub")
@@ -335,12 +352,6 @@ function sortByReleasedDesc(items){
   const copy = [...items]
   copy.sort((a,b)=> safe(b.released).localeCompare(safe(a.released)))
   return copy
-}
-
-function pickCurrentWeek(){
-  const weeks = Array.from(new Set(songs.map(s=>s.addedWeek).filter(Boolean)))
-  weeks.sort((a,b)=> b.localeCompare(a))
-  return weeks[0] || ""
 }
 
 function groupByWeek(){
@@ -364,7 +375,7 @@ function renderArchive(weeks, map, selectedWeek){
     const n = (map.get(wk)||[]).length
     const isActive = wk === selectedWeek
     return `
-      <a class="archiveItem ${isActive ? "active" : ""}" href="./new.html?week=${encodeURIComponent(wk)}">
+      <a class="archiveItem ${isActive ? "active" : ""}" href="./new.html?month=${encodeURIComponent(wk)}">
         <div class="archiveTitle">${escapeHtml(wk)}</div>
         <div class="muted">${n}曲</div>
       </a>
@@ -392,20 +403,12 @@ async function main(){
   producers = new Map(pData.map(p=>[p.id,p]))
   vocals = new Map(vData.map(v=>[v.id,v]))
 
-  const weekParam = getParam("week")
-  const currentWeek = pickCurrentWeek()
-  const selectedWeek = weekParam || currentWeek
+  const requestedMonth = getParam("month") || getParam("week")?.slice(0,7)
+  const selectedWeek = requestedMonth || currentMonth()
 
   const { map, weeks } = groupByWeek()
   renderArchive(weeks, map, selectedWeek)
 
-  if(!selectedWeek){
-    sub.textContent = "曲データに addedWeek を入れると「今週」が表示されます"
-    weeklyPicksEl.innerHTML = ""
-    weekListEl.innerHTML = ""
-    weekCountEl.textContent = ""
-    return
-  }
   renderWeek(selectedWeek)
 }
 
@@ -416,7 +419,7 @@ return {}
 },
 "recommend":()=>{
 const { songCard, reportError } = modules.catalog
-const { escapeHtml, qs, loadJson, headerHtml } = modules.app
+const { escapeHtml, qs, loadJson, headerHtml, currentMonth, recommendationMonth } = modules.app
 document.getElementById("header").innerHTML = headerHtml("recommend")
 
 const weeklyPicksEl = qs("weeklyPicks")
@@ -432,12 +435,6 @@ let vocals = new Map()
 const safe = (v)=> v == null ? "" : String(v)
 
 function card(s){ return songCard(s, producers, vocals) }
-
-function pickCurrentWeek(){
-  const weeks = Array.from(new Set(songs.map(s=>s.addedWeek).filter(Boolean)))
-  weeks.sort((a,b)=> b.localeCompare(a))
-  return weeks[0] || ""
-}
 
 function sortByReleasedDesc(items){
   const copy = [...items]
@@ -456,9 +453,9 @@ function buildRecTagOptions(){
 }
 
 function renderWeeklyPicks(){
-  const wk = pickCurrentWeek()
-  const weekSongs = songs.filter(s=> (s.addedWeek||"") === wk)
-  const picks = weekSongs.filter(s=>s.recommended && s.isWeeklyPromoted)
+  const month = currentMonth()
+  const picks = songs.filter(song=>song.recommended && recommendationMonth(song) === month)
+  qs("allRecommended").innerHTML = sortByReleasedDesc(songs.filter(song=>song.recommended)).map(card).join("")
   weeklyPicksEl.innerHTML = picks.length ? picks.map(card).join("") : `<p class="muted">まだ選ばれていません</p>`
 }
 
@@ -584,7 +581,7 @@ return {}
 },
 "vocal":()=>{
 const { lookup, names, reading, related, byId } = modules.catalog
-const { escapeHtml, getParam, loadJson, headerHtml } = modules.app
+const { escapeHtml, getParam, loadJson, headerHtml, currentMonth, recommendationMonth } = modules.app
 document.getElementById("header").innerHTML = headerHtml("vocals")
 
 const content = document.getElementById("content")
@@ -593,7 +590,8 @@ const songsNote = document.getElementById("songsNote")
 const popularBox = document.getElementById("popularSongs")
 const popularNote = document.getElementById("popularNote")
 
-const isThisWeek = (s)=> (s?.isNewWeeklyPick === true) || (s?.isWeeklyPromoted === true)
+const isThisMonth = song => (song.isNewWeeklyPick && song.addedWeek === currentMonth())
+  || (song.recommended && recommendationMonth(song) === currentMonth())
 const safe = (v)=> v == null ? "" : String(v)
 
 async function main(){
@@ -689,8 +687,8 @@ async function main(){
     const popItems = (hasPopular ? popularSongs : allSongs)
       .slice()
       .sort((a,b)=>{
-        const aw = isThisWeek(a) ? 1 : 0
-        const bw = isThisWeek(b) ? 1 : 0
+        const aw = isThisMonth(a) ? 1 : 0
+        const bw = isThisMonth(b) ? 1 : 0
         if(aw !== bw) return bw - aw
 
         return safe(b.released).localeCompare(safe(a.released)) || safe(a.title).localeCompare(safe(b.title),"ja")
@@ -788,7 +786,7 @@ return {}
 },
 "producer":()=>{
 const { lookup, link, reading } = modules.catalog
-const { escapeHtml, getParam, loadJson, headerHtml } = modules.app
+const { escapeHtml, getParam, loadJson, headerHtml, currentMonth, recommendationMonth } = modules.app
 document.getElementById("header").innerHTML = headerHtml("producers")
 
 const content = document.getElementById("content")
@@ -797,7 +795,8 @@ const songsNote = document.getElementById("songsNote")
 const popularBox = document.getElementById("popularSongs")
 const popularNote = document.getElementById("popularNote")
 
-const isThisWeek = (s) => (s?.isNewWeeklyPick === true) || (s?.isWeeklyPromoted === true)
+const isThisMonth = song => (song.isNewWeeklyPick && song.addedWeek === currentMonth())
+  || (song.recommended && recommendationMonth(song) === currentMonth())
 
 function getVocalText(song, vMap) {
   if (song.vocalIds?.length) {
@@ -923,8 +922,8 @@ async function main() {
     const popItems = (popularSongs.length ? popularSongs : allSongs)
       .slice()
       .sort((a, b) => {
-        const aw = isThisWeek(a) ? 1 : 0
-        const bw = isThisWeek(b) ? 1 : 0
+        const aw = isThisMonth(a) ? 1 : 0
+        const bw = isThisMonth(b) ? 1 : 0
         if (aw !== bw) return bw - aw
 
         const ar = a.released || ""
