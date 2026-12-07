@@ -217,14 +217,11 @@
       "isNewWeeklyPick": {
         "type": "boolean"
       },
-      "isWeeklyPromoted": {
-        "type": "boolean"
-      },
       "addedWeek": {
         "anyOf": [
           {
             "type": "string",
-            "pattern": "^\\d{4}-\\d{2}-\\d{2}週$"
+            "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
           },
           {
             "type": "null"
@@ -242,11 +239,27 @@
             "type": "null"
           }
         ]
+      },
+      "titleEn": {
+        "type": "string"
+      },
+      "recommendedAddedDate": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+          },
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ]
       }
     },
     "required": [
       "id",
-      "legacyIds",
       "title",
       "titleKana",
       "released",
@@ -259,12 +272,10 @@
       "tags",
       "aliases",
       "recommended",
-      "duration",
       "publicationStatus",
       "isPopular",
       "isRepresentative",
       "isNewWeeklyPick",
-      "isWeeklyPromoted",
       "addedWeek"
     ],
     "allOf": [
