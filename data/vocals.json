@@ -1,7 +1,6 @@
 [
   {
     "id": "ia",
-    "legacyIds": [],
     "name": "IA",
     "nameEn": null,
     "nameKana": "いあ",
@@ -18,7 +17,6 @@
   },
   {
     "id": "otomachiUna",
-    "legacyIds": [],
     "name": "音街ウナ",
     "nameEn": "OtomatiUna",
     "nameKana": "おとまちうな",
@@ -35,7 +33,6 @@
   },
   {
     "id": "kaaiYuki",
-    "legacyIds": [],
     "name": "歌愛ユキ",
     "nameEn": null,
     "nameKana": "かあいゆき",
@@ -52,7 +49,6 @@
   },
   {
     "id": "kaito",
-    "legacyIds": [],
     "name": "KAITO",
     "nameEn": null,
     "nameKana": "かいと",
@@ -69,7 +65,6 @@
   },
   {
     "id": "kagamineRin",
-    "legacyIds": [],
     "name": "鏡音リン",
     "nameEn": "KagamineLin",
     "nameKana": "かがみねりん",
@@ -86,7 +81,6 @@
   },
   {
     "id": "kagamineLen",
-    "legacyIds": [],
     "name": "鏡音レン",
     "nameEn": "KagamineRen",
     "nameKana": "かがみねれん",
@@ -103,7 +97,6 @@
   },
   {
     "id": "kasaneTeto",
-    "legacyIds": [],
     "name": "重音テト",
     "nameEn": null,
     "nameKana": "かさねてと",
@@ -120,7 +113,6 @@
   },
   {
     "id": "kafu",
-    "legacyIds": [],
     "name": "可不",
     "nameEn": "KAHU",
     "nameKana": "かふ",
@@ -137,7 +129,6 @@
   },
   {
     "id": "kamuiGakupo",
-    "legacyIds": [],
     "name": "神威がくぽ",
     "nameEn": null,
     "nameKana": "かむいがくぽ",
@@ -154,7 +145,6 @@
   },
   {
     "id": "gumi",
-    "legacyIds": [],
     "name": "GUMI",
     "nameEn": null,
     "nameKana": "ぐみ",
@@ -171,7 +161,6 @@
   },
   {
     "id": "zundamon",
-    "legacyIds": [],
     "name": "ずんだもん",
     "nameEn": "Zunndamonn",
     "nameKana": "ずんだもん",
@@ -188,7 +177,6 @@
   },
   {
     "id": "sekai",
-    "legacyIds": [],
     "name": "星界",
     "nameEn": null,
     "nameKana": "せかい",
@@ -205,7 +193,6 @@
   },
   {
     "id": "hatsuneMiku",
-    "legacyIds": [],
     "name": "初音ミク",
     "nameEn": "HatuneMiku",
     "nameKana": "はつねみく",
@@ -222,7 +209,6 @@
   },
   {
     "id": "flower",
-    "legacyIds": [],
     "name": "flower",
     "nameEn": "huwara",
     "nameKana": "ふらわ",
@@ -239,7 +225,6 @@
   },
   {
     "id": "meiko",
-    "legacyIds": [],
     "name": "MEIKO",
     "nameEn": null,
     "nameKana": "めいこ",
@@ -256,7 +241,6 @@
   },
   {
     "id": "megurineLuka",
-    "legacyIds": [],
     "name": "巡音ルカ",
     "nameEn": "MegurineRuka",
     "nameKana": "めぐりねるか",
