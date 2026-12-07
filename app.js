@@ -75,7 +75,7 @@ export function headerHtml(active){
       <div class="headerRow">
         <a class="brand" href="./index.html">
           <h1 class="logo">VOCALOG</h1>
-          <span class="sub">ボカロを探す辞典</span>
+          <span class="sub">ボカログ</span>
         </a>
         <button id="themeToggle" class="btn" aria-label="${dark ? "ライトモードに切り替え" : "ダークモードに切り替え"}">${themeIcon}</button>
       </div>
