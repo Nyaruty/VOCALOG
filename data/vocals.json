@@ -151,6 +151,7 @@
   },
   {
     "id": "zundamon",
+    "legacyIds": ["Zundamon"],
     "name": "ずんだもん",
     "nameKana": "ずんだもん",
     "aliases": ["ズンダモン", "Zunndamonn"],
