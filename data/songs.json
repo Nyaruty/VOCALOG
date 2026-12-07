@@ -6,7 +6,7 @@
     "producerIds": ["mizunoatsu"],
     "vocalIds": ["kafu"],
     "released": "2021-07-22",
-    "summary": "静かに始まり切実な歌声が広がるバラード",
+    "summary": "優しいピアノの音色と可不の切ない歌声が印象的なバラード",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=91R2hdV_-aQ",
       "niconico": "",
@@ -21,8 +21,8 @@
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2026-12",
-    "isNewWeeklyPick": true,
-    "recommendedAddedDate": true,
+    "isNewWeeklyPick": false,
+    "recommendedAddedDate": false,
     "recommended": true
   },
   {
