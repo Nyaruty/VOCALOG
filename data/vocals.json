@@ -2,7 +2,6 @@
   {
     "id": "ia",
     "name": "IA",
-    "nameEn": null,
     "nameKana": "いあ",
     "aliases": ["イア"],
     "voiceSystems": ["VOCALOID3", "CeVIO AI"],
@@ -18,9 +17,8 @@
   {
     "id": "otomachiUna",
     "name": "音街ウナ",
-    "nameEn": "OtomatiUna",
     "nameKana": "おとまちうな",
-    "aliases": ["オトマチウナ"],
+    "aliases": ["オトマチウナ", "OtomatiUna"],
     "voiceSystems": ["VOCALOID4", "VOCALOID6 AI", "Synthesizer V AI"],
     "voiceProvider": "田中あいみ",
     "released": "2016-07-30",
@@ -34,7 +32,6 @@
   {
     "id": "kaaiYuki",
     "name": "歌愛ユキ",
-    "nameEn": null,
     "nameKana": "かあいゆき",
     "aliases": ["カアイユキ"],
     "voiceSystems": ["VOCALOID2", "VOCALOID4"],
@@ -50,7 +47,6 @@
   {
     "id": "kaito",
     "name": "KAITO",
-    "nameEn": null,
     "nameKana": "かいと",
     "aliases": ["カイト"],
     "voiceSystems": ["VOCALOID", "VOCALOID3"],
@@ -66,9 +62,8 @@
   {
     "id": "kagamineRin",
     "name": "鏡音リン",
-    "nameEn": "KagamineLin",
     "nameKana": "かがみねりん",
-    "aliases": ["カガミネリン"],
+    "aliases": ["カガミネリン", "KagamineLin"],
     "voiceSystems": ["VOCALOID2", "VOCALOID4", "NT"],
     "voiceProvider": "下田麻美",
     "released": "2007-12-27",
@@ -82,9 +77,8 @@
   {
     "id": "kagamineLen",
     "name": "鏡音レン",
-    "nameEn": "KagamineRen",
     "nameKana": "かがみねれん",
-    "aliases": ["カガミネレン"],
+    "aliases": ["カガミネレン", "KagamineRen"],
     "voiceSystems": ["VOCALOID2", "VOCALOID4", "NT"],
     "voiceProvider": "下田麻美",
     "released": "2007-12-27",
@@ -98,7 +92,6 @@
   {
     "id": "kasaneTeto",
     "name": "重音テト",
-    "nameEn": null,
     "nameKana": "かさねてと",
     "aliases": ["カサネテト"],
     "voiceSystems": ["UTAU", "Synthesizer V AI", "Synthesizer V 2 AI"],
@@ -114,9 +107,8 @@
   {
     "id": "kafu",
     "name": "可不",
-    "nameEn": "KAHU",
     "nameKana": "かふ",
-    "aliases": ["カフ"],
+    "aliases": ["カフ", "KAHU"],
     "voiceSystems": ["CeVIO AI"],
     "voiceProvider": "花譜",
     "released": "2021-07-07",
@@ -130,7 +122,6 @@
   {
     "id": "kamuiGakupo",
     "name": "神威がくぽ",
-    "nameEn": null,
     "nameKana": "かむいがくぽ",
     "aliases": ["カムイガクポ", "がくっぽいど", "Gackpoid"],
     "voiceSystems": ["VOCALOID2", "VOCALOID3", "VOCALOID4"],
@@ -146,7 +137,6 @@
   {
     "id": "gumi",
     "name": "GUMI",
-    "nameEn": null,
     "nameKana": "ぐみ",
     "aliases": ["グミ", "メグッポイド", "Megpoid"],
     "voiceSystems": ["VOCALOID2", "VOCALOID3", "VOCALOID4", "VOCALOID6 AI", "Synthesizer V AI", "Synthesizer V 2 AI"],
@@ -162,9 +152,8 @@
   {
     "id": "zundamon",
     "name": "ずんだもん",
-    "nameEn": "Zunndamonn",
     "nameKana": "ずんだもん",
-    "aliases": ["ズンダモン"],
+    "aliases": ["ズンダモン", "Zunndamonn"],
     "voiceSystems": ["UTAU","VOICEVOX", "NEUTRINO", "CeVIO AI", "VoiSona"],
     "voiceProvider": "伊藤ゆいな",
     "released": "2021-06-17",
@@ -178,7 +167,6 @@
   {
     "id": "sekai",
     "name": "星界",
-    "nameEn": null,
     "nameKana": "せかい",
     "aliases": ["セカイ"],
     "voiceSystems": ["CeVIO AI"],
@@ -194,9 +182,8 @@
   {
     "id": "hatsuneMiku",
     "name": "初音ミク",
-    "nameEn": "HatuneMiku",
     "nameKana": "はつねみく",
-    "aliases": ["ハツネミク"],
+    "aliases": ["ハツネミク", "HatuneMiku"],
     "voiceSystems": ["VOCALOID2", "VOCALOID3", "VOCALOID4", "NT", "VOCALOID6 AI"],
     "voiceProvider": "藤田咲",
     "released": "2007-08-31",
@@ -210,9 +197,8 @@
   {
     "id": "flower",
     "name": "flower",
-    "nameEn": "huwara",
     "nameKana": "ふらわ",
-    "aliases": ["フワラ"],
+    "aliases": ["フワラ", "huwara"],
     "voiceSystems": ["VOCALOID3", "VOCALOID4", "CeVIO AI"],
     "voiceProvider": "非公開",
     "released": "2014-05-09",
@@ -226,7 +212,6 @@
   {
     "id": "meiko",
     "name": "MEIKO",
-    "nameEn": null,
     "nameKana": "めいこ",
     "aliases": ["メイコ"],
     "voiceSystems": ["VOCALOID", "VOCALOID3"],
@@ -242,9 +227,8 @@
   {
     "id": "megurineLuka",
     "name": "巡音ルカ",
-    "nameEn": "MegurineRuka",
     "nameKana": "めぐりねるか",
-    "aliases": ["メグリネルカ"],
+    "aliases": ["メグリネルカ", "MegurineRuka"],
     "voiceSystems": ["VOCALOID2", "VOCALOID4"],
     "voiceProvider": "浅川悠",
     "released": "2009-01-30",
