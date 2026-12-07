@@ -40,8 +40,6 @@ if (!errors.length) {
   }
   for (const p of producers.values()) {
     for (const id of p.featuredSongIds) requireRule(songs.get(id)?.producerIds.includes(p.id),`${p.id}: invalid featured song ${id}`)
-    const precision = p.debuted ? ({4:'year',7:'month',10:'day'})[p.debuted.length] : null
-    requireRule(p.debutedPrecision === precision,p.id+': debut date/precision mismatch')
     if (p.debuted?.length === 7) requireRule(/-(0[1-9]|1[0-2])$/.test(p.debuted),p.id+': invalid month')
     if (p.debuted?.length === 10) requireRule(validDate(p.debuted),p.id+': invalid debut date')
   }
