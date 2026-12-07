@@ -833,20 +833,15 @@
   },
   {
     "id": "ginsaku",
-    "legacyIds": [],
     "name": "銀サク",
     "nameKana": "ぎんさく",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2007-",
+    "debuted": "2007",
     "summary": "透明感のある切ないメロディと叙情的な歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": null,
       "niconico": "https://www.nicovideo.jp/user/334794",
       "x": null,
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/4qK0qz2xdkIubLelIVOjsz",
       "appleMusic": "https://music.apple.com/jp/artist/%E9%8A%80%E3%82%B5%E3%82%AF/360720459",
       "youtubeMusic": null
@@ -854,20 +849,15 @@
   },
   {
     "id": "rokuro",
-    "legacyIds": [],
     "name": "ろくろ",
     "nameKana": "ろくろ",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2016-",
+    "debuted": "2016",
     "summary": "ダークで独特な世界観と鋭く印象的なメロディが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@%E3%82%8D%E3%81%8F%E3%82%8D",
       "niconico": "https://www.nicovideo.jp/user/65299419",
       "x": "https://x.com/696rkr",
-      "wikipedia": null,
       "spotify": null,
       "appleMusic": null,
       "youtubeMusic": "https://music.youtube.com/@%E3%82%8D%E3%81%8F%E3%82%8D"
@@ -875,24 +865,15 @@
   },
   {
     "id": "p19sSoundFactory",
-    "legacyIds": [
-      "19sSoundFactory"
-    ],
     "name": "19’s Sound Factory",
     "nameKana": "じゅうきゅうずさうんどふぁくとりー",
-    "nameEn": "19 -iku-",
-    "aliases": [
-      "19 -iku-"
-    ],
-    "debuted": null,
-    "legacyActiveYears": "2008-",
+    "aliases": ["19 -iku-"],
+    "debuted": "2008",
     "summary": "爽やかで温かみのあるポップサウンドと等身大の感情を描く歌詞が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": null,
       "niconico": "https://www.nicovideo.jp/user/101303",
       "x": null,
-      "wikipedia": null,
       "spotify": null,
       "appleMusic": "https://music.apple.com/jp/artist/19s-sound-factory/361173290",
       "youtubeMusic": null
@@ -900,20 +881,15 @@
   },
   {
     "id": "furukawahompo",
-    "legacyIds": [],
     "name": "古川本舗",
     "nameKana": "ふるかわほんぽ",
-    "nameEn": null,
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2009-",
+    "debuted": "2009",
     "summary": "静謐で文学的な世界観と繊細なサウンドメイクが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@fullkawahonpo",
       "niconico": null,
       "x": "https://x.com/fullkawa_ryo",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/4VomcODgjVpUnKlV8ZcTcR",
       "appleMusic": "https://music.apple.com/jp/artist/%E5%8F%A4%E5%B7%9D%E6%9C%AC%E8%88%97/572457843",
       "youtubeMusic": "https://music.youtube.com/@fullkawahonpo"
@@ -921,22 +897,15 @@
   },
   {
     "id": "nem",
-    "legacyIds": [
-      "Nem"
-    ],
     "name": "Nem",
     "nameKana": "ねむ",
-    "nameEn": "Nem",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2010-",
+    "debuted": "2010",
     "summary": "ポップで物語性のある楽曲が特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@Nem",
       "niconico": "https://www.nicovideo.jp/user/7591272",
       "x": "https://x.com/Nem_P",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/1B4CWQd3IY1fmEDswTmfp6",
       "appleMusic": "https://music.apple.com/jp/artist/nem/1034929777",
       "youtubeMusic": "https://music.youtube.com/@Nem"
@@ -944,22 +913,15 @@
   },
   {
     "id": "azari",
-    "legacyIds": [
-      "Azari"
-    ],
     "name": "Azari",
     "nameKana": "あざり",
-    "nameEn": "Azari",
     "aliases": [],
-    "debuted": null,
-    "legacyActiveYears": "2021-",
+    "debuted": "2021",
     "summary": "ダークでスタイリッシュなサウンドと中毒性の高いメロディが特徴のボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@xxxAzari",
       "niconico": "https://www.nicovideo.jp/user/119749869",
       "x": "https://x.com/xxxAzari",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/0cevUP0ssLSLm7ict9X2E9",
       "appleMusic": "https://music.apple.com/jp/artist/azari/1576463891",
       "youtubeMusic": "https://music.youtube.com/@xxxAzari"
