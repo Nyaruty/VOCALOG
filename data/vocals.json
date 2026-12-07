@@ -1,8 +1,9 @@
 [
   {
     "id": "ia",
+    "legacyIds": [],
     "name": "IA",
-    "nameEn": "",
+    "nameEn": null,
     "nameKana": "いあ",
     "aliases": ["イア"],
     "voiceSystems": ["VOCALOID3", "CeVIO AI"],
@@ -17,6 +18,7 @@
   },
   {
     "id": "otomachiUna",
+    "legacyIds": [],
     "name": "音街ウナ",
     "nameEn": "OtomatiUna",
     "nameKana": "おとまちうな",
@@ -33,8 +35,9 @@
   },
   {
     "id": "kaaiYuki",
+    "legacyIds": [],
     "name": "歌愛ユキ",
-    "nameEn": "",
+    "nameEn": null,
     "nameKana": "かあいゆき",
     "aliases": ["カアイユキ"],
     "voiceSystems": ["VOCALOID2", "VOCALOID4"],
@@ -49,8 +52,9 @@
   },
   {
     "id": "kaito",
+    "legacyIds": [],
     "name": "KAITO",
-    "nameEn": "",
+    "nameEn": null,
     "nameKana": "かいと",
     "aliases": ["カイト"],
     "voiceSystems": ["VOCALOID", "VOCALOID3"],
@@ -65,6 +69,7 @@
   },
   {
     "id": "kagamineRin",
+    "legacyIds": [],
     "name": "鏡音リン",
     "nameEn": "KagamineLin",
     "nameKana": "かがみねりん",
@@ -81,6 +86,7 @@
   },
   {
     "id": "kagamineLen",
+    "legacyIds": [],
     "name": "鏡音レン",
     "nameEn": "KagamineRen",
     "nameKana": "かがみねれん",
@@ -97,8 +103,9 @@
   },
   {
     "id": "kasaneTeto",
+    "legacyIds": [],
     "name": "重音テト",
-    "nameEn": "",
+    "nameEn": null,
     "nameKana": "かさねてと",
     "aliases": ["カサネテト"],
     "voiceSystems": ["UTAU", "Synthesizer V AI", "Synthesizer V 2 AI"],
@@ -113,6 +120,7 @@
   },
   {
     "id": "kafu",
+    "legacyIds": [],
     "name": "可不",
     "nameEn": "KAHU",
     "nameKana": "かふ",
@@ -129,8 +137,9 @@
   },
   {
     "id": "kamuiGakupo",
+    "legacyIds": [],
     "name": "神威がくぽ",
-    "nameEn": "",
+    "nameEn": null,
     "nameKana": "かむいがくぽ",
     "aliases": ["カムイガクポ", "がくっぽいど", "Gackpoid"],
     "voiceSystems": ["VOCALOID2", "VOCALOID3", "VOCALOID4"],
@@ -145,8 +154,9 @@
   },
   {
     "id": "gumi",
+    "legacyIds": [],
     "name": "GUMI",
-    "nameEn": "",
+    "nameEn": null,
     "nameKana": "ぐみ",
     "aliases": ["グミ", "メグッポイド", "Megpoid"],
     "voiceSystems": ["VOCALOID2", "VOCALOID3", "VOCALOID4", "VOCALOID6 AI", "Synthesizer V AI", "Synthesizer V 2 AI"],
@@ -161,6 +171,7 @@
   },
   {
     "id": "zundamon",
+    "legacyIds": [],
     "name": "ずんだもん",
     "nameEn": "Zunndamonn",
     "nameKana": "",
@@ -177,8 +188,9 @@
   },
   {
     "id": "sekai",
+    "legacyIds": [],
     "name": "星界",
-    "nameEn": "",
+    "nameEn": null,
     "nameKana": "せかい",
     "aliases": ["セカイ"],
     "voiceSystems": ["CeVIO AI"],
@@ -193,6 +205,7 @@
   },
   {
     "id": "hatsuneMiku",
+    "legacyIds": [],
     "name": "初音ミク",
     "nameEn": "HatuneMiku",
     "nameKana": "はつねみく",
@@ -209,6 +222,7 @@
   },
   {
     "id": "flower",
+    "legacyIds": [],
     "name": "flower",
     "nameEn": "huwara",
     "nameKana": "ふらわ",
@@ -225,8 +239,9 @@
   },
   {
     "id": "meiko",
+    "legacyIds": [],
     "name": "MEIKO",
-    "nameEn": "",
+    "nameEn": null,
     "nameKana": "めいこ",
     "aliases": ["メイコ"],
     "voiceSystems": ["VOCALOID", "VOCALOID3"],
@@ -241,6 +256,7 @@
   },
   {
     "id": "megurineLuka",
+    "legacyIds": [],
     "name": "巡音ルカ",
     "nameEn": "MegurineRuka",
     "nameKana": "めぐりねるか",
