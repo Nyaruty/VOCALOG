@@ -2,7 +2,6 @@
   {
     "id": "ikiru",
     "title": "生きる",
-    "titleEn": "",
     "titleKana": "いきる",
     "aliases": [],
     "producerIds": ["mizunoatsu"],
@@ -30,15 +29,10 @@
   },
   {
     "id": "senbonzakura",
-    "legacyIds": [],
     "title": "千本桜",
     "titleKana": "せんぼんざくら",
-    "producerIds": [
-      "kurousaP"
-    ],
-    "vocalIds": [
-      "hatsuneMiku"
-    ],
+    "producerIds": ["kurousaP"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2011-09-17",
     "summary": "和風の旋律が勢いよく駆け抜けるロック",
     "links": {
