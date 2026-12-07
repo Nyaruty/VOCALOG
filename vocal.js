@@ -1,5 +1,5 @@
 import { lookup, names, reading, related, byId } from "./catalog.js"
-import { escapeHtml, getParam, loadJson, headerHtml } from "./app.js"
+import { escapeHtml, getParam, loadJson, headerHtml, currentMonth, recommendationMonth } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("vocals")
 
@@ -9,7 +9,8 @@ const songsNote = document.getElementById("songsNote")
 const popularBox = document.getElementById("popularSongs")
 const popularNote = document.getElementById("popularNote")
 
-const isThisWeek = (s)=> (s?.isNewWeeklyPick === true) || (s?.isWeeklyPromoted === true)
+const isThisMonth = song => (song.isNewWeeklyPick && song.addedWeek === currentMonth())
+  || (song.recommended && recommendationMonth(song) === currentMonth())
 const safe = (v)=> v == null ? "" : String(v)
 
 async function main(){
@@ -105,8 +106,8 @@ async function main(){
     const popItems = (hasPopular ? popularSongs : allSongs)
       .slice()
       .sort((a,b)=>{
-        const aw = isThisWeek(a) ? 1 : 0
-        const bw = isThisWeek(b) ? 1 : 0
+        const aw = isThisMonth(a) ? 1 : 0
+        const bw = isThisMonth(b) ? 1 : 0
         if(aw !== bw) return bw - aw
 
         return safe(b.released).localeCompare(safe(a.released)) || safe(a.title).localeCompare(safe(b.title),"ja")

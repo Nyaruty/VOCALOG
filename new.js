@@ -1,5 +1,5 @@
 import { songCard, reportError } from "./catalog.js"
-import { escapeHtml, qs, loadJson, headerHtml, getParam } from "./app.js"
+import { escapeHtml, qs, loadJson, headerHtml, getParam, currentMonth } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("new")
 
@@ -23,12 +23,6 @@ function sortByReleasedDesc(items){
   return copy
 }
 
-function pickCurrentWeek(){
-  const weeks = Array.from(new Set(songs.map(s=>s.addedWeek).filter(Boolean)))
-  weeks.sort((a,b)=> b.localeCompare(a))
-  return weeks[0] || ""
-}
-
 function groupByWeek(){
   const map = new Map()
   for(const s of songs){
@@ -50,7 +44,7 @@ function renderArchive(weeks, map, selectedWeek){
     const n = (map.get(wk)||[]).length
     const isActive = wk === selectedWeek
     return `
-      <a class="archiveItem ${isActive ? "active" : ""}" href="./new.html?week=${encodeURIComponent(wk)}">
+      <a class="archiveItem ${isActive ? "active" : ""}" href="./new.html?month=${encodeURIComponent(wk)}">
         <div class="archiveTitle">${escapeHtml(wk)}</div>
         <div class="muted">${n}曲</div>
       </a>
@@ -78,20 +72,12 @@ async function main(){
   producers = new Map(pData.map(p=>[p.id,p]))
   vocals = new Map(vData.map(v=>[v.id,v]))
 
-  const weekParam = getParam("week")
-  const currentWeek = pickCurrentWeek()
-  const selectedWeek = weekParam || currentWeek
+  const requestedMonth = getParam("month") || getParam("week")?.slice(0,7)
+  const selectedWeek = requestedMonth || currentMonth()
 
   const { map, weeks } = groupByWeek()
   renderArchive(weeks, map, selectedWeek)
 
-  if(!selectedWeek){
-    sub.textContent = "曲データに addedWeek を入れると「今週」が表示されます"
-    weeklyPicksEl.innerHTML = ""
-    weekListEl.innerHTML = ""
-    weekCountEl.textContent = ""
-    return
-  }
   renderWeek(selectedWeek)
 }
 

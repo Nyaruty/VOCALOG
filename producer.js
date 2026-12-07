@@ -1,5 +1,5 @@
 import { lookup, link, reading } from "./catalog.js"
-import { escapeHtml, getParam, loadJson, headerHtml } from "./app.js"
+import { escapeHtml, getParam, loadJson, headerHtml, currentMonth, recommendationMonth } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("producers")
 
@@ -9,7 +9,8 @@ const songsNote = document.getElementById("songsNote")
 const popularBox = document.getElementById("popularSongs")
 const popularNote = document.getElementById("popularNote")
 
-const isThisWeek = (s) => (s?.isNewWeeklyPick === true) || (s?.isWeeklyPromoted === true)
+const isThisMonth = song => (song.isNewWeeklyPick && song.addedWeek === currentMonth())
+  || (song.recommended && recommendationMonth(song) === currentMonth())
 
 function getVocalText(song, vMap) {
   if (song.vocalIds?.length) {
@@ -67,7 +68,7 @@ async function main() {
         ${escapeHtml(p.name)}
         ${reading(p.name, p.nameKana)}
       </h2>
-      ${p.debuted ? `<p class="muted">活動：${escapeHtml(p.debuted)}</p>` : ""}
+      ${p.debuted ? `<p class="muted">活動開始：${escapeHtml(p.debuted)}</p>` : ""}
       ${p.aliases?.length ? `<p class="muted">別名：${p.aliases.map(escapeHtml).join(" / ")}</p>` : ""}
       ${p.summary ? `<p>${escapeHtml(p.summary)}</p>` : ""}
       ${linkHtml}
@@ -135,8 +136,8 @@ async function main() {
     const popItems = (popularSongs.length ? popularSongs : allSongs)
       .slice()
       .sort((a, b) => {
-        const aw = isThisWeek(a) ? 1 : 0
-        const bw = isThisWeek(b) ? 1 : 0
+        const aw = isThisMonth(a) ? 1 : 0
+        const bw = isThisMonth(b) ? 1 : 0
         if (aw !== bw) return bw - aw
 
         const ar = a.released || ""

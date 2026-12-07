@@ -1,5 +1,5 @@
 import { songCard, reportError } from "./catalog.js"
-import { escapeHtml, qs, loadJson, headerHtml } from "./app.js"
+import { escapeHtml, qs, loadJson, headerHtml, currentMonth, recommendationMonth } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("recommend")
 
@@ -16,12 +16,6 @@ let vocals = new Map()
 const safe = (v)=> v == null ? "" : String(v)
 
 function card(s){ return songCard(s, producers, vocals) }
-
-function pickCurrentWeek(){
-  const weeks = Array.from(new Set(songs.map(s=>s.addedWeek).filter(Boolean)))
-  weeks.sort((a,b)=> b.localeCompare(a))
-  return weeks[0] || ""
-}
 
 function sortByReleasedDesc(items){
   const copy = [...items]
@@ -40,9 +34,9 @@ function buildRecTagOptions(){
 }
 
 function renderWeeklyPicks(){
-  const wk = pickCurrentWeek()
-  const weekSongs = songs.filter(s=> (s.addedWeek||"") === wk)
-  const picks = weekSongs.filter(s=>s.recommended && s.isWeeklyPromoted)
+  const month = currentMonth()
+  const picks = songs.filter(song=>song.recommended && recommendationMonth(song) === month)
+  qs("allRecommended").innerHTML = sortByReleasedDesc(songs.filter(song=>song.recommended)).map(card).join("")
   weeklyPicksEl.innerHTML = picks.length ? picks.map(card).join("") : `<p class="muted">まだ選ばれていません</p>`
 }
 

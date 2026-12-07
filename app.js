@@ -7,6 +7,23 @@ export function norm(s){ return String(s||"").normalize("NFKC").toLowerCase().re
 export function qs(id){ return document.getElementById(id) }
 export function getParam(name){ return new URLSearchParams(location.search).get(name) }
 
+export function normalizeSong(song) {
+  return {
+    ...song,
+    publicationStatus: song.publicationStatus ?? "published",
+    producerIds: song.producerIds ?? (song.producerId === undefined ? [] : [song.producerId]),
+    vocalIds: song.vocalIds ?? (song.vocalId === undefined ? [] : [song.vocalId])
+  }
+}
+
+export function currentMonth() {
+  return new Intl.DateTimeFormat("sv-SE", {timeZone:"Asia/Tokyo", year:"numeric", month:"2-digit"}).format(new Date())
+}
+
+export function recommendationMonth(song) {
+  return song.recommendedAddedDate === true ? song.addedWeek : song.recommendedAddedDate
+}
+
 let fallbackPromise
 
 function fallbackData() {
@@ -36,7 +53,7 @@ export async function loadJson(path) {
       data = await response.json()
       const valid = key === "config"
         ? Array.isArray(data?.genres) && Array.isArray(data?.recommendTags)
-        : Array.isArray(data) && (key !== "songs" || data.every(song => typeof song?.publicationStatus === "string"))
+        : Array.isArray(data) && (key !== "songs" || data.every(song => song && typeof song === "object" && typeof song.id === "string"))
           && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems) && vocal.voiceSystems.length > 0 && vocal.voiceSystems.every(name => typeof name === "string" && name.trim())))
       if (!valid) throw new Error("データ形式が異なります")
     } catch {
@@ -44,7 +61,7 @@ export async function loadJson(path) {
     }
   }
   if (data === undefined) throw new Error(path + " のデータがありません")
-  if (key === "songs") return data.filter(song => song.publicationStatus === "published")
+  if (key === "songs") return data.map(normalizeSong).filter(song => song.publicationStatus === "published")
   return data
 }
 
