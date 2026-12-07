@@ -173,36 +173,23 @@
           }
         },
         "required": [
-          "official",
           "youtube",
           "niconico",
           "x",
-          "wikipedia",
           "spotify",
           "appleMusic",
           "youtubeMusic"
         ]
-      },
-      "featuredSongIds": {
-        "type": "array",
-        "items": {
-          "type": "string",
-          "pattern": "^[a-z][A-Za-z0-9]*$"
-        },
-        "uniqueItems": true
       }
     },
     "required": [
       "id",
-      "legacyIds",
       "name",
-      "nameEn",
       "nameKana",
       "aliases",
       "summary",
       "debuted",
-      "links",
-      "featuredSongIds"
+      "links"
     ]
   },
   "uniqueItems": true

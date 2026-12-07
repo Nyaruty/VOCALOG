@@ -140,9 +140,7 @@
     },
     "required": [
       "id",
-      "legacyIds",
       "name",
-      "nameEn",
       "nameKana",
       "aliases",
       "summary",
