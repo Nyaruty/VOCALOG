@@ -17,29 +17,19 @@
   },
   {
     "id": "kurousaP",
-    "legacyIds": [],
     "name": "黒うさP",
     "nameKana": "くろうさぴー",
-    "nameEn": "WhiteFlame",
-    "aliases": [
-      "WhiteFlame"
-    ],
+    "aliases": [],
     "debuted": null,
-    "legacyActiveYears": "2008-",
     "summary": "和風テイストと物語性の強い歌詞で知られるボカロP",
     "links": {
-      "official": null,
       "youtube": "https://www.youtube.com/@WhiteFlameOfficial",
       "niconico": "https://www.nicovideo.jp/user/449061",
-      "x": "https://x.com/whiteflame_info",
-      "wikipedia": null,
       "spotify": "https://open.spotify.com/intl-ja/artist/1fyLCDf7gQRXZ1hRNtL2UF",
       "appleMusic": "https://music.apple.com/jp/artist/%E9%BB%92%E3%81%86%E3%81%95p/394830525",
       "youtubeMusic": "https://music.youtube.com/@WhiteFlameofficial"
-    },
-    "featuredSongIds": [
-      "senbonzakura"
-    ]
+      "x": "https://x.com/whiteflame_info",
+    }
   },
   {
     "id": "deco27",
