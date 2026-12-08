@@ -81,6 +81,9 @@
               },
               {
                 "type": "null"
+              },
+              {
+                "const": ""
               }
             ]
           },
@@ -93,6 +96,9 @@
               },
               {
                 "type": "null"
+              },
+              {
+                "const": ""
               }
             ]
           },
@@ -105,6 +111,9 @@
               },
               {
                 "type": "null"
+              },
+              {
+                "const": ""
               }
             ]
           },
@@ -117,6 +126,9 @@
               },
               {
                 "type": "null"
+              },
+              {
+                "const": ""
               }
             ]
           },
@@ -129,6 +141,9 @@
               },
               {
                 "type": "null"
+              },
+              {
+                "const": ""
               }
             ]
           },
@@ -141,6 +156,9 @@
               },
               {
                 "type": "null"
+              },
+              {
+                "const": ""
               }
             ]
           }
@@ -270,71 +288,12 @@
       "genres",
       "recommendTags",
       "tags",
-      "aliases",
       "recommended",
       "publicationStatus",
       "isPopular",
       "isRepresentative",
       "isNewWeeklyPick",
       "addedWeek"
-    ],
-    "allOf": [
-      {
-        "if": {
-          "properties": {
-            "publicationStatus": {
-              "const": "published"
-            }
-          }
-        },
-        "then": {
-          "properties": {
-            "titleKana": {
-              "type": "string",
-              "minLength": 1
-            },
-            "released": {
-              "type": "string",
-              "format": "date"
-            },
-            "summary": {
-              "type": "string",
-              "minLength": 1
-            },
-            "genres": {
-              "minItems": 1
-            },
-            "producerIds": {
-              "minItems": 1
-            },
-            "vocalIds": {
-              "minItems": 1
-            },
-            "links": {
-              "anyOf": [
-                {
-                  "properties": {
-                    "youtube": {
-                      "type": "string",
-                      "format": "uri",
-                      "pattern": "^https?://"
-                    }
-                  }
-                },
-                {
-                  "properties": {
-                    "niconico": {
-                      "type": "string",
-                      "format": "uri",
-                      "pattern": "^https?://"
-                    }
-                  }
-                }
-              ]
-            }
-          }
-        }
-      }
     ]
   },
   "uniqueItems": true
