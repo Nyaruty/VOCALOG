@@ -16,7 +16,7 @@
     }
   },
   {
-    "id": "kurousaP",
+    "id": "kurousap",
     "name": "黒うさP",
     "nameKana": "くろうさぴー",
     "aliases": ["WhiteFlame"],
@@ -80,7 +80,7 @@
     }
   },
   {
-    "id": "mikitoP",
+    "id": "mikitop",
     "name": "みきとP",
     "nameKana": "みきとぴー",
     "aliases": [],
@@ -368,7 +368,7 @@
     }
   },
   {
-    "id": "p40mP",
+    "id": "40mp",
     "name": "40mP",
     "nameKana": "よんじゅうめーとるぴー",
     "aliases": [],
@@ -384,7 +384,7 @@
     }
   },
   {
-    "id": "chouchouP",
+    "id": "chouchoup",
     "name": "蝶々P",
     "nameKana": "ちょうちょうぴー",
     "aliases": ["papiyon"],
@@ -432,7 +432,7 @@
     }
   },
   {
-    "id": "jimmysamP",
+    "id": "jimmysamp",
     "name": "ジミーサムP",
     "nameKana": "じみーさむぴー",
     "aliases": [],
@@ -800,7 +800,7 @@
     }
   },
   {
-    "id": "easyPop",
+    "id": "easypop",
     "name": "EasyPop",
     "nameKana": "いーじーぽっぷ",
     "aliases": ["BETTI"],
@@ -816,7 +816,7 @@
     }
   },
   {
-    "id": "jesusP",
+    "id": "jesusp",
     "name": "じーざすP",
     "nameKana": "じーざすぴー",
     "aliases": ["ワンダフル☆オポチュニティ！"],
@@ -864,7 +864,7 @@
     }
   },
   {
-    "id": "p19sSoundFactory",
+    "id": "19ssoundfactory",
     "name": "19’s Sound Factory",
     "nameKana": "じゅうきゅうずさうんどふぁくとりー",
     "aliases": ["19 -iku-"],
@@ -1024,7 +1024,7 @@
     }
   },
   {
-    "id": "tanakaB",
+    "id": "tanakab",
     "name": "田中B",
     "nameKana": "たなかびー",
     "aliases": [],
@@ -1040,7 +1040,7 @@
     }
   },
   {
-    "id": "kuwagataP",
+    "id": "kuwagatap",
     "name": "クワガタP",
     "nameKana": "くわがたぴー",
     "aliases": [],
@@ -1056,7 +1056,7 @@
     }
   },
   {
-    "id": "nioP",
+    "id": "niop",
     "name": "におP",
     "nameKana": "におぴー",
     "aliases": [],
@@ -1104,7 +1104,7 @@
     }
   },
   {
-    "id": "yuchaP",
+    "id": "yuchap",
     "name": "ゆちゃP",
     "nameKana": "ゆちゃぴー",
     "aliases": [],
@@ -1120,7 +1120,7 @@
     }
   },
   {
-    "id": "buzzG",
+    "id": "buzzg",
     "name": "buzzG",
     "nameKana": "ばずじー",
     "aliases": [],
@@ -1168,7 +1168,7 @@
     }
   },
   {
-    "id": "sasakureUK",
+    "id": "sasakureuk",
     "name": "sasakure.UK",
     "nameKana": "ささくれゆーけー",
     "aliases": [],
@@ -1184,7 +1184,7 @@
     }
   },
   {
-    "id": "mitchieM",
+    "id": "mitchiem",
     "name": "Mitchie M",
     "nameKana": "みっちーえむ",
     "aliases": [],
@@ -1216,7 +1216,7 @@
     }
   },
   {
-    "id": "harryP",
+    "id": "harryp",
     "name": "HarryP",
     "nameKana": "はりーぴー",
     "aliases": ["はりー"],
@@ -1232,7 +1232,7 @@
     }
   },
   {
-    "id": "cosMobousouP",
+    "id": "cosMobousoup",
     "name": "cosMo@暴走P",
     "nameKana": "こすもあっとぼうそうぴー",
     "aliases": [],
@@ -1248,7 +1248,7 @@
     }
   },
   {
-    "id": "owataP",
+    "id": "owatap",
     "name": "オワタP",
     "nameKana": "おわたぴー",
     "aliases": [],
@@ -1296,7 +1296,7 @@
     }
   },
   {
-    "id": "osteRproject",
+    "id": "osterproject",
     "name": "OSTER project",
     "nameKana": "おすたーぷろじぇくと",
     "aliases": ["ふわりP"],
@@ -1328,7 +1328,7 @@
     }
   },
   {
-    "id": "signalP",
+    "id": "signalp",
     "name": "シグナルP",
     "nameKana": "しぐなるぴー",
     "aliases": ["Dios"],
@@ -1344,7 +1344,7 @@
     }
   },
   {
-    "id": "tokuP",
+    "id": "tokup",
     "name": "とくP",
     "nameKana": "とくぴー",
     "aliases": [],
@@ -1456,7 +1456,7 @@
     }
   },
   {
-    "id": "yamuNekoP",
+    "id": "yamunekop",
     "name": "やむねこぴー",
     "nameKana": "やむねこぴー",
     "aliases": [],
@@ -1472,7 +1472,7 @@
     }
   },
   {
-    "id": "anythingBecomeMoe",
+    "id": "anythingbecomemoe",
     "name": "AnythingBecomeMoe",
     "nameKana": "えにしんぐびかむもえ",
     "aliases": ["ABM"],
@@ -1488,7 +1488,7 @@
     }
   },
   {
-    "id": "jonYakitory",
+    "id": "jonyakitory",
     "name": "jon-YAKITORY",
     "nameKana": "じょんやきとり",
     "aliases": ["jon"],
