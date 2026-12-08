@@ -45,7 +45,8 @@ function fallbackData() {
 
 export async function loadJson(path) {
   const key = path.split("/").at(-1).replace(/\.json$/, "")
-  let data = globalThis.vocalogFallbackData?.[key]
+  const producersOnline = key === "producers" && globalThis.location?.protocol !== "file:"
+  let data = producersOnline ? undefined : globalThis.vocalogFallbackData?.[key]
   if (data === undefined) {
     try {
       const response = await fetch(path, {cache: "no-cache", signal: AbortSignal.timeout(8000)})
@@ -61,7 +62,8 @@ export async function loadJson(path) {
           && (key !== "history" || data.every(row => typeof row.date === "string" && typeof row.title === "string"))
           && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems) && vocal.voiceSystems.length > 0 && vocal.voiceSystems.every(name => typeof name === "string" && name.trim())))
       if (!valid) throw new Error("データ形式が異なります")
-    } catch {
+    } catch (error) {
+      if (producersOnline) throw error
       data = (await fallbackData())?.[key]
     }
   }
