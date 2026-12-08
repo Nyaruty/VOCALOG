@@ -1003,7 +1003,7 @@
     "title": "ハロ／ハワユ",
     "titleKana": null,
     "producerIds": ["nanou"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1057,7 +1057,7 @@
     "title": "妄想感傷代償連盟",
     "titleKana": "もうそうかんしょうだいしょうれんめい",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2016-11-18",
     "summary": "細かなリズムに初音ミクの切ないメロディが重なるポップス",
     "links": {
@@ -1084,7 +1084,7 @@
     "title": "ゴーストルール",
     "titleKana": "ごーすとるーる",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2016-01-08",
     "summary": "力強いギターに初音ミクの張りのある高音が乗るロック",
     "links": {
@@ -1111,7 +1111,7 @@
     "title": "二息歩行",
     "titleKana": null,
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1138,7 +1138,7 @@
     "title": "愛言葉",
     "titleKana": null,
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1192,7 +1192,7 @@
     "title": "アンハッピーリフレイン",
     "titleKana": "あんはっぴーりふれいん",
     "producerIds": ["wowaka"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1219,7 +1219,7 @@
     "title": "裏表ラバーズ",
     "titleKana": null,
     "producerIds": ["wowaka"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1246,7 +1246,7 @@
     "title": "ローリンガール",
     "titleKana": "ろーりんがーる",
     "producerIds": ["wowaka"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1273,7 +1273,7 @@
     "title": "メランコリック",
     "titleKana": "めらんこりっく",
     "producerIds": ["junky"],
-    "vocalIds": ["kagamineRin"],
+    "vocalIds": ["kagaminerin"],
     "released": null,
     "summary": null,
     "links": {
@@ -1299,7 +1299,7 @@
     "id": "iarufankurabu",
     "title": "いーあるふぁんくらぶ",
     "titleKana": "いーあるふぁんくらぶ",
-    "producerIds": ["mikitoP"],
+    "producerIds": ["mikitop"],
     "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
@@ -1326,7 +1326,7 @@
     "id": "siryokusensa",
     "title": "シリョクケンサ",
     "titleKana": "しりょくけんさ",
-    "producerIds": ["p40mP"],
+    "producerIds": ["40mp"],
     "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
@@ -1354,7 +1354,7 @@
     "title": "独りんぼエンヴィー",
     "titleKana": null,
     "producerIds": ["koyori"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2012-11-29",
     "summary": null,
     "links": {
@@ -1381,7 +1381,7 @@
     "title": "東京テディベア",
     "titleKana": null,
     "producerIds": ["neru"],
-    "vocalIds": ["kagamineRin"],
+    "vocalIds": ["kagaminerin"],
     "released": null,
     "summary": null,
     "links": {
@@ -1408,7 +1408,7 @@
     "title": "ロストワンの号哭",
     "titleKana": null,
     "producerIds": ["neru"],
-    "vocalIds": ["kagamineRin"],
+    "vocalIds": ["kagaminerin"],
     "released": "2013-03-04",
     "summary": null,
     "links": {
@@ -1435,7 +1435,7 @@
     "title": "脱法ロック",
     "titleKana": null,
     "producerIds": ["neru"],
-    "vocalIds": ["kagamineLen"],
+    "vocalIds": ["kagaminelen"],
     "released": "2016-06-19",
     "summary": null,
     "links": {
@@ -1462,7 +1462,7 @@
     "title": "命のユースティティア",
     "titleKana": null,
     "producerIds": ["neru"],
-    "vocalIds": ["kagamineLen"],
+    "vocalIds": ["kagaminelen"],
     "released": null,
     "summary": null,
     "links": {
@@ -1489,7 +1489,7 @@
     "title": "悪ノ娘",
     "titleKana": null,
     "producerIds": ["mothy"],
-    "vocalIds": ["kagamineRin"],
+    "vocalIds": ["kagaminerin"],
     "released": null,
     "summary": null,
     "links": {
@@ -1516,7 +1516,7 @@
     "title": "悪ノ召使",
     "titleKana": null,
     "producerIds": ["mothy"],
-    "vocalIds": ["kagamineLen"],
+    "vocalIds": ["kagaminelen"],
     "released": null,
     "summary": null,
     "links": {
@@ -1569,8 +1569,8 @@
     "id": "cantarella",
     "title": "カンタレラ",
     "titleKana": "かんたれら",
-    "producerIds": ["kurousaP"],
-    "vocalIds": ["kaito", "hatsuneMiku"],
+    "producerIds": ["kurousap"],
+    "vocalIds": ["kaito", "hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1597,7 +1597,7 @@
     "title": "magnet",
     "titleKana": null,
     "producerIds": ["minato"],
-    "vocalIds": ["hatsuneMiku", "megurineLuka"],
+    "vocalIds": ["hatsunemiku", "megurineluka"],
     "released": null,
     "summary": null,
     "links": {
@@ -1624,7 +1624,7 @@
     "title": "ロミオとシンデレラ",
     "titleKana": "ろみおとしんでれら",
     "producerIds": ["doriko"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2009-04-06",
     "summary": null,
     "links": {
@@ -1647,11 +1647,11 @@
     "publicationStatus": "published"
   },
   {
-    "id": "tPocket1925",
+    "id": "1925",
     "title": "1925",
     "titleKana": null,
     "producerIds": ["tpocket"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1678,7 +1678,7 @@
     "title": "Fire◎Flower",
     "titleKana": null,
     "producerIds": ["halyosy"],
-    "vocalIds": ["kagamineLen"],
+    "vocalIds": ["kagaminelen"],
     "released": null,
     "summary": null,
     "links": {
@@ -1705,7 +1705,7 @@
     "title": "桜ノ雨",
     "titleKana": null,
     "producerIds": ["halyosy"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1728,11 +1728,11 @@
     "publicationStatus": "published"
   },
   {
-    "id": "worldsEndDancehall",
+    "id": "worldsenddancehall",
     "title": "ワールズエンド・ダンスホール",
     "titleKana": "わーるずえんど・だんすほーる",
     "producerIds": ["wowaka"],
-    "vocalIds": ["hatsuneMiku", "megurineLuka"],
+    "vocalIds": ["hatsunemiku", "megurineluka"],
     "released": "2010-05-18",
     "summary": "速いビートの上で初音ミクと巡音ルカが畳みかけるダンスロック",
     "links": {
@@ -1755,7 +1755,7 @@
     "publicationStatus": "published"
   },
   {
-    "id": "pandaHero",
+    "id": "pandahero",
     "title": "パンダヒーロー",
     "titleKana": "ぱんだひーろー",
     "producerIds": ["hachi"],
@@ -1786,7 +1786,7 @@
     "title": "Mrs.Pumpkinの滑稽な夢",
     "titleKana": null,
     "producerIds": ["hachi"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1813,7 +1813,7 @@
     "title": "結ンデ開イテ羅刹ト骸",
     "titleKana": "むすんでひらいてらせつとむくろ",
     "producerIds": ["hachi"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2009-07-06",
     "summary": "わらべ歌のような旋律と不穏な伴奏が重なる和風ロック",
     "links": {
@@ -1840,7 +1840,7 @@
     "title": "リンネ",
     "titleKana": "りんね",
     "producerIds": ["hachi"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1863,11 +1863,11 @@
     "publicationStatus": "published"
   },
   {
-    "id": "burikiNoDance",
+    "id": "burikinodance",
     "title": "ブリキノダンス",
     "titleKana": "ぶりきのだんす",
     "producerIds": ["hinatadenko"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1894,7 +1894,7 @@
     "title": "透明エレジー",
     "titleKana": null,
     "producerIds": ["nbuna"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1921,7 +1921,7 @@
     "title": "夜明けと蛍",
     "titleKana": null,
     "producerIds": ["nbuna"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1948,7 +1948,7 @@
     "title": "アイロニ",
     "titleKana": "あいろに",
     "producerIds": ["scop"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1974,7 +1974,7 @@
     "id": "kokoronasi",
     "title": "心做し",
     "titleKana": null,
-    "producerIds": ["chouchouP"],
+    "producerIds": ["chouchoup"],
     "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
@@ -2002,7 +2002,7 @@
     "title": "妄想税",
     "titleKana": null,
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2029,7 +2029,7 @@
     "title": "乙女解剖",
     "titleKana": "おとめかいぼう",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2019-01-18",
     "summary": "切れのよいギターと跳ねる歌のフレーズが絡むロック",
     "links": {
@@ -2056,7 +2056,7 @@
     "title": "リバーシブル・キャンペーン",
     "titleKana": "りばーしぶる・きゃんぺーん",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2083,7 +2083,7 @@
     "title": "テレキャスタービーボーイ",
     "titleKana": "てれきゃすたーびーぼーい",
     "producerIds": ["threee"],
-    "vocalIds": ["kagamineLen"],
+    "vocalIds": ["kagaminelen"],
     "released": null,
     "summary": null,
     "links": {
@@ -2110,7 +2110,7 @@
     "title": "ジャンキーナイトタウンオーケストラ",
     "titleKana": "じゃんきーないとたうんおーけすとら",
     "producerIds": ["threee"],
-    "vocalIds": ["kagamineLen"],
+    "vocalIds": ["kagaminelen"],
     "released": "2019-12-20",
     "summary": null,
     "links": {
@@ -2164,7 +2164,7 @@
     "title": "ダーリンダンス",
     "titleKana": "だーりんだんす",
     "producerIds": ["kairikibear"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2020-08-30",
     "summary": null,
     "links": {
@@ -2191,7 +2191,7 @@
     "title": "失敗作少女",
     "titleKana": null,
     "producerIds": ["kairikibear"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2245,7 +2245,7 @@
     "title": "ありふれたせかいせいふく",
     "titleKana": "ありふれたせかいせいふく",
     "producerIds": ["pinocchiop"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2272,7 +2272,7 @@
     "title": "きみも悪い人でよかった",
     "titleKana": null,
     "producerIds": ["pinocchiop"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2326,7 +2326,7 @@
     "title": "インビジブル",
     "titleKana": "いんびじぶる",
     "producerIds": ["kemu"],
-    "vocalIds": ["gumi", "kagamineRin"],
+    "vocalIds": ["gumi", "kagaminerin"],
     "released": "2011-12-20",
     "summary": null,
     "links": {
@@ -2515,7 +2515,7 @@
     "title": "エイリアンエイリアン",
     "titleKana": "えいりあんえいりあん",
     "producerIds": ["nayutalien"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2542,7 +2542,7 @@
     "title": "惑星ループ",
     "titleKana": null,
     "producerIds": ["nayutalien"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2569,7 +2569,7 @@
     "title": "太陽系デスコ",
     "titleKana": null,
     "producerIds": ["nayutalien"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2596,7 +2596,7 @@
     "title": "ビターチョコデコレーション",
     "titleKana": "びたーちょこでこれーしょん",
     "producerIds": ["syudou"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2704,7 +2704,7 @@
     "title": "ドラマツルギー",
     "titleKana": "どらまつるぎー",
     "producerIds": ["eve"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2017-10-10",
     "summary": "細かく刻むギターと初音ミクの早口が絡むロック",
     "links": {
@@ -2731,7 +2731,7 @@
     "title": "ナンセンス文学",
     "titleKana": "なんせんすぶんがく",
     "producerIds": ["eve"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2017-05-19",
     "summary": "跳ねるバンドのリズムと初音ミクの歯切れよい歌声が交差するロック",
     "links": {
@@ -2758,7 +2758,7 @@
     "title": "アウトサイダー",
     "titleKana": "あうとさいだー",
     "producerIds": ["eve"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2785,7 +2785,7 @@
     "title": "夜もすがら君想ふ",
     "titleKana": null,
     "producerIds": ["tokotoko"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2866,7 +2866,7 @@
     "title": "サイノウサンプラー",
     "titleKana": "さいのうさんぷらー",
     "producerIds": ["koyori"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2893,7 +2893,7 @@
     "title": "天樂",
     "titleKana": null,
     "producerIds": ["yuuyu"],
-    "vocalIds": ["kagamineRin"],
+    "vocalIds": ["kagaminerin"],
     "released": "2009-08-12",
     "summary": null,
     "links": {
@@ -2916,11 +2916,11 @@
     "publicationStatus": "published"
   },
   {
-    "id": "happySynthesizer",
+    "id": "happysynthesizer",
     "title": "ハッピーシンセサイザ",
     "titleKana": "はっぴーしんせさいざ",
-    "producerIds": ["easyPop"],
-    "vocalIds": ["gumi", "megurineLuka"],
+    "producerIds": ["easypop"],
+    "vocalIds": ["gumi", "megurineluka"],
     "released": null,
     "summary": null,
     "links": {
@@ -2947,7 +2947,7 @@
     "title": "スイートマジック",
     "titleKana": "すいーとまじっく",
     "producerIds": ["junky"],
-    "vocalIds": ["kagamineRin"],
+    "vocalIds": ["kagaminerin"],
     "released": null,
     "summary": null,
     "links": {
@@ -2974,7 +2974,7 @@
     "title": "トゥインクル",
     "titleKana": "とぅいんくる",
     "producerIds": ["junky"],
-    "vocalIds": ["kagamineRin"],
+    "vocalIds": ["kagaminerin"],
     "released": null,
     "summary": null,
     "links": {
@@ -3000,8 +3000,8 @@
     "id": "rimokon",
     "title": "リモコン",
     "titleKana": "りもこん",
-    "producerIds": ["jesusP"],
-    "vocalIds": ["kagamineRin", "kagamineLen"],
+    "producerIds": ["jesusp"],
+    "vocalIds": ["kagaminerin", "kagaminelen"],
     "released": "2011-02-16",
     "summary": "鏡音リン・レンの掛け合いが電子音に乗って弾むダンス曲",
     "links": {
@@ -3028,7 +3028,7 @@
     "title": "いろは唄",
     "titleKana": null,
     "producerIds": ["ginsaku"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3055,7 +3055,7 @@
     "title": "ワンダーランドと羊の歌",
     "titleKana": null,
     "producerIds": ["hachi"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3082,7 +3082,7 @@
     "title": "アイラ",
     "titleKana": "あいら",
     "producerIds": ["nbuna"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3135,8 +3135,8 @@
     "id": "haidoandosiku",
     "title": "ハイドアンド・シーク",
     "titleKana": "はいどあんど・しーく",
-    "producerIds": ["p19sSoundFactory"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["19ssoundfactory"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3163,7 +3163,7 @@
     "title": "グリグリメガネと月光蟲",
     "titleKana": null,
     "producerIds": ["furukawahompo"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3190,7 +3190,7 @@
     "title": "東京レトロ",
     "titleKana": null,
     "producerIds": ["scop"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3217,7 +3217,7 @@
     "title": "恋は戦争",
     "titleKana": null,
     "producerIds": ["ryo"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3271,7 +3271,7 @@
     "title": "ストリーミングハート",
     "titleKana": "すとりーみんぐはーと",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3298,7 +3298,7 @@
     "title": "愛迷エレジー",
     "titleKana": null,
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3325,7 +3325,7 @@
     "title": "ライアーダンス",
     "titleKana": "らいあーだんす",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3352,7 +3352,7 @@
     "title": "シザーハンズ",
     "titleKana": "しざーはんず",
     "producerIds": ["nem"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3433,7 +3433,7 @@
     "title": "ラグトレイン",
     "titleKana": "らぐとれいん",
     "producerIds": ["inabakumori"],
-    "vocalIds": ["kaaiYuki"],
+    "vocalIds": ["kaaiyuki"],
     "released": null,
     "summary": null,
     "links": {
@@ -3514,7 +3514,7 @@
     "title": "マジカルドクター",
     "titleKana": "まじかるどくたー",
     "producerIds": ["maretu"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3541,7 +3541,7 @@
     "title": "コインロッカーベイビー",
     "titleKana": "こいんろっかーべいびー",
     "producerIds": ["maretu"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3568,7 +3568,7 @@
     "title": "うみなおし",
     "titleKana": "うみなおし",
     "producerIds": ["maretu"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3595,7 +3595,7 @@
     "title": "アイデンティティ",
     "titleKana": "あいでんてぃてぃ",
     "producerIds": ["kanaria"],
-    "vocalIds": ["gumi", "hatsuneMiku"],
+    "vocalIds": ["gumi", "hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3649,7 +3649,7 @@
     "title": "アンドロイドガール",
     "titleKana": "あんどろいどがーる",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3676,7 +3676,7 @@
     "title": "シンデレラ",
     "titleKana": "しんでれら",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3703,7 +3703,7 @@
     "title": "スクランブル交際",
     "titleKana": null,
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3730,7 +3730,7 @@
     "title": "ヴァンパイア",
     "titleKana": "ゔぁんぱいあ",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2021-03-09",
     "summary": "初音ミクの明るい歌声と跳ねるビートが耳に残るポップス",
     "links": {
@@ -3757,7 +3757,7 @@
     "title": "ブレス・ユア・ブレス",
     "titleKana": "ぶれす・ゆあ・ぶれす",
     "producerIds": ["wadatakeaki"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3783,8 +3783,8 @@
     "id": "boukennosyogakiemasita",
     "title": "ぼうけんのしょがきえました！",
     "titleKana": "ぼうけんのしょがきえました！",
-    "producerIds": ["jesusP"],
-    "vocalIds": ["kagamineRin", "kagamineLen"],
+    "producerIds": ["jesusp"],
+    "vocalIds": ["kagaminerin", "kagaminelen"],
     "released": null,
     "summary": null,
     "links": {
@@ -3811,7 +3811,7 @@
     "title": "Bad∞End∞Night",
     "titleKana": null,
     "producerIds": ["hitoshizukuyama"],
-    "vocalIds": ["hatsuneMiku", "kagamineRin", "kagamineLen", "megurineLuka", "kaito", "meiko", "gumi", "kamuiGakupo"],
+    "vocalIds": ["hatsunemiku", "kagaminerin", "kagaminelen", "megurineluka", "kaito", "meiko", "gumi", "kamuigakupo"],
     "released": null,
     "summary": null,
     "links": {
@@ -3838,7 +3838,7 @@
     "title": "Crazy∞nighT",
     "titleKana": null,
     "producerIds": ["hitoshizukuyama"],
-    "vocalIds": ["hatsuneMiku", "kagamineRin", "kaito", "meiko", "gumi", "kamuiGakupo", "kagamineLen", "megurineLuka"],
+    "vocalIds": ["hatsunemiku", "kagaminerin", "kagaminelen", "megurineluka", "kaito", "meiko", "gumi", "kamuigakupo"],
     "released": null,
     "summary": null,
     "links": {
@@ -3864,8 +3864,8 @@
     "id": "acute",
     "title": "ACUTE",
     "titleKana": null,
-    "producerIds": ["kurousaP"],
-    "vocalIds": ["hatsuneMiku", "kaito", "megurineLuka"],
+    "producerIds": ["kurousap"],
+    "vocalIds": ["hatsunemiku", "kaito", "megurineluka"],
     "released": null,
     "summary": null,
     "links": {
@@ -3891,8 +3891,8 @@
     "id": "sinkaisityiandaguraundo",
     "title": "深海シティアンダーグラウンド",
     "titleKana": null,
-    "producerIds": ["tanakaB"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["tanakab"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3918,8 +3918,8 @@
     "id": "kiminoondo",
     "title": "君の体温",
     "titleKana": null,
-    "producerIds": ["kuwagataP"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["kuwagatap"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3945,8 +3945,8 @@
     "id": "rainstopsgoodbye",
     "title": "rain stops, good-bye",
     "titleKana": null,
-    "producerIds": ["nioP"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["niop"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3973,7 +3973,7 @@
     "title": "モノクロ∞ブルースカイ",
     "titleKana": null,
     "producerIds": ["noboru"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4000,7 +4000,7 @@
     "title": "Palette",
     "titleKana": null,
     "producerIds": ["yuyoyuppe"],
-    "vocalIds": ["megurineLuka"],
+    "vocalIds": ["megurineluka"],
     "released": null,
     "summary": null,
     "links": {
@@ -4026,8 +4026,8 @@
     "id": "blackjack",
     "title": "Blackjack",
     "titleKana": null,
-    "producerIds": ["yuchaP"],
-    "vocalIds": ["megurineLuka"],
+    "producerIds": ["yuchap"],
+    "vocalIds": ["megurineluka"],
     "released": null,
     "summary": null,
     "links": {
@@ -4053,7 +4053,7 @@
     "id": "happiendo",
     "title": "ハッピーエンド",
     "titleKana": "はっぴーえんど",
-    "producerIds": ["buzzG"],
+    "producerIds": ["buzzg"],
     "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
@@ -4080,7 +4080,7 @@
     "id": "siwa",
     "title": "しわ",
     "titleKana": "しわ",
-    "producerIds": ["buzzG"],
+    "producerIds": ["buzzg"],
     "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
@@ -4108,7 +4108,7 @@
     "title": "モノクロアクト",
     "titleKana": "ものくろあくと",
     "producerIds": ["doriko"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4162,7 +4162,7 @@
     "title": "月光食堂",
     "titleKana": null,
     "producerIds": ["furukawahompo"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4189,7 +4189,7 @@
     "title": "さよならメモリーズ",
     "titleKana": "さよならめもりーず",
     "producerIds": ["supercell"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4216,7 +4216,7 @@
     "title": "ODDS&ENDS",
     "titleKana": null,
     "producerIds": ["ryo"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4243,7 +4243,7 @@
     "title": "君の知らない物語",
     "titleKana": null,
     "producerIds": ["supercell"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4270,7 +4270,7 @@
     "title": "アンチビート",
     "titleKana": "あんちびーと",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4296,8 +4296,8 @@
     "id": "hibari",
     "title": "ヒバリ",
     "titleKana": "ひばり",
-    "producerIds": ["p40mP"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["40mp"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4351,7 +4351,7 @@
     "title": "再教育",
     "titleKana": null,
     "producerIds": ["neru"],
-    "vocalIds": ["kagamineRin", "kagamineLen"],
+    "vocalIds": ["kagaminerin", "kagaminelen"],
     "released": null,
     "summary": null,
     "links": {
@@ -4377,8 +4377,8 @@
     "id": "haropuranetto",
     "title": "ハロープラネット",
     "titleKana": "はろーぷらねっと",
-    "producerIds": ["sasakureUK"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["sasakureuk"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2009-05-24",
     "summary": null,
     "links": {
@@ -4404,8 +4404,8 @@
     "id": "wandarasuto",
     "title": "ワンダーラスト",
     "titleKana": "わんだーらすと",
-    "producerIds": ["sasakureUK"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["sasakureuk"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4431,8 +4431,8 @@
     "id": "seventhheaven",
     "title": "SeventH-HeaveN",
     "titleKana": null,
-    "producerIds": ["sasakureUK"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["sasakureuk"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4459,7 +4459,7 @@
     "title": "Last Night, Good Night",
     "titleKana": null,
     "producerIds": ["kz"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4486,7 +4486,7 @@
     "title": "Yellow",
     "titleKana": null,
     "producerIds": ["kz"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4513,7 +4513,7 @@
     "title": "DECORATOR",
     "titleKana": null,
     "producerIds": ["kz"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4540,7 +4540,7 @@
     "title": "Hand in Hand",
     "titleKana": null,
     "producerIds": ["kz"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4566,8 +4566,8 @@
     "id": "freelytomorrow",
     "title": "FREELY TOMORROW",
     "titleKana": null,
-    "producerIds": ["mitchieM"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["mitchiem"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4593,8 +4593,8 @@
     "id": "aidorusineitai",
     "title": "アイドル新鋭隊",
     "titleKana": null,
-    "producerIds": ["mitchieM"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["mitchiem"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4620,8 +4620,8 @@
     "id": "sukiyukihonkimazikku",
     "title": "好き！雪！本気マジック",
     "titleKana": null,
-    "producerIds": ["mitchieM"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["mitchiem"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4648,7 +4648,7 @@
     "title": "ポジティブ☆ダンスタイム",
     "titleKana": "ぽじてぃぶ☆だんすたいむ",
     "producerIds": [],
-    "vocalIds": ["kagamineRin", "otomachiUna"],
+    "vocalIds": ["kagaminerin", "otomachiuna"],
     "released": null,
     "summary": null,
     "links": {
@@ -4674,8 +4674,8 @@
     "id": "bokuranorettoittobi",
     "title": "ぼくらのレットイットビー",
     "titleKana": "ぼくらのれっといっとびー",
-    "producerIds": ["harryP"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["harryp"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4702,7 +4702,7 @@
     "title": "未来景イノセンス",
     "titleKana": null,
     "producerIds": ["koyori"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4729,7 +4729,7 @@
     "title": "カラフル×メロディ",
     "titleKana": null,
     "producerIds": ["doriko"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4755,8 +4755,8 @@
     "id": "hatunemikunosyousitu",
     "title": "初音ミクの消失",
     "titleKana": null,
-    "producerIds": ["cosMobousouP"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["cosMobousoup"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4782,8 +4782,8 @@
     "id": "hatunemikunogekisyou",
     "title": "初音ミクの激唱",
     "titleKana": null,
-    "producerIds": ["cosMobousouP"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["cosMobousoup"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4810,7 +4810,7 @@
     "title": "のだ",
     "titleKana": "のだ",
     "producerIds": ["daibakuhashin"],
-    "vocalIds": ["zundamon", "hatsuneMiku", "kasaneTeto"],
+    "vocalIds": ["zundamon", "hatsunemiku", "kasaneteto"],
     "released": "2023-11-06",
     "summary": "三つの歌声がめまぐるしく交代する、勢いのあるポップス",
     "links": {
@@ -4837,7 +4837,7 @@
     "title": "いますぐ輪廻",
     "titleKana": null,
     "producerIds": ["nakiso"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4863,8 +4863,8 @@
     "id": "starduster",
     "title": "Starduster",
     "titleKana": null,
-    "producerIds": ["jimmysamP"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["jimmysamp"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4891,7 +4891,7 @@
     "title": "ワールドエンド・アンブレラ",
     "titleKana": "わーるどえんど・あんぶれら",
     "producerIds": ["hachi"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4917,8 +4917,8 @@
     "id": "antikurorobenzen",
     "title": "アンチクロロベンゼン",
     "titleKana": "あんちくろろべんぜん",
-    "producerIds": ["owataP"],
-    "vocalIds": ["kagamineLen"],
+    "producerIds": ["owatap"],
+    "vocalIds": ["kagaminelen"],
     "released": null,
     "summary": null,
     "links": {
@@ -4971,8 +4971,8 @@
     "id": "parazikurorobenzen",
     "title": "パラジクロロベンゼン",
     "titleKana": "ぱらじくろろべんぜん",
-    "producerIds": ["owataP"],
-    "vocalIds": ["kagamineLen"],
+    "producerIds": ["owatap"],
+    "vocalIds": ["kagaminelen"],
     "released": null,
     "summary": null,
     "links": {
@@ -4999,7 +4999,7 @@
     "title": "ダブルラリアット",
     "titleKana": "だぶるらりあっと",
     "producerIds": ["agoaniki"],
-    "vocalIds": ["megurineLuka"],
+    "vocalIds": ["megurineluka"],
     "released": null,
     "summary": null,
     "links": {
@@ -5026,7 +5026,7 @@
     "title": "春嵐",
     "titleKana": "しゅんらん",
     "producerIds": ["john"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2019-12-07",
     "summary": "軽快なリズムと中毒性のあるメロディが特徴の楽曲",
     "links": {
@@ -5052,7 +5052,7 @@
     "id": "pianoforutesukyandaru",
     "title": "ピアノ×フォルテ×スキャンダル",
     "titleKana": null,
-    "producerIds": ["osteRproject"],
+    "producerIds": ["osterproject"],
     "vocalIds": ["meiko"],
     "released": null,
     "summary": null,
@@ -5079,7 +5079,7 @@
     "id": "warudoranpusyedo",
     "title": "ワールド・ランプシェード",
     "titleKana": "わーるど・らんぷしぇーど",
-    "producerIds": ["buzzG"],
+    "producerIds": ["buzzg"],
     "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
@@ -5107,7 +5107,7 @@
     "title": "ココロ",
     "titleKana": "こころ",
     "producerIds": ["toraboruta"],
-    "vocalIds": ["kagamineRin"],
+    "vocalIds": ["kagaminerin"],
     "released": null,
     "summary": null,
     "links": {
@@ -5133,8 +5133,8 @@
     "id": "sandoriyon",
     "title": "サンドリヨン",
     "titleKana": "さんどりよん",
-    "producerIds": ["signalP"],
-    "vocalIds": ["hatsuneMiku", "kaito"],
+    "producerIds": ["signalp"],
+    "vocalIds": ["hatsunemiku", "kaito"],
     "released": "2008-08-25",
     "summary": null,
     "links": {
@@ -5160,8 +5160,8 @@
     "id": "spica",
     "title": "SPiCa",
     "titleKana": null,
-    "producerIds": ["tokuP"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["tokup"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5188,7 +5188,7 @@
     "title": "トエト",
     "titleKana": "とえと",
     "producerIds": ["toraboruta"],
-    "vocalIds": ["megurineLuka"],
+    "vocalIds": ["megurineluka"],
     "released": null,
     "summary": null,
     "links": {
@@ -5214,8 +5214,8 @@
     "id": "eaasou",
     "title": "え？あぁ、そう。",
     "titleKana": "え？あぁ、そう。",
-    "producerIds": ["chouchouP"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["chouchoup"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2010-03-22",
     "summary": null,
     "links": {
@@ -5269,7 +5269,7 @@
     "title": "愛言葉II",
     "titleKana": null,
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5296,7 +5296,7 @@
     "title": "愛言葉III",
     "titleKana": "あいことばすりー",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2018-10-08",
     "summary": "初音ミクの軽やかな歌声に明るいメロディが重なるポップス",
     "links": {
@@ -5323,7 +5323,7 @@
     "title": "愛言葉IV",
     "titleKana": null,
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5350,7 +5350,7 @@
     "title": "愛言葉V",
     "titleKana": null,
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5377,7 +5377,7 @@
     "title": "ボカロコロシアム",
     "titleKana": "ぼかろころしあむ",
     "producerIds": ["divela"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5400,11 +5400,11 @@
     "publicationStatus": "published"
   },
   {
-    "id": "watashiYanderella",
+    "id": "watashiyanderella",
     "title": "ワタシヤンデレラ",
     "titleKana": "わたしやんでれら",
-    "producerIds": ["yamuNekoP"],
-    "vocalIds": ["hatsuneMiku", "kafu", "kasaneTeto"],
+    "producerIds": ["yamunekop"],
+    "vocalIds": ["hatsunemiku", "kafu", "kasaneteto"],
     "released": "2026-05-03",
     "summary": "三つの歌声で恋の強がりを描く、軽快なアイドルポップ",
     "links": {
@@ -5430,8 +5430,8 @@
     "id": "yararara",
     "title": "ヤラララ",
     "titleKana": "やららら",
-    "producerIds": ["anythingBecomeMoe"],
-    "vocalIds": ["kasaneTeto"],
+    "producerIds": ["anythingbecomemoe"],
+    "vocalIds": ["kasaneteto"],
     "released": "2026-05-25",
     "summary": "重音テトの歯切れのよい歌声が跳ねるエレクトロポップ",
     "links": {
@@ -5485,7 +5485,7 @@
     "title": "マシュマリー",
     "titleKana": "ましゅまりー",
     "producerIds": ["mimi"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2018-01-04",
     "summary": "流れるピアノに初音ミクの澄んだ声が重なるポップス",
     "links": {
@@ -5508,11 +5508,11 @@
     "publicationStatus": "published"
   },
   {
-    "id": "kuuNiNaru",
+    "id": "kuuniNaru",
     "title": "くうになる",
     "titleKana": "くうになる",
     "producerIds": ["mimi"],
-    "vocalIds": ["hatsuneMiku", "kafu"],
+    "vocalIds": ["hatsunemiku", "kafu"],
     "released": "2022-01-15",
     "summary": "軽快なピアノと二つの歌声が寄り添うポップス",
     "links": {
@@ -5535,7 +5535,7 @@
     "publicationStatus": "published"
   },
   {
-    "id": "imaWaIindayo",
+    "id": "imawaiindayo",
     "title": "今はいいんだよ。",
     "titleKana": "いまはいいんだよ",
     "producerIds": ["mimi"],
@@ -5562,7 +5562,7 @@
     "publicationStatus": "published"
   },
   {
-    "id": "muriNiWarawanakuteIiYo",
+    "id": "muriniwarawanakuteiiYo",
     "title": "無理に笑わなくて良いよ",
     "titleKana": "むりにわらわなくていいよ",
     "producerIds": ["mizunoatsu"],
@@ -5589,7 +5589,7 @@
     "publicationStatus": "published"
   },
   {
-    "id": "demoNe",
+    "id": "demone",
     "title": "でもね",
     "titleKana": "でもね",
     "producerIds": ["mizunoatsu"],
@@ -5616,7 +5616,7 @@
     "publicationStatus": "published"
   },
   {
-    "id": "shinjiruKotoGaKowai",
+    "id": "shinjirukotogakowai",
     "title": "信じることが怖い",
     "titleKana": "しんじることがこわい",
     "producerIds": ["mizunoatsu"],
@@ -5646,8 +5646,8 @@
     "id": "kontonbugi",
     "title": "混沌ブギ",
     "titleKana": "こんとんぶぎ",
-    "producerIds": ["jonYakitory"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["jonyakitory"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2023-08-30",
     "summary": "テンポの速い曲調と中毒性のあるメロディが特徴の楽曲",
     "links": {
@@ -5673,7 +5673,7 @@
     "id": "kokuhaku",
     "title": "告白",
     "titleKana": "こくはく",
-    "producerIds": ["naishonoPierce"],
+    "producerIds": ["naishonopierce"],
     "vocalIds": ["kafu"],
     "released": "2026-03-28",
     "summary": "切ないメロディと感情のこもった力強い歌声が特徴の楽曲",
