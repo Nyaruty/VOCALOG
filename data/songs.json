@@ -1458,10 +1458,10 @@
   {
     "id": "akunomesitukai",
     "title": "悪ノ召使",
-    "titleKana": null,
+    "titleKana": "あくのめしつかい",
     "producerIds": ["mothy"],
     "vocalIds": ["kagaminelen"],
-    "released": null,
+    "released": "2008-04-29",
     "summary": "切ないメロディと忠誠を描いた物語性のある歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1472,8 +1472,8 @@
       "lyrics": ""
     },
     "tags": ["鏡音レン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["切ない", "泣ける", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1484,10 +1484,10 @@
   {
     "id": "sennannodokusouka",
     "title": "千年の独奏歌",
-    "titleKana": null,
+    "titleKana": "せんねんのどくそうか",
     "producerIds": ["yanagi"],
     "vocalIds": ["kaito"],
-    "released": null,
+    "released": "2008-04-27",
     "summary": "壮大な民族調のメロディと温かみのある歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1498,8 +1498,8 @@
       "lyrics": ""
     },
     "tags": ["KAITO"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["エモい", "幻想的", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1513,7 +1513,7 @@
     "titleKana": "かんたれら",
     "producerIds": ["kurousap"],
     "vocalIds": ["kaito", "hatsunemiku"],
-    "released": null,
+    "released": "2008-02-18",
     "summary": "クラシカルな旋律と男女の掛け合いが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1524,8 +1524,8 @@
       "lyrics": ""
     },
     "tags": ["KAITO", "初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック", "和風"],
+    "recommendTags": ["かっこいい", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1536,10 +1536,10 @@
   {
     "id": "magnet",
     "title": "magnet",
-    "titleKana": null,
+    "titleKana": "まぐねっと",
     "producerIds": ["minato"],
     "vocalIds": ["hatsunemiku", "megurineluka"],
-    "released": null,
+    "released": "2009-05-01",
     "summary": "大人っぽいメロディと二人の歌声の重なりが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1550,8 +1550,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク", "巡音ルカ"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["かっこいい", "切ない", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1576,8 +1576,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック", "ピアノ"],
+    "recommendTags": ["かっこいい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1588,10 +1588,10 @@
   {
     "id": "1925",
     "title": "1925",
-    "titleKana": null,
+    "titleKana": "いちきゅうにご",
     "producerIds": ["tpocket"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2009-10-05",
     "summary": "レトロな曲調と軽快なリズムが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1602,8 +1602,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["明るい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1614,10 +1614,10 @@
   {
     "id": "fireflower",
     "title": "Fire◎Flower",
-    "titleKana": null,
+    "titleKana": "ふぁいあふらわー",
     "producerIds": ["halyosy"],
     "vocalIds": ["kagaminelen"],
-    "released": null,
+    "released": "2008-08-02",
     "summary": "爽やかなロックサウンドと夏の恋心を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1628,8 +1628,8 @@
       "lyrics": ""
     },
     "tags": ["鏡音レン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["明るい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1640,10 +1640,10 @@
   {
     "id": "sakuranohana",
     "title": "桜ノ雨",
-    "titleKana": null,
+    "titleKana": "さくらのあめ",
     "producerIds": ["halyosy"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2008-02-23",
     "summary": "穏やかなメロディと卒業をテーマにした歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1654,8 +1654,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1718,10 +1718,10 @@
   {
     "id": "mrspumpkinnokokkeinayume",
     "title": "Mrs.Pumpkinの滑稽な夢",
-    "titleKana": null,
+    "titleKana": "みせすぱんぷきんのこっけいなゆめ",
     "producerIds": ["hachi"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2009-10-12",
     "summary": "ハロウィンを思わせる怪しげなメロディと独特なリズムが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1732,8 +1732,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["幻想的", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1773,7 +1773,7 @@
     "titleKana": "りんね",
     "producerIds": ["hachi"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2010-07-21",
     "summary": "荒々しいギターサウンドと緊張感のある歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1784,8 +1784,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1799,7 +1799,7 @@
     "titleKana": "ぶりきのだんす",
     "producerIds": ["hinatadenko"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2013-03-10",
     "summary": "畳みかけるような歌声と疾走感のあるリズムが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1810,8 +1810,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1822,10 +1822,10 @@
   {
     "id": "toumaierezi",
     "title": "透明エレジー",
-    "titleKana": null,
+    "titleKana": "とうめいえれじー",
     "producerIds": ["nbuna"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2013-02-19",
     "summary": "疾走感のあるギターサウンドと切ない高音が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1836,8 +1836,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1848,10 +1848,10 @@
   {
     "id": "yoaketohotaru",
     "title": "夜明けと蛍",
-    "titleKana": null,
+    "titleKana": "よあけとほたる",
     "producerIds": ["nbuna"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2014-11-11",
     "summary": "静かなギターの音色と夏の終わりを感じさせるメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1862,8 +1862,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1877,7 +1877,7 @@
     "titleKana": "あいろに",
     "producerIds": ["scop"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2012-05-24",
     "summary": "優しいメロディと日常の悩みを描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1888,8 +1888,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1900,10 +1900,10 @@
   {
     "id": "kokoronasi",
     "title": "心做し",
-    "titleKana": null,
+    "titleKana": "こころなし",
     "producerIds": ["chouchoup"],
     "vocalIds": ["gumi"],
-    "released": null,
+    "released": "2014-01-05",
     "summary": "穏やかなピアノの音色と感情豊かな歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1914,8 +1914,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード", "ピアノ"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1926,10 +1926,10 @@
   {
     "id": "mousouzei",
     "title": "妄想税",
-    "titleKana": null,
+    "titleKana": "もうそうぜい",
     "producerIds": ["deco27"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2013-09-07",
     "summary": "軽快な電子音と皮肉の効いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1940,8 +1940,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["明るい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -1981,7 +1981,7 @@
     "titleKana": "りばーしぶる・きゃんぺーん",
     "producerIds": ["deco27"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2016-09-16",
     "summary": "力強い電子音と跳ねるようなリズムが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -1992,8 +1992,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック", "エレクトロポップ"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2007,7 +2007,7 @@
     "titleKana": "てれきゃすたーびーぼーい",
     "producerIds": ["threee"],
     "vocalIds": ["kagaminelen"],
-    "released": null,
+    "released": "2019-04-13",
     "summary": "勢いのあるギターサウンドとテンポの速い歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2018,8 +2018,8 @@
       "lyrics": ""
     },
     "tags": ["鏡音レン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2044,8 +2044,8 @@
       "lyrics": ""
     },
     "tags": ["鏡音レン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2059,7 +2059,7 @@
     "titleKana": "ぼっかでらべりた",
     "producerIds": ["hiiragikirai"],
     "vocalIds": ["flower"],
-    "released": null,
+    "released": "2020-04-26",
     "summary": "ダークな電子音と力強い歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2070,8 +2070,8 @@
       "lyrics": ""
     },
     "tags": ["flower"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["かっこいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2096,8 +2096,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["かわいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2108,10 +2108,10 @@
   {
     "id": "sippaisakusyouzyo",
     "title": "失敗作少女",
-    "titleKana": null,
+    "titleKana": "しっぱいさくしょうじょ",
     "producerIds": ["kairikibear"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2015-08-08",
     "summary": "力強いギターサウンドと自己への葛藤を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2122,8 +2122,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2134,10 +2134,10 @@
   {
     "id": "darekanosinzouninaretanara",
     "title": "だれかの心臓になれたなら",
-    "titleKana": null,
+    "titleKana": "だれかのしんぞうになれたなら",
     "producerIds": ["yurrycanon"],
     "vocalIds": ["gumi"],
-    "released": null,
+    "released": "2018-02-12",
     "summary": "疾走感のあるロックサウンドと切ないメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2148,8 +2148,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "泣ける", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2163,7 +2163,7 @@
     "titleKana": "ありふれたせかいせいふく",
     "producerIds": ["pinocchiop"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2012-06-18",
     "summary": "軽快な電子音と独特な世界観を持つ歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2174,8 +2174,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["幻想的", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2186,10 +2186,10 @@
   {
     "id": "kimimowaruihitodeyokatta",
     "title": "きみも悪い人でよかった",
-    "titleKana": null,
+    "titleKana": "きみもわるいひとでよかった",
     "producerIds": ["pinocchiop"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2016-08-26",
     "summary": "穏やかなメロディと日常の小さな幸せを描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2200,8 +2200,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2215,7 +2215,7 @@
     "titleKana": "かみさまねじまき",
     "producerIds": ["kemu"],
     "vocalIds": ["gumi"],
-    "released": null,
+    "released": "2012-08-02",
     "summary": "テンポの速いロックサウンドと畳みかける歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2226,8 +2226,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2251,9 +2251,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["GUMI", "鏡音リン"],
-    "genres": [],
-    "recommendTags": [],
+    "tags": ["鏡音リン", "GUMI"],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2264,7 +2264,7 @@
   {
     "id": "tikyuusaigonokokuhakuwo",
     "title": "地球最後の告白を",
-    "titleKana": null,
+    "titleKana": "ちきゅうさいごのこくはくを",
     "producerIds": ["kemu"],
     "vocalIds": ["gumi"],
     "released": "2012-06-26",
@@ -2278,8 +2278,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2293,7 +2293,7 @@
     "titleKana": "おつきみりさいたる",
     "producerIds": ["jin"],
     "vocalIds": ["ia"],
-    "released": null,
+    "released": "2013-07-02",
     "summary": "明るいメロディと前向きな気持ちを伝える歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2304,8 +2304,8 @@
       "lyrics": ""
     },
     "tags": ["IA"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["明るい", "かわいい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2316,10 +2316,10 @@
   {
     "id": "ayanonokouhukurinen",
     "title": "アヤノの幸福理論",
-    "titleKana": null,
+    "titleKana": "あやののこうふくりろん",
     "producerIds": ["jin"],
     "vocalIds": ["ia"],
-    "released": null,
+    "released": "2013-04-22",
     "summary": "穏やかなギターの音色と家族への思いを描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2330,8 +2330,8 @@
       "lyrics": ""
     },
     "tags": ["IA"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2345,7 +2345,7 @@
     "titleKana": "ろすたいむめもりー",
     "producerIds": ["jin"],
     "vocalIds": ["ia"],
-    "released": null,
+    "released": "2013-03-30",
     "summary": "力強いギターサウンドと切迫感のあるメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2356,8 +2356,8 @@
       "lyrics": ""
     },
     "tags": ["IA"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2371,7 +2371,7 @@
     "titleKana": "ちるどれんれこーど",
     "producerIds": ["jin"],
     "vocalIds": ["ia"],
-    "released": null,
+    "released": "2012-07-21",
     "summary": "疾走感のあるギターサウンドと力強い歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2382,8 +2382,8 @@
       "lyrics": ""
     },
     "tags": ["IA"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2397,7 +2397,7 @@
     "titleKana": "さまーたいむれこーど",
     "producerIds": ["jin"],
     "vocalIds": ["ia"],
-    "released": null,
+    "released": "2013-09-02",
     "summary": "爽やかなギターサウンドと夏の思い出を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2408,8 +2408,8 @@
       "lyrics": ""
     },
     "tags": ["IA"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["明るい", "エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2423,7 +2423,7 @@
     "titleKana": "えいりあんえいりあん",
     "producerIds": ["nayutalien"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2016-04-05",
     "summary": "軽快なギターサウンドと繰り返しの多いメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2434,8 +2434,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック", "エレクトロポップ"],
+    "recommendTags": ["かわいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2446,10 +2446,10 @@
   {
     "id": "wakuseirupu",
     "title": "惑星ループ",
-    "titleKana": null,
+    "titleKana": "わくせいるーぷ",
     "producerIds": ["nayutalien"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2016-10-26",
     "summary": "跳ねるようなリズムと親しみやすいメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2460,8 +2460,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["明るい", "かわいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2472,10 +2472,10 @@
   {
     "id": "taiyoukeidesuko",
     "title": "太陽系デスコ",
-    "titleKana": null,
+    "titleKana": "たいようけいですこ",
     "producerIds": ["nayutalien"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2017-01-20",
     "summary": "軽快なダンスリズムと掛け声を交えた歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2486,8 +2486,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["明るい", "かわいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2501,7 +2501,7 @@
     "titleKana": "びたーちょこでこれーしょん",
     "producerIds": ["syudou"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2019-01-04",
     "summary": "ダークな曲調と社会への皮肉を込めた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2512,8 +2512,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["かっこいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2527,7 +2527,7 @@
     "titleKana": "きゅーとなかのじょ",
     "producerIds": ["syudou"],
     "vocalIds": ["kafu"],
-    "released": null,
+    "released": "2021-02-20",
     "summary": "怪しげな電子音と独特なリズムが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2538,8 +2538,8 @@
       "lyrics": ""
     },
     "tags": ["可不"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["かっこいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2553,7 +2553,7 @@
     "titleKana": "ふらじーる",
     "producerIds": ["nuyuri"],
     "vocalIds": ["gumi"],
-    "released": null,
+    "released": "2016-09-10",
     "summary": "軽快なピアノの音色と切ないメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2564,8 +2564,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス", "ピアノ"],
+    "recommendTags": ["エモい", "切ない", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2576,10 +2576,10 @@
   {
     "id": "inotibakari",
     "title": "命ばっかり",
-    "titleKana": null,
+    "titleKana": "いのちばっかり",
     "producerIds": ["nuyuri"],
     "vocalIds": ["flower"],
-    "released": null,
+    "released": "2017-08-04",
     "summary": "落ち着いた曲調と切なく伸びやかなメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2590,8 +2590,8 @@
       "lyrics": ""
     },
     "tags": ["flower"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["エモい", "切ない"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-10",
@@ -2657,7 +2657,7 @@
     "titleKana": "あうとさいだー",
     "producerIds": ["eve"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2018-04-06",
     "summary": "疾走感のあるギターサウンドと力強いメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2668,8 +2668,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -2680,10 +2680,10 @@
   {
     "id": "yorumosugarakimiomohu",
     "title": "夜もすがら君想ふ",
-    "titleKana": null,
+    "titleKana": "よもすがらきみおもう",
     "producerIds": ["tokotoko"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2014-03-27",
     "summary": "爽やかなギターサウンドと前向きなメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2694,8 +2694,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["明るい", "エモい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -2706,10 +2706,10 @@
   {
     "id": "aimairetuzyoulover",
     "title": "曖昧劣情Lover",
-    "titleKana": null,
+    "titleKana": "あいまいれつじょうらばー",
     "producerIds": ["koyori"],
     "vocalIds": ["gumi"],
-    "released": null,
+    "released": "2014-08-14",
     "summary": "軽快なギターサウンドと切ない恋心を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2720,8 +2720,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -2732,10 +2732,10 @@
   {
     "id": "koizorayohou",
     "title": "恋空予報",
-    "titleKana": null,
+    "titleKana": "こいぞらよほう",
     "producerIds": ["koyori"],
     "vocalIds": ["gumi"],
-    "released": null,
+    "released": "2013-04-10",
     "summary": "明るく弾むメロディと恋する気持ちを描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2746,8 +2746,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["明るい", "かわいい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -2761,7 +2761,7 @@
     "titleKana": "さいのうさんぷらー",
     "producerIds": ["koyori"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2010-11-24",
     "summary": "独特なリズムと切なさを感じさせるメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2772,8 +2772,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["切ない", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -2784,7 +2784,7 @@
   {
     "id": "tengaku",
     "title": "天樂",
-    "titleKana": null,
+    "titleKana": "てんがく",
     "producerIds": ["yuuyu"],
     "vocalIds": ["kagaminerin"],
     "released": "2009-08-12",
@@ -2798,8 +2798,8 @@
       "lyrics": ""
     },
     "tags": ["鏡音リン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -2813,7 +2813,7 @@
     "titleKana": "はっぴーしんせさいざ",
     "producerIds": ["easypop"],
     "vocalIds": ["gumi", "megurineluka"],
-    "released": null,
+    "released": "2010-11-22",
     "summary": "明るい電子音と二人の歌声の掛け合いが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2823,35 +2823,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["巡音ルカ", "GUMI"],
-    "genres": [],
-    "recommendTags": [],
-    "isRepresentative": false,
-    "recommended": false,
-    "addedWeek": "2026-11",
-    "isNewWeeklyPick": false,
-    "recommendedAddedDate": false,
-    "publicationStatus": "published"
-  },
-  {
-    "id": "suitomazikku",
-    "title": "スイートマジック",
-    "titleKana": "すいーとまじっく",
-    "producerIds": ["junky"],
-    "vocalIds": ["kagaminerin"],
-    "released": null,
-    "summary": "軽快なピアノの音色と甘くかわいらしいメロディが特徴の楽曲",
-    "links": {
-      "youtube": "",
-      "niconico": "",
-      "spotify": "",
-      "appleMusic": "",
-      "youtubeMusic": "",
-      "lyrics": ""
-    },
-    "tags": ["鏡音リン"],
-    "genres": [],
-    "recommendTags": [],
+    "tags": ["GUMI", "巡音ルカ"],
+    "genres": ["エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["明るい", "かわいい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -2865,7 +2839,7 @@
     "titleKana": "とぅいんくる",
     "producerIds": ["junky"],
     "vocalIds": ["kagaminerin"],
-    "released": null,
+    "released": "2011-07-14",
     "summary": "弾むような電子音と恋心を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2876,8 +2850,8 @@
       "lyrics": ""
     },
     "tags": ["鏡音リン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["明るい", "かわいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -2914,10 +2888,10 @@
   {
     "id": "irohauta",
     "title": "いろは唄",
-    "titleKana": null,
+    "titleKana": "いろはうた",
     "producerIds": ["ginsaku"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2009-02-11",
     "summary": "和風の旋律と力強いギターサウンドが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2928,8 +2902,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック", "和風"],
+    "recommendTags": ["かっこいい", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -2940,10 +2914,10 @@
   {
     "id": "wandarandotohituzinouta",
     "title": "ワンダーランドと羊の歌",
-    "titleKana": null,
+    "titleKana": "わんだーらんどとひつじのうた",
     "producerIds": ["hachi"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2010-07-03",
     "summary": "幻想的な曲調と物語を感じさせる歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2954,8 +2928,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["エモい", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -2969,7 +2943,7 @@
     "titleKana": "あいら",
     "producerIds": ["nbuna"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2015-07-08",
     "summary": "爽やかなサウンドと疾走感のあるメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -2980,8 +2954,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["明るい", "エモい", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3006,8 +2980,8 @@
       "lyrics": ""
     },
     "tags": ["flower"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["切ない", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3021,7 +2995,7 @@
     "titleKana": "はいどあんどしーく",
     "producerIds": ["19ssoundfactory"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2014-11-04",
     "summary": "優しいメロディと自分自身への葛藤を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3032,8 +3006,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3044,10 +3018,10 @@
   {
     "id": "gurigurimeganetogekkoutyuu",
     "title": "グリグリメガネと月光蟲",
-    "titleKana": null,
+    "titleKana": "ぐりぐりめがねとげっこうちゅう",
     "producerIds": ["furukawahompo"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2010-05-02",
     "summary": "静かな曲調と幻想的な世界観が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3058,8 +3032,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["切ない", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3070,10 +3044,10 @@
   {
     "id": "toukyouretoro",
     "title": "東京レトロ",
-    "titleKana": null,
+    "titleKana": "とうきょうれとろ",
     "producerIds": ["scop"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2013-06-14",
     "summary": "軽快なリズムと恋心を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3084,8 +3058,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["明るい", "かわいい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3096,10 +3070,10 @@
   {
     "id": "koihasensou",
     "title": "恋は戦争",
-    "titleKana": null,
+    "titleKana": "こいはせんそう",
     "producerIds": ["ryo"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2008-02-22",
     "summary": "重厚なギターサウンドと力強い歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3110,8 +3084,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3125,7 +3099,7 @@
     "titleKana": "あでぃしょなるめもりー",
     "producerIds": ["jin"],
     "vocalIds": ["ia"],
-    "released": null,
+    "released": "2018-09-14",
     "summary": "疾走感のあるギターサウンドと切迫感のあるメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3136,8 +3110,8 @@
       "lyrics": ""
     },
     "tags": ["IA"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3151,7 +3125,7 @@
     "titleKana": "すとりーみんぐはーと",
     "producerIds": ["deco27"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2014-03-21",
     "summary": "激しいギターサウンドとテンポの速い歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3162,34 +3136,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
-    "isRepresentative": false,
-    "recommended": false,
-    "addedWeek": "2026-11",
-    "isNewWeeklyPick": false,
-    "recommendedAddedDate": false,
-    "publicationStatus": "published"
-  },
-  {
-    "id": "aimaierezi",
-    "title": "愛迷エレジー",
-    "titleKana": null,
-    "producerIds": ["deco27"],
-    "vocalIds": ["hatsunemiku"],
-    "released": null,
-    "summary": "力強いギターサウンドと切ないメロディが特徴の楽曲",
-    "links": {
-      "youtube": "",
-      "niconico": "",
-      "spotify": "",
-      "appleMusic": "",
-      "youtubeMusic": "",
-      "lyrics": ""
-    },
-    "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3203,7 +3151,7 @@
     "titleKana": "らいあーだんす",
     "producerIds": ["deco27"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2016-05-27",
     "summary": "軽快な電子音と繰り返しの多いメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3214,8 +3162,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3229,7 +3177,7 @@
     "titleKana": "しざーはんず",
     "producerIds": ["nem"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2009-11-24",
     "summary": "ジャズ風のピアノと大人っぽいメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3240,8 +3188,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ピアノ"],
+    "recommendTags": ["かっこいい"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3255,7 +3203,7 @@
     "titleKana": "ぶらっくあうと",
     "producerIds": ["azari"],
     "vocalIds": ["flower"],
-    "released": null,
+    "released": "2022-05-21",
     "summary": "ダークな電子音と重みのあるリズムが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3266,8 +3214,8 @@
       "lyrics": ""
     },
     "tags": ["flower"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["かっこいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3307,7 +3255,7 @@
     "titleKana": "らぐとれいん",
     "producerIds": ["inabakumori"],
     "vocalIds": ["kaaiyuki"],
-    "released": null,
+    "released": "2020-07-16",
     "summary": "淡々としたリズムと切なさのあるメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3318,8 +3266,8 @@
       "lyrics": ""
     },
     "tags": ["歌愛ユキ"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["エモい", "切ない", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3333,7 +3281,7 @@
     "titleKana": "とらふぃっくじゃむ",
     "producerIds": ["nirukajitsu"],
     "vocalIds": ["flower"],
-    "released": null,
+    "released": "2019-08-25",
     "summary": "独特なリズムと二人の歌声の掛け合いが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3344,8 +3292,8 @@
       "lyrics": ""
     },
     "tags": ["flower"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["かっこいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3359,7 +3307,7 @@
     "titleKana": "ぐれーとふぃるたー",
     "producerIds": ["ine"],
     "vocalIds": ["sekai", "flower"],
-    "released": null,
+    "released": "2022-04-23",
     "summary": "緊張感のあるサウンドと二人の歌声の重なりが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3370,8 +3318,8 @@
       "lyrics": ""
     },
     "tags": ["flower"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["かっこいい", "幻想的", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3385,7 +3333,7 @@
     "titleKana": "まじかるどくたー",
     "producerIds": ["maretu"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2019-11-25",
     "summary": "不規則な電子音と急激に変化する曲調が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3396,8 +3344,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "EDM"],
+    "recommendTags": ["中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3411,7 +3359,7 @@
     "titleKana": "こいんろっかーべいびー",
     "producerIds": ["maretu"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2013-02-02",
     "summary": "独特な電子音と不穏なメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3422,8 +3370,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["幻想的", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3437,7 +3385,7 @@
     "titleKana": "うみなおし",
     "producerIds": ["maretu"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2017-08-25",
     "summary": "独特なリズムと緊張感のある曲調が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3448,8 +3396,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["切ない", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3463,7 +3411,7 @@
     "titleKana": "あいでんてぃてぃ",
     "producerIds": ["kanaria"],
     "vocalIds": ["gumi", "hatsunemiku"],
-    "released": null,
+    "released": "2022-01-09",
     "summary": "軽快な電子音と二人の歌声の掛け合いが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3474,8 +3422,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI", "初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3489,7 +3437,7 @@
     "titleKana": "えんゔぃーべいびー",
     "producerIds": ["kanaria"],
     "vocalIds": ["gumi"],
-    "released": null,
+    "released": "2021-02-13",
     "summary": "ダークな電子音とキャッチーなメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3500,8 +3448,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["かっこいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3515,7 +3463,7 @@
     "titleKana": "あんどろいどがーる",
     "producerIds": ["deco27"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2019-05-03",
     "summary": "力強いギターサウンドと疾走感のあるメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3526,8 +3474,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3541,7 +3489,7 @@
     "titleKana": "しんでれら",
     "producerIds": ["deco27"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2021-08-06",
     "summary": "軽快な電子音と素直になれない恋心を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3552,8 +3500,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック", "エレクトロポップ"],
+    "recommendTags": ["かわいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3564,10 +3512,10 @@
   {
     "id": "sukuranburukousai",
     "title": "スクランブル交際",
-    "titleKana": null,
+    "titleKana": "すくらんぶるこうさい",
     "producerIds": ["deco27"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2019-03-22",
     "summary": "軽快なリズムと恋愛の葛藤を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3578,8 +3526,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック", "エレクトロポップ"],
+    "recommendTags": ["切ない", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3619,7 +3567,7 @@
     "titleKana": "ぶれす・ゆあ・ぶれす",
     "producerIds": ["wadatakeaki"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2019-05-31",
     "summary": "爽やかな電子音と明るく伸びやかなメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3630,8 +3578,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["明るい", "エモい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3645,7 +3593,7 @@
     "titleKana": "ぼうけんのしょがきえました！",
     "producerIds": ["jesusp"],
     "vocalIds": ["kagaminerin", "kagaminelen"],
-    "released": null,
+    "released": "2014-11-14",
     "summary": "ゲームを思わせる電子音とコミカルな掛け合いが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3656,8 +3604,8 @@
       "lyrics": ""
     },
     "tags": ["鏡音リン", "鏡音レン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["明るい", "かわいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3668,10 +3616,10 @@
   {
     "id": "badendnight",
     "title": "Bad∞End∞Night",
-    "titleKana": null,
+    "titleKana": "ばっどえんどないと",
     "producerIds": ["hitoshizukuyama"],
     "vocalIds": ["hatsunemiku", "kagaminerin", "kagaminelen", "megurineluka", "kaito", "meiko", "gumi", "kamuigakupo"],
-    "released": null,
+    "released": "2012-01-15",
     "summary": "クラシカルな曲調と複数の歌声による物語性が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3681,9 +3629,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "鏡音リン", "鏡音レン", "巡音ルカ", "KAITO", "MEIKO", "GUMI", "神威がくぽ"],
-    "genres": [],
-    "recommendTags": [],
+    "tags": ["KAITO", "鏡音リン", "鏡音レン", "神威がくぽ", "GUMI", "初音ミク", "MEIKO", "巡音ルカ"],
+    "genres": ["ポップス"],
+    "recommendTags": ["かっこいい", "幻想的", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3694,10 +3642,10 @@
   {
     "id": "crazynight",
     "title": "Crazy∞nighT",
-    "titleKana": null,
+    "titleKana": "くれいじーないと",
     "producerIds": ["hitoshizukuyama"],
     "vocalIds": ["hatsunemiku", "kagaminerin", "kagaminelen", "megurineluka", "kaito", "meiko", "gumi", "kamuigakupo"],
-    "released": null,
+    "released": "2012-07-18",
     "summary": "華やかで怪しげな旋律と複数の歌声の掛け合いが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3707,9 +3655,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "鏡音リン", "鏡音レン", "巡音ルカ", "KAITO", "MEIKO", "GUMI", "神威がくぽ"],
-    "genres": [],
-    "recommendTags": [],
+    "tags": ["KAITO", "鏡音リン", "鏡音レン", "神威がくぽ", "GUMI", "初音ミク", "MEIKO", "巡音ルカ"],
+    "genres": ["ポップス"],
+    "recommendTags": ["かっこいい", "幻想的", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3720,10 +3668,10 @@
   {
     "id": "acute",
     "title": "ACUTE",
-    "titleKana": null,
+    "titleKana": "あきゅーと",
     "producerIds": ["kurousap"],
     "vocalIds": ["hatsunemiku", "kaito", "megurineluka"],
-    "released": null,
+    "released": "2009-08-21",
     "summary": "切ないメロディと三人の歌声による掛け合いが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3733,9 +3681,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "巡音ルカ", "KAITO"],
-    "genres": [],
-    "recommendTags": [],
+    "tags": ["KAITO", "初音ミク", "巡音ルカ"],
+    "genres": ["ポップス"],
+    "recommendTags": ["エモい", "切ない"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3746,10 +3694,10 @@
   {
     "id": "sinkaisityiandaguraundo",
     "title": "深海シティアンダーグラウンド",
-    "titleKana": null,
+    "titleKana": "しんかいしてぃあんだーぐらうんど",
     "producerIds": ["tanakab"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2011-11-22",
     "summary": "疾走感のあるギターサウンドと独特な世界観が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3760,8 +3708,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3772,10 +3720,10 @@
   {
     "id": "kiminoondo",
     "title": "君の体温",
-    "titleKana": null,
+    "titleKana": "きみのたいおん",
     "producerIds": ["kuwagatap"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2009-12-25",
     "summary": "爽やかなギターサウンドと切ないメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3786,8 +3734,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3798,10 +3746,10 @@
   {
     "id": "rainstopsgoodbye",
     "title": "rain stops, good-bye",
-    "titleKana": null,
+    "titleKana": "れいんすとっぷすぐっばい",
     "producerIds": ["niop"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2008-04-23",
     "summary": "穏やかなピアノの音色と別れの切なさを描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3812,8 +3760,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード", "ピアノ"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3824,10 +3772,10 @@
   {
     "id": "monokuroburusukai",
     "title": "モノクロ∞ブルースカイ",
-    "titleKana": null,
+    "titleKana": "ものくろぶるーすかい",
     "producerIds": ["noboru"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2010-03-25",
     "summary": "疾走感のあるメロディと前向きな気持ちを描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3838,8 +3786,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["明るい", "エモい", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3850,10 +3798,10 @@
   {
     "id": "palette",
     "title": "Palette",
-    "titleKana": null,
+    "titleKana": "ぱれっと",
     "producerIds": ["yuyoyuppe"],
     "vocalIds": ["megurineluka"],
-    "released": null,
+    "released": "2009-04-23",
     "summary": "幻想的なサウンドと伸びやかな高音が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3864,8 +3812,8 @@
       "lyrics": ""
     },
     "tags": ["巡音ルカ"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["エモい", "切ない", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3876,10 +3824,10 @@
   {
     "id": "blackjack",
     "title": "Blackjack",
-    "titleKana": null,
+    "titleKana": "ぶらっくじゃっく",
     "producerIds": ["yuchap"],
     "vocalIds": ["megurineluka"],
-    "released": null,
+    "released": "2010-11-04",
     "summary": "ジャズ風の曲調と大人っぽい歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3890,34 +3838,8 @@
       "lyrics": ""
     },
     "tags": ["巡音ルカ"],
-    "genres": [],
-    "recommendTags": [],
-    "isRepresentative": false,
-    "recommended": false,
-    "addedWeek": "2026-11",
-    "isNewWeeklyPick": false,
-    "recommendedAddedDate": false,
-    "publicationStatus": "published"
-  },
-  {
-    "id": "happiendo",
-    "title": "ハッピーエンド",
-    "titleKana": "はっぴーえんど",
-    "producerIds": ["buzzg"],
-    "vocalIds": ["gumi"],
-    "released": null,
-    "summary": "切ないメロディと感情を込めた歌声が特徴の楽曲",
-    "links": {
-      "youtube": "",
-      "niconico": "",
-      "spotify": "",
-      "appleMusic": "",
-      "youtubeMusic": "",
-      "lyrics": ""
-    },
-    "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ピアノ"],
+    "recommendTags": ["かっこいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3931,7 +3853,7 @@
     "titleKana": "しわ",
     "producerIds": ["buzzg"],
     "vocalIds": ["gumi"],
-    "released": null,
+    "released": "2012-05-07",
     "summary": "温かみのあるロックサウンドと長い年月を共に過ごす愛を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3942,8 +3864,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3957,7 +3879,7 @@
     "titleKana": "ものくろあくと",
     "producerIds": ["doriko"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2008-08-04",
     "summary": "力強いギターサウンドと切ないメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3968,8 +3890,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -3980,10 +3902,10 @@
   {
     "id": "toumaiansa",
     "title": "透明アンサー",
-    "titleKana": null,
+    "titleKana": "とうめいあんさー",
     "producerIds": ["jin"],
     "vocalIds": ["ia"],
-    "released": null,
+    "released": "2012-02-05",
     "summary": "穏やかな曲調と物語性のある歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -3994,8 +3916,8 @@
       "lyrics": ""
     },
     "tags": ["IA"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4006,10 +3928,10 @@
   {
     "id": "gekkousyokudou",
     "title": "月光食堂",
-    "titleKana": null,
+    "titleKana": "げっこうしょくどう",
     "producerIds": ["furukawahompo"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2010-10-12",
     "summary": "静かで幻想的な曲調と優しい歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4020,34 +3942,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
-    "isRepresentative": false,
-    "recommended": false,
-    "addedWeek": "2026-11",
-    "isNewWeeklyPick": false,
-    "recommendedAddedDate": false,
-    "publicationStatus": "published"
-  },
-  {
-    "id": "sayonaramemorizu",
-    "title": "さよならメモリーズ",
-    "titleKana": "さよならめもりーず",
-    "producerIds": ["supercell"],
-    "vocalIds": ["hatsunemiku"],
-    "released": null,
-    "summary": "爽やかなバンドサウンドと卒業を前にした恋心を描いた歌詞が特徴の楽曲",
-    "links": {
-      "youtube": "",
-      "niconico": "",
-      "spotify": "",
-      "appleMusic": "",
-      "youtubeMusic": "",
-      "lyrics": ""
-    },
-    "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["切ない", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4058,10 +3954,10 @@
   {
     "id": "oddsends",
     "title": "ODDS&ENDS",
-    "titleKana": null,
+    "titleKana": "おっずあんどえんず",
     "producerIds": ["ryo"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2012-08-15",
     "summary": "力強いギターサウンドと創作への思いを描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4072,34 +3968,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
-    "isRepresentative": false,
-    "recommended": false,
-    "addedWeek": "2026-11",
-    "isNewWeeklyPick": false,
-    "recommendedAddedDate": false,
-    "publicationStatus": "published"
-  },
-  {
-    "id": "kiminosiranaimonogatari",
-    "title": "君の知らない物語",
-    "titleKana": null,
-    "producerIds": ["supercell"],
-    "vocalIds": ["hatsunemiku"],
-    "released": null,
-    "summary": "爽やかなバンドサウンドと星空を背景にした切ない恋心が特徴の楽曲",
-    "links": {
-      "youtube": "",
-      "niconico": "",
-      "spotify": "",
-      "appleMusic": "",
-      "youtubeMusic": "",
-      "lyrics": ""
-    },
-    "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "泣ける", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4113,7 +3983,7 @@
     "titleKana": "あんちびーと",
     "producerIds": ["deco27"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2014-04-28",
     "summary": "激しいギターサウンドと感情的なメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4124,34 +3994,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
-    "isRepresentative": false,
-    "recommended": false,
-    "addedWeek": "2026-11",
-    "isNewWeeklyPick": false,
-    "recommendedAddedDate": false,
-    "publicationStatus": "published"
-  },
-  {
-    "id": "hibari",
-    "title": "ヒバリ",
-    "titleKana": "ひばり",
-    "producerIds": ["40mp"],
-    "vocalIds": ["hatsunemiku"],
-    "released": null,
-    "summary": "伸びやかなメロディと情感のある歌声が特徴の楽曲",
-    "links": {
-      "youtube": "",
-      "niconico": "",
-      "spotify": "",
-      "appleMusic": "",
-      "youtubeMusic": "",
-      "lyrics": ""
-    },
-    "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4162,10 +4006,10 @@
   {
     "id": "sekaizyumyoutosaigonoitiniti",
     "title": "世界寿命と最後の一日",
-    "titleKana": null,
+    "titleKana": "せかいじゅみょうとさいごのいちにち",
     "producerIds": ["suzumu"],
     "vocalIds": ["gumi"],
-    "released": null,
+    "released": "2013-09-05",
     "summary": "疾走感のあるロックサウンドと切迫感のある歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4176,8 +4020,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4188,10 +4032,10 @@
   {
     "id": "saikyouiku",
     "title": "再教育",
-    "titleKana": null,
+    "titleKana": "さいきょういく",
     "producerIds": ["neru"],
     "vocalIds": ["kagaminerin", "kagaminelen"],
-    "released": null,
+    "released": "2012-09-02",
     "summary": "力強いギターサウンドと二人の歌声の掛け合いが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4202,8 +4046,8 @@
       "lyrics": ""
     },
     "tags": ["鏡音リン", "鏡音レン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4228,8 +4072,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["エモい", "切ない", "泣ける", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4243,7 +4087,7 @@
     "titleKana": "わんだーらすと",
     "producerIds": ["sasakureuk"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2009-02-01",
     "summary": "幻想的な電子音と切なさのあるメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4254,8 +4098,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["エモい", "切ない", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4266,10 +4110,10 @@
   {
     "id": "seventhheaven",
     "title": "SeventH-HeaveN",
-    "titleKana": null,
+    "titleKana": "せぶんすへぶん",
     "producerIds": ["sasakureuk"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2012-04-11",
     "summary": "疾走感のある電子音と伸びやかなメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4280,8 +4124,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "EDM"],
+    "recommendTags": ["かっこいい", "幻想的", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4292,10 +4136,10 @@
   {
     "id": "lastnightgoodnight",
     "title": "Last Night, Good Night",
-    "titleKana": null,
+    "titleKana": "らすとないとぐっどないと",
     "producerIds": ["kz"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2008-07-31",
     "summary": "幻想的な電子音とゆったりとした高音が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4306,8 +4150,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["エモい", "切ない", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4318,10 +4162,10 @@
   {
     "id": "yellow",
     "title": "Yellow",
-    "titleKana": null,
+    "titleKana": "いえろー",
     "producerIds": ["kz"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2010-07-02",
     "summary": "明るい電子音と爽やかなメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4332,8 +4176,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["明るい", "かわいい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4344,10 +4188,10 @@
   {
     "id": "decorator",
     "title": "DECORATOR",
-    "titleKana": null,
+    "titleKana": "でこれーたー",
     "producerIds": ["kz"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2014-02-20",
     "summary": "華やかな電子音と弾むようなリズムが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4358,8 +4202,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["明るい", "かわいい", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4370,10 +4214,10 @@
   {
     "id": "handinhand",
     "title": "Hand in Hand",
-    "titleKana": null,
+    "titleKana": "はんどいんはんど",
     "producerIds": ["kz"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2015-07-08",
     "summary": "爽やかな電子音と人とのつながりを描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4384,8 +4228,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["EDM", "ダンスミュージック"],
+    "recommendTags": ["明るい", "エモい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4396,10 +4240,10 @@
   {
     "id": "freelytomorrow",
     "title": "FREELY TOMORROW",
-    "titleKana": null,
+    "titleKana": "ふりーりーとぅもろー",
     "producerIds": ["mitchiem"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2011-07-31",
     "summary": "軽快なダンスリズムと滑らかな歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4410,8 +4254,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["明るい", "かわいい", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4422,10 +4266,10 @@
   {
     "id": "aidorusineitai",
     "title": "アイドル新鋭隊",
-    "titleKana": null,
+    "titleKana": "あいどるしんえいたい",
     "producerIds": ["mitchiem"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2020-09-09",
     "summary": "明るいメロディとアイドルらしい掛け声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4436,8 +4280,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["明るい", "かわいい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4448,10 +4292,10 @@
   {
     "id": "sukiyukihonkimazikku",
     "title": "好き！雪！本気マジック",
-    "titleKana": null,
+    "titleKana": "すきゆきほんきまじっく",
     "producerIds": ["mitchiem"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2014-02-01",
     "summary": "華やかなサウンドと冬を感じさせる明るいメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4462,8 +4306,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["明るい", "かわいい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4477,7 +4321,7 @@
     "titleKana": "ぽじてぃぶだんすたいむ",
     "producerIds": ["kinoshita"],
     "vocalIds": ["kagaminerin", "otomachiuna"],
-    "released": null,
+    "released": "2017-10-12",
     "summary": "弾むようなリズムと元気な歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4488,8 +4332,8 @@
       "lyrics": ""
     },
     "tags": ["音街ウナ", "鏡音リン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["明るい", "かわいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4503,7 +4347,7 @@
     "titleKana": "ぼくらのれっといっとびー",
     "producerIds": ["harryp"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2012-02-01",
     "summary": "切ないメロディと物語性のある歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4514,8 +4358,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4526,10 +4370,10 @@
   {
     "id": "miraikeiinosensu",
     "title": "未来景イノセンス",
-    "titleKana": null,
+    "titleKana": "みらいけいいのせんす",
     "producerIds": ["koyori"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2014-11-13",
     "summary": "爽やかなギターサウンドと切なさのあるメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4540,8 +4384,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4552,10 +4396,10 @@
   {
     "id": "karahurumerodyi",
     "title": "カラフル×メロディ",
-    "titleKana": null,
+    "titleKana": "からふるめろでぃ",
     "producerIds": ["doriko"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2010-07-02",
     "summary": "明るいメロディと二人のかわいらしい歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4566,8 +4410,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["明るい", "かわいい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4578,10 +4422,10 @@
   {
     "id": "hatunemikunosyousitu",
     "title": "初音ミクの消失",
-    "titleKana": null,
+    "titleKana": "はつねみくのしょうしつ",
     "producerIds": ["cosMobousoup"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2008-04-08",
     "summary": "テンポの速い電子音と高速の歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4592,8 +4436,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4604,10 +4448,10 @@
   {
     "id": "hatunemikunogekisyou",
     "title": "初音ミクの激唱",
-    "titleKana": null,
+    "titleKana": "はつねみくのげきしょう",
     "producerIds": ["cosMobousoup"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2010-07-09",
     "summary": "壮大な旋律と高速の歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4618,8 +4462,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "EDM"],
+    "recommendTags": ["かっこいい", "幻想的", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4656,10 +4500,10 @@
   {
     "id": "imasugurinne",
     "title": "いますぐ輪廻",
-    "titleKana": null,
+    "titleKana": "いますぐりんね",
     "producerIds": ["nakiso"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2025-08-01",
     "summary": "テンポの速い電子音と繰り返しの多いメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4670,8 +4514,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["かわいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4682,10 +4526,10 @@
   {
     "id": "starduster",
     "title": "Starduster",
-    "titleKana": null,
+    "titleKana": "すたーだすたー",
     "producerIds": ["jimmysamp"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2009-10-17",
     "summary": "幻想的なサウンドと切なく伸びやかな歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4696,8 +4540,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["エモい", "切ない", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4711,7 +4555,7 @@
     "titleKana": "わーるどえんど・あんぶれら",
     "producerIds": ["hachi"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2010-02-08",
     "summary": "独特な曲調と物語性のある歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4722,8 +4566,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["切ない", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4737,7 +4581,7 @@
     "titleKana": "あんちくろろべんぜん",
     "producerIds": ["owatap"],
     "vocalIds": ["kagaminelen"],
-    "released": null,
+    "released": "2010-09-19",
     "summary": "緊張感のある電子音と繰り返しの多い歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4748,8 +4592,8 @@
       "lyrics": ""
     },
     "tags": ["鏡音レン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4763,7 +4607,7 @@
     "titleKana": "ぷろぽーず",
     "producerIds": ["naishonopierce"],
     "vocalIds": ["kafu"],
-    "released": null,
+    "released": "2023-07-10",
     "summary": "切ないメロディと感情のこもった力強い歌声が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4774,8 +4618,8 @@
       "lyrics": ""
     },
     "tags": ["可不"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["バラード"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4789,7 +4633,7 @@
     "titleKana": "ぱらじくろろべんぜん",
     "producerIds": ["owatap"],
     "vocalIds": ["kagaminelen"],
-    "released": null,
+    "released": "2009-09-19",
     "summary": "独特な電子音と繰り返しの多いメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4800,8 +4644,8 @@
       "lyrics": ""
     },
     "tags": ["鏡音レン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["幻想的", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4815,7 +4659,7 @@
     "titleKana": "だぶるらりあっと",
     "producerIds": ["agoaniki"],
     "vocalIds": ["megurineluka"],
-    "released": null,
+    "released": "2009-02-05",
     "summary": "軽快な電子音と成長をテーマにした歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4826,8 +4670,8 @@
       "lyrics": ""
     },
     "tags": ["巡音ルカ"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["明るい", "エモい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4864,10 +4708,10 @@
   {
     "id": "pianoforutesukyandaru",
     "title": "ピアノ×フォルテ×スキャンダル",
-    "titleKana": null,
+    "titleKana": "ぴあのふぉるてすきゃんだる",
     "producerIds": ["osterproject"],
     "vocalIds": ["meiko"],
-    "released": null,
+    "released": "2008-12-19",
     "summary": "ジャズ風のピアノ演奏と大人っぽいメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4878,8 +4722,8 @@
       "lyrics": ""
     },
     "tags": ["MEIKO"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ピアノ"],
+    "recommendTags": ["かっこいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4893,7 +4737,7 @@
     "titleKana": "わーるど・らんぷしぇーど",
     "producerIds": ["buzzg"],
     "vocalIds": ["gumi"],
-    "released": null,
+    "released": "2013-08-08",
     "summary": "爽やかなギターサウンドと切なく伸びやかなメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4904,8 +4748,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["エモい", "切ない", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4919,7 +4763,7 @@
     "titleKana": "こころ",
     "producerIds": ["toraboruta"],
     "vocalIds": ["kagaminerin"],
-    "released": null,
+    "released": "2008-03-03",
     "summary": "切ないメロディと心をテーマにした物語性のある歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4930,8 +4774,8 @@
       "lyrics": ""
     },
     "tags": ["鏡音リン"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4955,9 +4799,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "KAITO"],
-    "genres": [],
-    "recommendTags": [],
+    "tags": ["KAITO", "初音ミク"],
+    "genres": ["ポップス"],
+    "recommendTags": ["かっこいい", "幻想的"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4968,10 +4812,10 @@
   {
     "id": "spica",
     "title": "SPiCa",
-    "titleKana": null,
+    "titleKana": "すぴか",
     "producerIds": ["tokup"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2009-07-27",
     "summary": "爽やかな電子音と星空を思わせるメロディが特徴の楽曲",
     "links": {
       "youtube": "",
@@ -4982,8 +4826,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ", "EDM"],
+    "recommendTags": ["明るい", "エモい", "幻想的", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -4997,7 +4841,7 @@
     "titleKana": "とえと",
     "producerIds": ["toraboruta"],
     "vocalIds": ["megurineluka"],
-    "released": null,
+    "released": "2009-02-17",
     "summary": "穏やかなメロディと内気な気持ちを描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -5008,8 +4852,8 @@
       "lyrics": ""
     },
     "tags": ["巡音ルカ"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["かわいい", "切ない", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -5034,8 +4878,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス", "ピアノ"],
+    "recommendTags": ["かっこいい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -5046,10 +4890,10 @@
   {
     "id": "kimiironisomaru",
     "title": "君色に染まる",
-    "titleKana": null,
+    "titleKana": "きみいろにそまる",
     "producerIds": ["tokotoko"],
     "vocalIds": ["gumi"],
-    "released": null,
+    "released": "2015-11-06",
     "summary": "爽やかなギターサウンドと素直な恋心を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -5060,8 +4904,8 @@
       "lyrics": ""
     },
     "tags": ["GUMI"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ロック"],
+    "recommendTags": ["明るい", "かわいい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -5072,10 +4916,10 @@
   {
     "id": "aikotobaii",
     "title": "愛言葉II",
-    "titleKana": null,
+    "titleKana": "あいことばつー",
     "producerIds": ["deco27"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2013-10-08",
     "summary": "明るいメロディと感謝の気持ちを伝える歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -5086,8 +4930,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["明るい", "エモい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -5124,10 +4968,10 @@
   {
     "id": "aikotobaiv",
     "title": "愛言葉IV",
-    "titleKana": null,
+    "titleKana": "あいことばふぉー",
     "producerIds": ["deco27"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2022-05-27",
     "summary": "軽快な電子音と感謝や愛を伝える歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -5138,8 +4982,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["明るい", "エモい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -5150,10 +4994,10 @@
   {
     "id": "aikotobav",
     "title": "愛言葉V",
-    "titleKana": null,
+    "titleKana": "あいことばふぁいぶ",
     "producerIds": ["deco27"],
     "vocalIds": ["hatsunemiku"],
-    "released": null,
+    "released": "2026-02-14",
     "summary": "明るいメロディと感謝をテーマにした歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
@@ -5164,8 +5008,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["ポップス"],
+    "recommendTags": ["明るい", "エモい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -5190,8 +5034,8 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": [],
-    "recommendTags": [],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-11",
@@ -5450,7 +5294,7 @@
       "lyrics": ""
     },
     "tags": ["初音ミク", "VOCALOID"],
-    "genres": ["EDM", "エレクトロポップ"],
+    "genres": ["エレクトロポップ", "EDM"],
     "recommendTags": ["明るい", "かっこいい", "中毒性", "疾走感"],
     "isRepresentative": true,
     "recommended": true,
@@ -5477,7 +5321,7 @@
     },
     "tags": ["可不", "CeVIO AI"],
     "genres": ["ロック", "バラード"],
-    "recommendTags": ["エモい", "切ない", "泣ける", "かっこいい"],
+    "recommendTags": ["かっこいい", "エモい", "切ない", "泣ける"],
     "isRepresentative": true,
     "recommended": true,
     "addedWeek": "2027-01",
