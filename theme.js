@@ -38,29 +38,3 @@ document.addEventListener("DOMContentLoaded", () => {
     wrap.appendChild(sel);
   });
 });
-
-// Touch feedback for links and buttons, including dynamically rendered cards.
-(() => {
-  let target = null, pointer = null, timer;
-  const clear = () => {
-    clearTimeout(timer);
-    target?.classList.remove('vocalog-touch-outline');
-    target = null;
-    pointer = null;
-  };
-  document.addEventListener('pointerdown', e => {
-    if (e.pointerType !== 'touch' || !e.isPrimary) return;
-    clear();
-    target = e.target.closest?.('a[href], button:not(:disabled)');
-    if (!target) return;
-    pointer = e.pointerId;
-    target.classList.add('vocalog-touch-outline');
-  }, {passive:true});
-  document.addEventListener('pointerup', e => {
-    if (e.pointerId === pointer) timer = setTimeout(clear, 180);
-  }, {passive:true});
-  document.addEventListener('pointercancel', e => {
-    if (e.pointerId === pointer) clear();
-  }, {passive:true});
-  window.addEventListener('pagehide', clear);
-})();
