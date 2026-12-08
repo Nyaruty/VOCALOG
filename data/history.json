@@ -14,42 +14,42 @@
     "date": "2006-02-17"
   },
   {
-    "id": "hatsuneMiku",
+    "id": "hatsunemiku",
     "title": "初音ミク 発売",
     "summary": "2007年8月31日、クリプトン・フューチャー・メディアより「初音ミク」が発売。VOCALOID2エンジンを採用",
     "links": ["https://piapro.net"],
     "date": "2007-08-31"
   },
   {
-    "id": "meltNiconico",
+    "id": "meltniconico",
     "title": "ryo「メルト」ニコニコ公開",
     "summary": "2007年12月07日、ニコニコにて「メルト（feat. 初音ミク）」公開",
     "links": ["https://www.nicovideo.jp/watch/sm1715919"],
     "date": "2007-12-07"
   },
   {
-    "id": "kagamineRinKagamineLen",
+    "id": "kagaminerinkagaminelen",
     "title": "鏡音リン・レン 発売",
     "summary": "2007年12月27日、クリプトン・フューチャー・メディアより「鏡音リン・レン」が発売。VOCALOID2エンジンを採用",
     "links": ["https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt"],
     "date": "2007-12-27"
   },
   {
-    "id": "kasaneTeto",
+    "id": "kasaneteto",
     "title": "重音テト 公開",
     "summary": "2008年4月1日、エイプリルフール企画として「重音テト」が公開",
     "links": ["https://kasaneteto.jp"],
     "date": "2008-04-01"
   },
   {
-    "id": "kamuiGakupo",
+    "id": "kamuigakupo",
     "title": "神威がくぽ 発売",
     "summary": "2008年7月31日、インターネット株式会社より「神威がくぽ（Gackpoid）」が発売。VOCALOID2エンジンを採用",
     "links": ["https://www.ssw.co.jp/products/vocaloid4/gackpoid"],
     "date": "2008-07-31"
   },
   {
-    "id": "megurineLuka",
+    "id": "megurineluka",
     "title": "巡音ルカ 発売",
     "summary": "2009年1月30日、クリプトン・フューチャー・メディアより「巡音ルカ」が発売。VOCALOID2エンジンを採用",
     "links": ["https://ec.crypton.co.jp/pages/prod/virtualsinger/lukav4x"],
@@ -63,14 +63,14 @@
     "date": "2009-06-26"
   },
   {
-    "id": "kaaiYuki",
+    "id": "kaaiyuki",
     "title": "歌愛ユキ 発売",
     "summary": "2009年12月4日、AH-Softwareより「歌愛ユキ」が発売。VOCALOID2エンジンを採用",
     "links": ["https://www.ah-soft.com/vocaloid/yuki"],
     "date": "2009-12-04"
   },
   {
-    "id": "senbonzakuraNiconico",
+    "id": "senbonzakuraniconico",
     "title": "黒うさP「千本桜」ニコニコ公開",
     "summary": "2011年9月17日、ニコニコにて「千本桜（feat. 初音ミク）」公開",
     "links": ["https://www.nicovideo.jp/watch/sm15630734"],
@@ -84,7 +84,7 @@
     "date": "2012-01-27"
   },
   {
-    "id": "tellYourWorldYouTube",
+    "id": "tellyourworldyoutube",
     "title": "kz「Tell Your World」YouTube公開",
     "summary": "2012年3月12日、YouTubeにて「Tell Your World（feat. 初音ミク）」公開",
     "links": ["https://www.youtube.com/watch?v=PqJNc9KVIZE"],
@@ -98,28 +98,28 @@
     "date": "2014-05-09"
   },
   {
-    "id": "senbonzakuraYouTube",
+    "id": "senbonzakurayoutube",
     "title": "黒うさP「千本桜」YouTube公開",
     "summary": "2014年12月2日、YouTubeにて「千本桜（feat. 初音ミク）」公開",
     "links": ["https://www.youtube.com/watch?v=shs0rAiwsGQ"],
     "date": "2014-12-02"
   },
   {
-    "id": "otomachiUna",
+    "id": "otomachiuna",
     "title": "音街ウナ 発売",
     "summary": "2016年7月30日、株式会社インターネットより「音街ウナ」が発売。VOCALOID4エンジンを採用",
     "links": ["https://otomachiuna.jp"],
     "date": "2016-07-30"
   },
   {
-    "id": "hibanaYouTube",
+    "id": "hibanayoutube",
     "title": "DECO*27「ヒバナ」YouTube公開",
     "summary": "2017年8月4日、YouTubeにて「ヒバナ（feat. 初音ミク）」公開",
     "links": ["https://www.youtube.com/watch?v=hxSg2Ioz3LM"],
     "date": "2017-08-04"
   },
   {
-    "id": "hibanaNiconico",
+    "id": "hibananiconico",
     "title": "DECO*27「ヒバナ」ニコニコ公開",
     "summary": "2017年8月4日、ニコニコにて「ヒバナ（feat. 初音ミク）」公開",
     "links": ["https://www.nicovideo.jp/watch/sm31685272"],
@@ -133,14 +133,14 @@
     "date": "2021-07-07"
   },
   {
-    "id": "ikiruYouTube",
+    "id": "ikiruyoutube",
     "title": "水野あつ「生きる」YouTube公開",
     "summary": "2021年7月22日、YouTubeにて「生きる（feat. 可不）」公開",
     "links": ["https://www.youtube.com/watch?v=91R2hdV_-aQ"],
     "date": "2021-07-22"
   },
   {
-    "id": "ikiruNiconico",
+    "id": "ikiruniconico",
     "title": "水野あつ「生きる」ニコニコ公開",
     "summary": "2021年7月22日、ニコニコにて「生きる（feat. 可不）」公開",
     "links": ["https://www.nicovideo.jp/watch/sm39067316"],
@@ -161,14 +161,14 @@
     "date": "2022-05-20"
   },
   {
-    "id": "rokiYouTube",
+    "id": "rokiyoutube",
     "title": "みきとP「ロキ」YouTube公開",
     "summary": "2021年7月22日、YouTubeにて「ロキ（feat. 鏡音リン・鏡音レン）」公開",
     "links": ["https://www.youtube.com/watch?v=Xg-qfsKN2_E"],
     "date": "2018-02-27"
   },
   {
-    "id": "rokiNiconico",
+    "id": "rokiniconico",
     "title": "みきとP「ロキ」ニコニコ公開",
     "summary": "2021年7月22日、ニコニコにて「ロキ（feat. 鏡音リン・鏡音レン）」公開",
     "links": ["https://www.nicovideo.jp/watch/sm32798041"],
