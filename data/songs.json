@@ -5641,5 +5641,32 @@
     "recommendedAddedDate": false,
     "recommended": true,
     "publicationStatus": "published"
+  },
+  {
+    "id": "kontonbugi",
+    "title": "混沌ブギ",
+    "titleKana": "こんとんぶぎ",
+    "producerIds": ["jonYakitory"],
+    "vocalIds": ["hatsuneMiku"],
+    "released": "2023-08-30",
+    "summary": "テンポの速い曲調と中毒性のあるメロディが特徴の楽曲",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=_h4Rv2pthT8",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "lyrics": ""
+    },
+    "tags": ["初音ミク", "VOCALOID"],
+    "genres": ["ポップス", "ロック"],
+    "recommendTags": ["中毒性", "疾走感", "かっこいい", "初心者向け"],
+    "isRepresentative": true,
+    "isPopular": true,
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false,
+    "recommendedAddedDate": false,
+    "recommended": true,
+    "publicationStatus": "published"
   }
 ]
