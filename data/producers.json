@@ -1281,7 +1281,7 @@
   },
   {
     "id": "john",
-    "name": "じょん",
+    "name": "john",
     "nameKana": "じょん",
     "aliases": [],
     "debuted": "2018",
@@ -1485,6 +1485,22 @@
       "appleMusic": "https://music.apple.com/jp/artist/anythingbecomemoe/1724891298",
       "youtubeMusic": "https://music.youtube.com/@AnythingBecomeMoe",
       "x": ""
+    }
+  },
+  {
+    "id": "jonYakitory",
+    "name": "jon-YAKITORY",
+    "nameKana": "じょんやきとり",
+    "aliases": ["jon"],
+    "debuted": "2013",
+    "summary": "独特なリズムと中毒性のあるメロディが特徴のボカロP",
+    "links": {
+      "youtube": "https://www.youtube.com/@jon-yakitory1142",
+      "niconico": "https://www.nicovideo.jp/user/24776290",
+      "spotify": "https://open.spotify.com/intl-ja/artist/0XDvcwWavm2VcdiXwDKgvB",
+      "appleMusic": "https://music.apple.com/jp/artist/jon-yakitory/1501118886",
+      "youtubeMusic": "https://music.youtube.com/@jon-yakitory1142",
+      "x": "https://x.com/jon_408"
     }
   }
 ]
