@@ -4,8 +4,8 @@
   "type": "module",
   "scripts": {
     "validate": "node scripts/validate.mjs",
-    "test": "node scripts/test-site.mjs && node scripts/test-site.mjs --offline && node scripts/test-loading.mjs",
+    "test": "node scripts/test-site.mjs",
     "test:browser": "node scripts/browser-test.mjs",
-    "build": "node scripts/build-offline.mjs"
+    "build": "node scripts/build-sitemap.mjs"
   }
 }

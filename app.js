@@ -24,48 +24,21 @@ export function recommendationMonth(song) {
   return song.recommendedAddedDate === true ? song.addedWeek : song.recommendedAddedDate
 }
 
-let fallbackPromise
-
-function fallbackData() {
-  if (globalThis.vocalogFallbackData) return Promise.resolve(globalThis.vocalogFallbackData)
-  if (!fallbackPromise) {
-    fallbackPromise = new Promise((resolve, reject) => {
-      const script = document.createElement("script")
-      script.src = "./assets/catalog-data.js"
-      script.onload = () => resolve(globalThis.vocalogFallbackData)
-      script.onerror = () => reject(new Error("同梱データを読み込めません"))
-      document.head.append(script)
-    }).catch(error => {
-      fallbackPromise = undefined
-      throw error
-    })
-  }
-  return fallbackPromise
-}
-
 export async function loadJson(path) {
   const key = path.split("/").at(-1).replace(/\.json$/, "")
-  let data = globalThis.vocalogFallbackData?.[key]
-  if (data === undefined) {
-    try {
-      const response = await fetch(path, {cache: "no-cache", signal: AbortSignal.timeout(8000)})
-      if (!response.ok) throw new Error(path + " " + response.status)
-      data = await response.json()
-      const valid = key === "config"
-        ? Array.isArray(data?.genres) && Array.isArray(data?.recommendTags)
-        : Array.isArray(data) && data.every(row => typeof row?.id === "string"
-            && (row.aliases === undefined || Array.isArray(row.aliases)))
-          && (key !== "songs" || data.every(song => typeof song.title === "string" &&
-            [normalizeSong(song).producerIds, normalizeSong(song).vocalIds, song.genres, song.recommendTags, song.tags].every(Array.isArray)))
-          && (key !== "producers" || data.every(row => typeof row.name === "string"))
-          && (key !== "history" || data.every(row => typeof row.date === "string" && typeof row.title === "string"))
-          && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems) && vocal.voiceSystems.length > 0 && vocal.voiceSystems.every(name => typeof name === "string" && name.trim())))
-      if (!valid) throw new Error("データ形式が異なります")
-    } catch {
-      data = (await fallbackData())?.[key]
-    }
-  }
-  if (data === undefined) throw new Error(path + " のデータがありません")
+  const response = await fetch(path, {cache: "no-store", signal: AbortSignal.timeout(8000)})
+  if (!response.ok) throw new Error(path + " " + response.status)
+  const data = await response.json()
+  const valid = key === "config"
+    ? Array.isArray(data?.genres) && Array.isArray(data?.recommendTags)
+    : Array.isArray(data) && data.every(row => typeof row?.id === "string"
+        && (row.aliases === undefined || Array.isArray(row.aliases)))
+      && (key !== "songs" || data.every(song => typeof song.title === "string" &&
+        [normalizeSong(song).producerIds, normalizeSong(song).vocalIds, song.genres, song.recommendTags, song.tags].every(Array.isArray)))
+      && (key !== "producers" || data.every(row => typeof row.name === "string"))
+      && (key !== "history" || data.every(row => typeof row.date === "string" && typeof row.title === "string"))
+      && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems) && vocal.voiceSystems.length > 0 && vocal.voiceSystems.every(name => typeof name === "string" && name.trim())))
+  if (!valid) throw new Error("データ形式が異なります")
   if (key === "songs") return data.map(normalizeSong).filter(song => song.publicationStatus === "published")
   return data
 }

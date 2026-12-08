@@ -6,8 +6,6 @@ document.getElementById("header").innerHTML = headerHtml("vocals")
 const content = document.getElementById("content")
 const songsBox = document.getElementById("songs")
 const songsNote = document.getElementById("songsNote")
-const popularBox = document.getElementById("popularSongs")
-const popularNote = document.getElementById("popularNote")
 
 const isThisMonth = song => (song.isNewWeeklyPick && song.addedWeek === currentMonth())
   || (song.recommended && recommendationMonth(song) === currentMonth())
@@ -94,58 +92,6 @@ async function main(){
 
     renderRepSongs()
 
-    const popularSongs = allSongs.filter(s => s.isPopular === true)
-    const hasPopular = popularSongs.length > 0
-
-    if(popularNote){
-      popularNote.textContent = hasPopular
-        ? ""
-        : "人気曲未設定のため、最新曲を表示中"
-    }
-
-    const popItems = (hasPopular ? popularSongs : allSongs)
-      .slice()
-      .sort((a,b)=>{
-        const aw = isThisMonth(a) ? 1 : 0
-        const bw = isThisMonth(b) ? 1 : 0
-        if(aw !== bw) return bw - aw
-
-        return safe(b.released).localeCompare(safe(a.released)) || safe(a.title).localeCompare(safe(b.title),"ja")
-      })
-
-    if(popularBox){
-      let popExpanded = false
-
-      function renderPopularSongs(){
-        const visibleSongs = popExpanded ? popItems : popItems.slice(0, 2)
-
-        popularBox.innerHTML = visibleSongs.map(s=>`
-          <a class="card cardLink popularCard" href="./song.html?id=${encodeURIComponent(s.id)}">
-            <h3 class="title">
-              ${escapeHtml(s.title)}
-            </h3>
-            <p class="muted">${escapeHtml(names(related(s.producerIds,pMap)) || "不明")}</p>
-            ${s.released ? `<p class="muted dateLabel">公開：${escapeHtml(s.released)}</p>` : ""}
-            ${s.summary ? `<p class="muted">${escapeHtml(s.summary)}</p>` : ""}
-          </a>
-        `).join("") || `<p class="muted">まだ曲データがない</p>`
-
-        if(popItems.length > 2){
-          popularBox.insertAdjacentHTML("beforeend", `
-            <button class="moreButton" type="button">
-              ${popExpanded ? "閉じる" : "もっと見る"}
-            </button>
-          `)
-
-          popularBox.querySelector(".moreButton").onclick = ()=>{
-            popExpanded = !popExpanded
-            renderPopularSongs()
-          }
-        }
-      }
-
-      renderPopularSongs()
-    }
   }catch(err){
     content.innerHTML = `<p>読み込み失敗: ${escapeHtml(err.message)}</p>`
   }
