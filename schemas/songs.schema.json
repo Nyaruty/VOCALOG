@@ -226,9 +226,6 @@
           "notApplicable"
         ]
       },
-      "isPopular": {
-        "type": "boolean"
-      },
       "isRepresentative": {
         "type": "boolean"
       },
@@ -290,7 +287,6 @@
       "tags",
       "recommended",
       "publicationStatus",
-      "isPopular",
       "isRepresentative",
       "isNewWeeklyPick",
       "addedWeek"
