@@ -1666,7 +1666,7 @@
   {
     "id": "worldsenddancehall",
     "title": "ワールズエンド・ダンスホール",
-    "titleKana": "わーるずえんど・だんすほーる",
+    "titleKana": "わーるずえんどだんすほーる",
     "producerIds": ["wowaka"],
     "vocalIds": ["hatsunemiku", "megurineluka"],
     "released": "2010-05-18",
@@ -3018,7 +3018,7 @@
   {
     "id": "haidoandosiku",
     "title": "ハイドアンド・シーク",
-    "titleKana": "はいどあんど・しーく",
+    "titleKana": "はいどあんどしーく",
     "producerIds": ["19ssoundfactory"],
     "vocalIds": ["hatsunemiku"],
     "released": null,
@@ -3330,7 +3330,7 @@
   {
     "id": "torafikkuzyamu",
     "title": "トラフィック・ジャム",
-    "titleKana": "とらふぃっく・じゃむ",
+    "titleKana": "とらふぃっくじゃむ",
     "producerIds": ["nirukajitsu"],
     "vocalIds": ["flower"],
     "released": null,
@@ -5020,7 +5020,7 @@
   {
     "id": "eaasou",
     "title": "え？あぁ、そう。",
-    "titleKana": "え？あぁ、そう。",
+    "titleKana": "えあぁそう",
     "producerIds": ["chouchoup"],
     "vocalIds": ["hatsunemiku"],
     "released": "2010-03-22",
