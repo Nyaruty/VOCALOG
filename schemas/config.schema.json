@@ -2,10 +2,18 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
   "properties": {
+    "tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
     "genres": {
       "type": "array",
-      "minItems": 11,
-      "maxItems": 11,
+      "minItems": 10,
+      "maxItems": 10,
       "uniqueItems": true,
       "items": {
         "enum": [
@@ -15,11 +23,10 @@
           "エレクトロポップ",
           "EDM",
           "ダンスミュージック",
-          "和風",
-          "ピアノ",
-          "メタル",
           "ヒップホップ",
-          "恋愛"
+          "メタル",
+          "ピアノ",
+          "和風"
         ]
       }
     },
@@ -30,21 +37,22 @@
       "uniqueItems": true,
       "items": {
         "enum": [
+          "明るい",
+          "かわいい",
+          "かっこいい",
           "エモい",
           "切ない",
           "泣ける",
-          "明るい",
-          "かっこいい",
-          "かわいい",
+          "幻想的",
           "中毒性",
           "疾走感",
-          "幻想的",
           "初心者向け"
         ]
       }
     }
   },
   "required": [
+    "tags",
     "genres",
     "recommendTags"
   ]
