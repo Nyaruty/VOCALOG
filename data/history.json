@@ -3,14 +3,14 @@
     "id": "meiko",
     "title": "MEIKO 発売",
     "summary": "2004年11月5日、クリプトン・フューチャー・メディアより「MEIKO」が発売。初代VOCALOIDエンジンを採用",
-    "links": ["https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3"],
+    "links": "https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3",
     "date": "2004-11-05"
   },
   {
     "id": "kaito",
     "title": "KAITO 発売",
     "summary": "2006年2月17日、クリプトン・フューチャー・メディアより「KAITO」が発売。初代VOCALOIDエンジンを採用",
-    "links": ["https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov3"],
+    "links": "https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov3",
     "date": "2006-02-17"
   },
   {
@@ -171,7 +171,7 @@
     "id": "rokiNiconico",
     "title": "みきとP「ロキ」ニコニコ公開",
     "summary": "2021年7月22日、ニコニコにて「ロキ（feat. 鏡音リン・鏡音レン）」公開",
-    "links": ["https://www.nicovideo.jp/watch/sm39067316"],
+    "links": ["https://www.nicovideo.jp/watch/sm32798041"],
     "date": "2018-02-27"
   }
 ]
