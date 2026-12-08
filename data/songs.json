@@ -24,6 +24,7 @@
     "isNewWeeklyPick": false,
     "recommendedAddedDate": false,
     "recommended": true
+    "publicationStatus": "published",
   },
   {
     "id": "senbonzakura",
@@ -50,6 +51,7 @@
     "isNewWeeklyPick": false,
     "recommendedAddedDate": false,
     "recommended": false
+    "publicationStatus": "published",
   },
   {
     "id": "hibana",
@@ -76,12 +78,10 @@
     "isNewWeeklyPick": false,
     "recommendedAddedDate": false,
     "recommended": false
+    "publicationStatus": "published",
   },
   {
     "id": "tellYourWorld",
-    "legacyIds": [
-      "TellYourWorld"
-    ],
     "title": "Tell Your World",
     "titleKana": "てるゆあわーるど",
     "producerIds": [
