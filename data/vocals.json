@@ -141,7 +141,6 @@
   },
   {
     "id": "zundamon",
-    "legacyIds": ["Zundamon"],
     "name": "ずんだもん",
     "nameKana": "ずんだもん",
     "voiceSystems": ["UTAU","VOICEVOX", "NEUTRINO", "CeVIO AI", "VoiSona"],
