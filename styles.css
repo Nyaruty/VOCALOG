@@ -417,3 +417,16 @@ html {
     font-size:clamp(.625rem,3.65vw,.875rem);
   }
 }
+
+/* Touch feedback without delaying navigation. */
+@media (any-pointer:coarse){
+  a[href]:active, button:active{
+    outline:2px solid var(--accent);
+    outline-offset:2px;
+  }
+  .archiveItem:active, .cardLink:active{
+    border-color:var(--accent);
+    box-shadow:var(--shadow),0 0 0 1px var(--accent);
+    outline:none;
+  }
+}
