@@ -45,3 +45,13 @@ const canonical = JSON.parse(await read("data/songs.json"))
 assert.deepEqual(canonical,globalThis.vocalogFallbackData.songs)
 console.log("Passed HTTP 404 recovery, shared fallback load, file/HTTP bootstrap paths and data freshness.")
 
+
+const producers = JSON.parse(await read("data/producers.json"))
+protocol = "https:"
+const fresh = [{...producers[0], aliases:["test-alias"]}, ...producers.slice(1)]
+globalThis.fetch = async () => ({ok:true,json:async()=>fresh})
+assert.deepEqual(await loadJson("./data/producers.json"),fresh)
+globalThis.fetch = async () => ({ok:false,status:404})
+await assert.rejects(loadJson("./data/producers.json"), /404/)
+protocol = "file:"
+assert.deepEqual(await loadJson("./data/producers.json"),producers)
