@@ -30,8 +30,8 @@
     "id": "senbonzakura",
     "title": "千本桜",
     "titleKana": "せんぼんざくら",
-    "producerIds": ["kurousaP"],
-    "vocalIds": ["hatsuneMiku"],
+    "producerIds": ["kurousap"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2011-09-17",
     "summary": "和風の旋律が勢いよく駆け抜けるロック",
     "links": {
@@ -58,7 +58,7 @@
     "title": "ヒバナ",
     "titleKana": "ひばな",
     "producerIds": ["deco27"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2017-08-04",
     "summary": "鋭いギターと畳みかける歌声が疾走するロック",
     "links": {
@@ -81,11 +81,11 @@
     "publicationStatus": "published"
   },
   {
-    "id": "tellYourWorld",
+    "id": "tellyourworld",
     "title": "Tell Your World",
     "titleKana": "てるゆあわーるど",
     "producerIds": ["kz"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2012-01-18",
     "summary": "きらめく電子音と初音ミクの伸びやかな歌声が重なるエレクトロポップ",
     "links": {
@@ -112,7 +112,7 @@
     "title": "メルト",
     "titleKana": "めると",
     "producerIds": ["ryo"],
-    "vocalIds": ["hatsuneMiku"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2007-12-07",
     "summary": "初音ミクの明るい歌声に爽やかなバンドサウンドが重なるポップス",
     "links": {
@@ -138,8 +138,8 @@
     "id": "roki",
     "title": "ロキ",
     "titleKana": "ろき",
-    "producerIds": ["mikitoP"],
-    "vocalIds": ["kagamineRin"],
+    "producerIds": ["mikitop"],
+    "vocalIds": ["kagaminerin"],
     "released": "2018-02-27",
     "summary": "鏡音リンとみきとPの掛け合いが弾むギターロック",
     "links": {
