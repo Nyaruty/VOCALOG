@@ -159,5 +159,19 @@
     "summary": "2022年5月20日、音楽的同位体プロジェクトより「星界（SEKAI）」が発売。CeVIO AIエンジンを採用",
     "links": ["https://musical-isotope.kamitsubaki.jp/product/sekai"],
     "date": "2022-05-20"
+  },
+  {
+    "id": "rokiYouTube",
+    "title": "みきとP「ロキ」YouTube公開",
+    "summary": "2021年7月22日、YouTubeにて「ロキ（feat. 鏡音リン・鏡音レン）」公開",
+    "links": ["https://www.youtube.com/watch?v=91R2hdV_-aQ"],
+    "date": "2018-02-27"
+  },
+  {
+    "id": "rokiNiconico",
+    "title": "みきとP「ロキ」ニコニコ公開",
+    "summary": "2021年7月22日、ニコニコにて「ロキ（feat. 鏡音リン・鏡音レン）」公開",
+    "links": ["https://www.nicovideo.jp/watch/sm39067316"],
+    "date": "2018-02-27"
   }
 ]
