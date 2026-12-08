@@ -84,102 +84,63 @@
     "id": "tellYourWorld",
     "title": "Tell Your World",
     "titleKana": "てるゆあわーるど",
-    "producerIds": [
-      "kz"
-    ],
-    "vocalIds": [
-      "hatsuneMiku"
-    ],
+    "producerIds": ["kz"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2012-01-18",
     "summary": "きらめく電子音と初音ミクの伸びやかな歌声が重なるエレクトロポップ",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=PqJNc9KVIZE",
-      "niconico": null,
-      "lyrics": null,
+      "niconico": "",
+      "lyrics": "",
       "spotify": "https://open.spotify.com/intl-ja/track/6kBNaF6seD0JqFl4aBJ55e",
       "appleMusic": "https://music.apple.com/us/album/tell-your-world-feat-hatsune-miku-single/491291344",
       "youtubeMusic": "https://music.youtube.com/watch?v=4n94ukt15qg&si=u-HaZGsCwY3htpWK"
     },
-    "genres": [
-      "エレクトロポップ"
-    ],
-    "recommendTags": [
-      "明るい",
-      "初心者向け"
-    ],
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "エレクトロポップ"
-    ],
-    "aliases": [],
-    "recommended": true,
-    "duration": null,
-    "publicationStatus": "published",
-    "isRepresentative": true,
-    "isPopular": true,
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["明るい", "初心者向け"],
+    "tags": ["初音ミク", "VOCALOID", "エレクトロポップ"],
+    "isRepresentative": false,
+    "isPopular": false,
     "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
-    "videoCandidates": {
-      "youtube": "https://www.youtube.com/watch?v=PqJNc9KVIZE",
-      "niconico": null
+    "recommendedAddedDate": false,
+    "recommended": false
+    "publicationStatus": "published",
     }
   },
   {
     "id": "melt",
-    "legacyIds": [],
     "title": "メルト",
     "titleKana": "めると",
-    "producerIds": [
-      "ryo"
-    ],
-    "vocalIds": [
-      "hatsuneMiku"
-    ],
+    "producerIds": ["ryo"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2007-12-07",
     "summary": "初音ミクの明るい歌声に爽やかなバンドサウンドが重なるポップス",
     "links": {
-      "youtube": null,
+      "youtube": "",
       "niconico": "https://www.nicovideo.jp/watch/sm1715919",
-      "lyrics": null,
-      "spotify": null,
+      "lyrics": "",
+      "spotify": "",
       "appleMusic": "https://music.apple.com/jp/song/%E3%83%A1%E3%83%AB%E3%83%88-miku-expo-2014-in-indonesia-live/925583034",
-      "youtubeMusic": null
+      "youtubeMusic": ""
     },
-    "genres": [
-      "ポップス",
-      "恋愛"
-    ],
-    "recommendTags": [
-      "初心者向け",
-      "エモい",
-      "明るい"
-    ],
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "ポップス"
-    ],
-    "aliases": [],
-    "recommended": true,
-    "duration": 256,
-    "publicationStatus": "published",
-    "isRepresentative": true,
-    "isPopular": true,
+    "genres": ["ポップス", "恋愛"],
+    "recommendTags": ["初心者向け", "エモい", "明るい"],
+    "tags": ["初音ミク", "VOCALOID", "ポップス"],
+    "isRepresentative": false,
+    "isPopular": false,
     "addedWeek": "2026-12",
-    "isNewWeeklyPick": false
+    "isNewWeeklyPick": false,
+    "recommendedAddedDate": false,
+    "recommended": false
+    "publicationStatus": "published",
   },
   {
     "id": "roki",
-    "legacyIds": [],
     "title": "ロキ",
     "titleKana": "ろき",
-    "producerIds": [
-      "mikitoP"
-    ],
-    "vocalIds": [
-      "kagamineRin"
-    ],
+    "producerIds": ["mikitoP"],
+    "vocalIds": ["kagamineRin"],
     "released": "2018-02-27",
     "summary": "鏡音リンとみきとPの掛け合いが弾むギターロック",
     "links": {
@@ -190,40 +151,23 @@
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "かっこいい",
-      "中毒性"
-    ],
-    "tags": [
-      "鏡音リン",
-      "VOCALOID",
-      "ロック"
-    ],
-    "aliases": [
-      "ROKI"
-    ],
-    "recommended": true,
-    "duration": null,
-    "publicationStatus": "published",
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性"],
+    "tags": ["鏡音リン", "VOCALOID", "ロック"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-12",
-    "isNewWeeklyPick": false
+    "isNewWeeklyPick": false,
+    "recommendedAddedDate": false,
+    "recommended": false
+    "publicationStatus": "published",
   },
   {
     "id": "sunanowakusei",
-    "legacyIds": [],
     "title": "砂の惑星",
     "titleKana": "すなのわくせい",
-    "producerIds": [
-      "hachi"
-    ],
-    "vocalIds": [
-      "hatsuneMiku"
-    ],
+    "producerIds": ["hachi"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2017-07-21",
     "summary": "淡々としたビートに初音ミクの細かい言葉運びが重なるヒップホップ",
     "links": {
@@ -234,17 +178,9 @@
       "appleMusic": null,
       "youtubeMusic": null
     },
-    "genres": [
-      "ヒップホップ"
-    ],
-    "recommendTags": [
-      "かっこいい"
-    ],
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "ロック"
-    ],
+    "genres": ["ヒップホップ"],
+    "recommendTags": ["かっこいい"],
+    "tags": ["初音ミク", "VOCALOID", "ロック"],
     "aliases": [],
     "recommended": true,
     "duration": null,
