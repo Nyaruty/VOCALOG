@@ -307,24 +307,6 @@ select::-ms-expand{
   display:none;
 }
 
-.moreButton{
-  display:block;
-  grid-column:1 / -1;
-  justify-self:center;
-  margin:16px auto 0;
-  padding:8px 18px;
-  border:1px solid var(--border);
-  border-radius:10px;
-  background:var(--card);
-  color:var(--text);
-  cursor:pointer;
-  font-size:14px;
-}
-
-.moreButton:hover{
-  background:var(--bg);
-}
-
 html {
   overflow-y: scroll;
 }
@@ -408,10 +390,15 @@ html {
 }
 
 @media (hover:none) and (pointer:coarse){
-  .archiveItem:active,
-  .cardLink:active{
+  :where(a[href],button,input,select,textarea):is(:active,:focus){
+    outline:2px solid var(--accent);
+    outline-offset:2px;
+  }
+  .archiveItem:is(:active,:focus),
+  .cardLink:is(:active,:focus){
     border-color:var(--accent);
     box-shadow:var(--shadow),0 0 0 1px var(--accent);
+    outline:none;
   }
 }
 

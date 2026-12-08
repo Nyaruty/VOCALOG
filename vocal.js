@@ -60,37 +60,16 @@ async function main(){
         : "代表曲未設定のため、最新曲を表示中"
     }
 
-    let repExpanded = false
-
-    function renderRepSongs(){
-      const visibleSongs = repExpanded ? repItems : repItems.slice(0, 2)
-
-      songsBox.innerHTML = visibleSongs.map(s=>`
-        <a class="card cardLink repCard" href="./song.html?id=${encodeURIComponent(s.id)}">
-          <h3 class="title">
-            ${escapeHtml(s.title)}
-          </h3>
-          <p class="muted">${escapeHtml(names(related(s.producerIds,pMap)) || "不明")}</p>
-          ${s.released ? `<p class="muted dateLabel">公開：${escapeHtml(s.released)}</p>` : ""}
-          ${s.summary ? `<p class="muted">${escapeHtml(s.summary)}</p>` : ""}
-        </a>
-      `).join("") || `<p class="muted">まだ曲データがない</p>`
-
-      if(repItems.length > 2){
-        songsBox.insertAdjacentHTML("beforeend", `
-          <button class="moreButton" type="button">
-            ${repExpanded ? "閉じる" : "もっと見る"}
-          </button>
-        `)
-
-        songsBox.querySelector(".moreButton").onclick = ()=>{
-          repExpanded = !repExpanded
-          renderRepSongs()
-        }
-      }
-    }
-
-    renderRepSongs()
+    songsBox.innerHTML = repItems.map(s=>`
+      <a class="card cardLink repCard" href="./song.html?id=${encodeURIComponent(s.id)}">
+        <h3 class="title">
+          ${escapeHtml(s.title)}
+        </h3>
+        <p class="muted">${escapeHtml(names(related(s.producerIds,pMap)) || "不明")}</p>
+        ${s.released ? `<p class="muted dateLabel">公開：${escapeHtml(s.released)}</p>` : ""}
+        ${s.summary ? `<p class="muted">${escapeHtml(s.summary)}</p>` : ""}
+      </a>
+    `).join("") || `<p class="muted">まだ曲データがない</p>`
 
   }catch(err){
     content.innerHTML = `<p>読み込み失敗: ${escapeHtml(err.message)}</p>`
