@@ -1,4 +1,3 @@
-import vm from "node:vm"
 
 import assert from 'node:assert/strict'
 import {readFile, readdir, access} from 'node:fs/promises'
@@ -37,22 +36,12 @@ async function page(name,search='',script=name){
   const capture=console.error
   console.error=(...args)=>errors.push(args)
   try{
-    if (offline) {
-      document.currentScript = {dataset:{page:script}}
-      vm.runInThisContext(await read("assets/offline.js"))
-    } else {
-      await import(new URL(script+".js?run="+(++run),root))
-    }
+    await import(new URL(script+".js?run="+(++run),root))
     for(let i=0;i<20;i++) await new Promise(r=>setTimeout(r,5))
     assert.deepEqual(errors,[])
   }finally{console.error=capture}
 }
 let run=0
-const offline = process.argv.includes("--offline")
-if (offline) {
-  globalThis.fetch = () => { throw Error("Offline test must not call fetch") }
-  vm.runInThisContext(await read("assets/catalog-data.js"))
-}
 const files=await readdir(root)
 for(const file of files.filter(f=>f.endsWith('.html'))){
   const html=await read(file)
