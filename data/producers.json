@@ -1136,22 +1136,6 @@
     }
   },
   {
-    "id": "supercell",
-    "name": "supercell",
-    "nameKana": "すーぱーせる",
-    "aliases": ["ryo"],
-    "debuted": "2007",
-    "summary": "ryoを中心とした音楽ユニット",
-    "links": {
-      "youtube": "https://www.youtube.com/@spclryo2673",
-      "niconico": "https://www.nicovideo.jp/user/317063",
-      "spotify": "https://open.spotify.com/intl-ja/artist/4Mc3zbnQx4wRb0tYg7A8sG",
-      "appleMusic": "https://music.apple.com/jp/artist/supercell/631665100",
-      "youtubeMusic": "https://music.youtube.com/@spclryo2673",
-      "x": "https://x.com/ryo_spcl"
-    }
-  },
-  {
     "id": "suzumu",
     "name": "スズム",
     "nameKana": "すずむ",
