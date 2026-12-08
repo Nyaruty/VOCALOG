@@ -14,7 +14,7 @@
     }
   },
   {
-    "id": "otomachiUna",
+    "id": "otomachiuna",
     "name": "音街ウナ",
     "nameKana": "おとまちうな",
     "voiceSystems": ["VOCALOID4", "VOCALOID6 AI", "Synthesizer V AI"],
@@ -28,7 +28,7 @@
     }
   },
   {
-    "id": "kaaiYuki",
+    "id": "kaaiyuki",
     "name": "歌愛ユキ",
     "nameKana": "かあいゆき",
     "voiceSystems": ["VOCALOID2", "VOCALOID4"],
@@ -56,7 +56,7 @@
     }
   },
   {
-    "id": "kagamineRin",
+    "id": "kagaminerin",
     "name": "鏡音リン",
     "nameKana": "かがみねりん",
     "voiceSystems": ["VOCALOID2", "VOCALOID4", "NT"],
@@ -70,7 +70,7 @@
     }
   },
   {
-    "id": "kagamineLen",
+    "id": "kagaminelen",
     "name": "鏡音レン",
     "nameKana": "かがみねれん",
     "voiceSystems": ["VOCALOID2", "VOCALOID4", "NT"],
@@ -84,7 +84,7 @@
     }
   },
   {
-    "id": "kasaneTeto",
+    "id": "kasaneteto",
     "name": "重音テト",
     "nameKana": "かさねてと",
     "voiceSystems": ["UTAU", "Synthesizer V AI", "Synthesizer V 2 AI"],
@@ -112,7 +112,7 @@
     }
   },
   {
-    "id": "kamuiGakupo",
+    "id": "kamuigakupo",
     "name": "神威がくぽ",
     "nameKana": "かむいがくぽ",
     "voiceSystems": ["VOCALOID2", "VOCALOID3", "VOCALOID4"],
@@ -169,7 +169,7 @@
     }
   },
   {
-    "id": "hatsuneMiku",
+    "id": "hatsunemiku",
     "name": "初音ミク",
     "nameKana": "はつねみく",
     "voiceSystems": ["VOCALOID2", "VOCALOID3", "VOCALOID4", "NT", "VOCALOID6 AI"],
@@ -211,7 +211,7 @@
     }
   },
   {
-    "id": "megurineLuka",
+    "id": "megurineluka",
     "name": "巡音ルカ",
     "nameKana": "めぐりねるか",
     "voiceSystems": ["VOCALOID2", "VOCALOID4"],
