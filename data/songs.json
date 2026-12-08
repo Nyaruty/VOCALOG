@@ -4475,7 +4475,7 @@
     "id": "pozityibudansutaimu",
     "title": "ポジティブ☆ダンスタイム",
     "titleKana": "ぽじてぃぶ☆だんすたいむ",
-    "producerIds": [],
+    "producerIds": ["kinoshita"],
     "vocalIds": ["kagaminerin", "otomachiuna"],
     "released": null,
     "summary": null,
