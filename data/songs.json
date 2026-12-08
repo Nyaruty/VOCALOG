@@ -3,12 +3,8 @@
     "id": "ikiru",
     "title": "生きる",
     "titleKana": "いきる",
-    "producerIds": [
-      "mizunoatsu"
-    ],
-    "vocalIds": [
-      "kafu"
-    ],
+    "producerIds": ["mizunoatsu"],
+    "vocalIds": ["kafu"],
     "released": "2021-07-22",
     "summary": "優しいピアノの音色と可不の切ない歌声が印象的なバラード",
     "links": {
@@ -19,19 +15,9 @@
       "youtubeMusic": "https://music.youtube.com/watch?v=_3oqwklUSQ4&si=c-Rfy5zUQTpcc1mB",
       "lyrics": "https://linkco.re/2PCCmyPA?lang=ja"
     },
-    "tags": [
-      "可不",
-      "CeVIO AI"
-    ],
-    "genres": [
-      "バラード"
-    ],
-    "recommendTags": [
-      "初心者向け",
-      "エモい",
-      "切ない",
-      "泣ける"
-    ],
+    "tags": ["可不", "CeVIO AI"],
+    "genres": ["バラード"],
+    "recommendTags": ["初心者向け", "エモい", "切ない", "泣ける"],
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2026-10",
@@ -44,12 +30,8 @@
     "id": "senbonzakura",
     "title": "千本桜",
     "titleKana": "せんぼんざくら",
-    "producerIds": [
-      "kurousap"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["kurousap"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2011-09-17",
     "summary": "和風の旋律が勢いよく駆け抜けるロック",
     "links": {
@@ -60,21 +42,9 @@
       "youtubeMusic": "https://music.youtube.com/watch?v=nHGW_wUfqkQ&si=iJyhmV5dIkIiZWQM",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "和風",
-      "ロック"
-    ],
-    "genres": [
-      "和風",
-      "ロック"
-    ],
-    "recommendTags": [
-      "初心者向け",
-      "中毒性",
-      "疾走感"
-    ],
+    "tags": ["初音ミク", "VOCALOID", "和風", "ロック"],
+    "genres": ["和風", "ロック"],
+    "recommendTags": ["初心者向け", "中毒性", "疾走感"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -87,12 +57,8 @@
     "id": "hibana",
     "title": "ヒバナ",
     "titleKana": "ひばな",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2017-08-04",
     "summary": "鋭いギターと畳みかける歌声が疾走するロック",
     "links": {
@@ -103,18 +69,9 @@
       "youtubeMusic": "https://music.youtube.com/watch?v=hxSg2Ioz3LM&si=mRdkFApcqBUBmiUa",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "疾走感",
-      "かっこいい"
-    ],
+    "tags": ["初音ミク", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
+    "recommendTags": ["疾走感", "かっこいい"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -127,12 +84,8 @@
     "id": "tellyourworld",
     "title": "Tell Your World",
     "titleKana": "てるゆあわーるど",
-    "producerIds": [
-      "kz"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["kz"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2012-01-18",
     "summary": "きらめく電子音と初音ミクの伸びやかな歌声が重なるエレクトロポップ",
     "links": {
@@ -143,18 +96,9 @@
       "youtubeMusic": "https://music.youtube.com/watch?v=4n94ukt15qg&si=u-HaZGsCwY3htpWK",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "エレクトロポップ"
-    ],
-    "genres": [
-      "エレクトロポップ"
-    ],
-    "recommendTags": [
-      "明るい",
-      "初心者向け"
-    ],
+    "tags": ["初音ミク", "VOCALOID", "エレクトロポップ"],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["明るい", "初心者向け"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -167,12 +111,8 @@
     "id": "melt",
     "title": "メルト",
     "titleKana": "めると",
-    "producerIds": [
-      "ryo"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["ryo"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2007-12-07",
     "summary": "初音ミクの明るい歌声に爽やかなバンドサウンドが重なるポップス",
     "links": {
@@ -183,20 +123,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "ポップス"
-    ],
-    "genres": [
-      "ポップス",
-      "恋愛"
-    ],
-    "recommendTags": [
-      "初心者向け",
-      "エモい",
-      "明るい"
-    ],
+    "tags": ["初音ミク", "VOCALOID", "ポップス"],
+    "genres": ["ポップス", "恋愛"],
+    "recommendTags": ["初心者向け", "エモい", "明るい"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -209,12 +138,8 @@
     "id": "roki",
     "title": "ロキ",
     "titleKana": "ろき",
-    "producerIds": [
-      "mikitop"
-    ],
-    "vocalIds": [
-      "kagaminerin"
-    ],
+    "producerIds": ["mikitop"],
+    "vocalIds": ["kagaminerin"],
     "released": "2018-02-27",
     "summary": "鏡音リンとみきとPの掛け合いが弾むギターロック",
     "links": {
@@ -225,18 +150,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "かっこいい",
-      "中毒性"
-    ],
+    "tags": ["鏡音リン", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
+    "recommendTags": ["かっこいい", "中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -249,12 +165,8 @@
     "id": "sunanowakusei",
     "title": "砂の惑星",
     "titleKana": "すなのわくせい",
-    "producerIds": [
-      "hachi"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["hachi"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2017-07-21",
     "summary": "淡々としたビートに初音ミクの細かい言葉運びが重なるヒップホップ",
     "links": {
@@ -265,17 +177,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ヒップホップ"
-    ],
-    "recommendTags": [
-      "かっこいい"
-    ],
+    "tags": ["初音ミク", "VOCALOID", "ロック"],
+    "genres": ["ヒップホップ"],
+    "recommendTags": ["かっこいい"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -288,12 +192,8 @@
     "id": "donuthole",
     "title": "ドーナツホール",
     "titleKana": "どーなつほーる",
-    "producerIds": [
-      "hachi"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["hachi"],
+    "vocalIds": ["gumi"],
     "released": "2013-10-28",
     "summary": "切れ味のあるギターとGUMIの歌声が一気に駆け抜けるロック",
     "links": {
@@ -304,18 +204,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "疾走感",
-      "中毒性"
-    ],
+    "tags": ["GUMI", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
+    "recommendTags": ["疾走感", "中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -328,13 +219,8 @@
     "id": "matryoshka",
     "title": "マトリョシカ",
     "titleKana": "まとりょしか",
-    "producerIds": [
-      "hachi"
-    ],
-    "vocalIds": [
-      "hatsunemiku",
-      "gumi"
-    ],
+    "producerIds": ["hachi"],
+    "vocalIds": ["hatsunemiku", "gumi"],
     "released": "2010-08-19",
     "summary": "初音ミクとGUMIの掛け合いが跳ねる、せわしないロック",
     "links": {
@@ -345,19 +231,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "GUMI",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "中毒性",
-      "疾走感"
-    ],
+    "tags": ["初音ミク", "GUMI", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
+    "recommendTags": ["中毒性", "疾走感"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -370,13 +246,8 @@
     "id": "noushousakuretsugirl",
     "title": "脳漿炸裂ガール",
     "titleKana": "のうしょうさくれつがーる",
-    "producerIds": [
-      "rerulili"
-    ],
-    "vocalIds": [
-      "hatsunemiku",
-      "gumi"
-    ],
+    "producerIds": ["rerulili"],
+    "vocalIds": ["hatsunemiku", "gumi"],
     "released": "2012-10-19",
     "summary": "ジャズピアノを交えたロックに二人の早口の掛け合いが重なります",
     "links": {
@@ -387,19 +258,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "GUMI",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "疾走感",
-      "中毒性"
-    ],
+    "tags": ["初音ミク", "GUMI", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
+    "recommendTags": ["疾走感", "中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -412,12 +273,8 @@
     "id": "amanojaku",
     "title": "天ノ弱",
     "titleKana": "あまのじゃく",
-    "producerIds": [
-      "p164"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["164"],
+    "vocalIds": ["gumi"],
     "released": "2011-05-28",
     "summary": "GUMIのまっすぐな歌声を力強いギターが押し出すロック",
     "links": {
@@ -428,18 +285,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "切ない",
-      "疾走感"
-    ],
+    "tags": ["GUMI", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
+    "recommendTags": ["切ない", "疾走感"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -452,12 +300,8 @@
     "id": "rokuchounentoichiyamonogatari",
     "title": "六兆年と一夜物語",
     "titleKana": "ろくちょうねんといちやものがたり",
-    "producerIds": [
-      "kemu"
-    ],
-    "vocalIds": [
-      "ia"
-    ],
+    "producerIds": ["kemu"],
+    "vocalIds": ["ia"],
     "released": "2012-04-11",
     "summary": "和風の旋律にIAの高音が重なり、勢いよく展開するロック",
     "links": {
@@ -468,19 +312,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "IA",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック",
-      "和風"
-    ],
-    "recommendTags": [
-      "疾走感",
-      "切ない"
-    ],
+    "tags": ["IA", "VOCALOID", "ロック"],
+    "genres": ["ロック", "和風"],
+    "recommendTags": ["疾走感", "切ない"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -493,12 +327,8 @@
     "id": "kageroudays",
     "title": "カゲロウデイズ",
     "titleKana": "かげろうでいず",
-    "producerIds": [
-      "jin"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["jin"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": "じんによるロック楽曲",
     "links": {
@@ -509,14 +339,8 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
+    "tags": ["初音ミク", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
     "recommendTags": [],
     "isRepresentative": false,
     "isPopular": false,
@@ -530,12 +354,8 @@
     "id": "asunoyozorashoukaihan",
     "title": "アスノヨゾラ哨戒班",
     "titleKana": "あすのよぞらしょうかいはん",
-    "producerIds": [
-      "orangestar"
-    ],
-    "vocalIds": [
-      "ia"
-    ],
+    "producerIds": ["orangestar"],
+    "vocalIds": ["ia"],
     "released": "2014-08-19",
     "summary": "IAの伸びる高音が細やかなビートに乗って駆け抜けるロック",
     "links": {
@@ -546,18 +366,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "IA",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "疾走感",
-      "エモい"
-    ],
+    "tags": ["IA", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
+    "recommendTags": ["疾走感", "エモい"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -570,12 +381,8 @@
     "id": "charles",
     "title": "シャルル",
     "titleKana": "しゃるる",
-    "producerIds": [
-      "balloon"
-    ],
-    "vocalIds": [
-      "flower"
-    ],
+    "producerIds": ["balloon"],
+    "vocalIds": ["flower"],
     "released": "2016-10-12",
     "summary": "バルーンによるロック楽曲",
     "links": {
@@ -586,14 +393,8 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "flower",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
+    "tags": ["flower", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
     "recommendTags": [],
     "isRepresentative": false,
     "isPopular": false,
@@ -607,12 +408,8 @@
     "id": "inochinikirawareteiru",
     "title": "命に嫌われている。",
     "titleKana": "いのちにきらわれている",
-    "producerIds": [
-      "kanzakiiori"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["kanzakiiori"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2017-08-06",
     "summary": "初音ミクの切実な歌声がバンドの響きとともに高まるロック",
     "links": {
@@ -623,18 +420,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "切ない",
-      "エモい"
-    ],
+    "tags": ["初音ミク", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
+    "recommendTags": ["切ない", "エモい"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -647,12 +435,8 @@
     "id": "king",
     "title": "KING",
     "titleKana": "きんぐ",
-    "producerIds": [
-      "kanaria"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["kanaria"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": "Kanariaによるロック楽曲",
     "links": {
@@ -663,14 +447,8 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
+    "tags": ["GUMI", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
     "recommendTags": [],
     "isRepresentative": false,
     "isPopular": false,
@@ -684,12 +462,8 @@
     "id": "egorock",
     "title": "エゴロック",
     "titleKana": "えごろっく",
-    "producerIds": [
-      "threee"
-    ],
-    "vocalIds": [
-      "kagaminelen"
-    ],
+    "producerIds": ["threee"],
+    "vocalIds": ["kagaminelen"],
     "released": null,
     "summary": "すりぃによるロック楽曲",
     "links": {
@@ -700,14 +474,8 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音レン",
-      "VOCALOID",
-      "ロック"
-    ],
-    "genres": [
-      "ロック"
-    ],
+    "tags": ["鏡音レン", "VOCALOID", "ロック"],
+    "genres": ["ロック"],
     "recommendTags": [],
     "isRepresentative": false,
     "isPopular": false,
@@ -721,12 +489,8 @@
     "id": "villain",
     "title": "ヴィラン",
     "titleKana": "ゔぃらん",
-    "producerIds": [
-      "teniwoha"
-    ],
-    "vocalIds": [
-      "flower"
-    ],
+    "producerIds": ["teniwoha"],
+    "vocalIds": ["flower"],
     "released": "2020-02-07",
     "summary": "flowerの張りのある歌声が跳ねる、不穏なポップス",
     "links": {
@@ -737,16 +501,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "flower"
-    ],
-    "genres": [
-      "ポップス"
-    ],
-    "recommendTags": [
-      "かっこいい",
-      "中毒性"
-    ],
+    "tags": ["flower"],
+    "genres": ["ポップス"],
+    "recommendTags": ["かっこいい", "中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -759,12 +516,8 @@
     "id": "venom",
     "title": "ベノム",
     "titleKana": "べのむ",
-    "producerIds": [
-      "kairikibear"
-    ],
-    "vocalIds": [
-      "flower"
-    ],
+    "producerIds": ["kairikibear"],
+    "vocalIds": ["flower"],
     "released": null,
     "summary": null,
     "links": {
@@ -775,9 +528,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "flower"
-    ],
+    "tags": ["flower"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -792,12 +543,8 @@
     "id": "gubbaisengen",
     "title": "グッバイ宣言",
     "titleKana": "ぐっばいせんげん",
-    "producerIds": [
-      "chinozo"
-    ],
-    "vocalIds": [
-      "flower"
-    ],
+    "producerIds": ["chinozo"],
+    "vocalIds": ["flower"],
     "released": "2020-04-13",
     "summary": "flowerの歯切れのよい歌声と軽快なギターが弾むロック",
     "links": {
@@ -808,15 +555,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "flower"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "中毒性"
-    ],
+    "tags": ["flower"],
+    "genres": ["ロック"],
+    "recommendTags": ["中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -829,12 +570,8 @@
     "id": "phony",
     "title": "フォニイ",
     "titleKana": "ふぉにい",
-    "producerIds": [
-      "tsumiki"
-    ],
-    "vocalIds": [
-      "kafu"
-    ],
+    "producerIds": ["tsumiki"],
+    "vocalIds": ["kafu"],
     "released": "2021-06-05",
     "summary": "跳ねる電子音と可不の細やかな歌い回しが交差するエレクトロポップ",
     "links": {
@@ -845,16 +582,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "可不"
-    ],
-    "genres": [
-      "エレクトロポップ"
-    ],
-    "recommendTags": [
-      "中毒性",
-      "かっこいい"
-    ],
+    "tags": ["可不"],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["中毒性", "かっこいい"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -867,12 +597,8 @@
     "id": "kamippoiNa",
     "title": "神っぽいな",
     "titleKana": "かみっぽいな",
-    "producerIds": [
-      "pinocchiop"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["pinocchiop"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2021-09-17",
     "summary": "細かく刻むビートに初音ミクの早口が乗るエレクトロポップ",
     "links": {
@@ -883,15 +609,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
-    "genres": [
-      "エレクトロポップ"
-    ],
-    "recommendTags": [
-      "中毒性"
-    ],
+    "tags": ["初音ミク"],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -904,12 +624,8 @@
     "id": "syouzyorei",
     "title": "少女レイ",
     "titleKana": "しょうじょれい",
-    "producerIds": [
-      "mikitop"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["mikitop"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2018-07-18",
     "summary": "涼しげなギターと初音ミクの澄んだ歌声が重なる切ないポップス",
     "links": {
@@ -920,15 +636,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
-    "genres": [
-      "ポップス"
-    ],
-    "recommendTags": [
-      "切ない"
-    ],
+    "tags": ["初音ミク"],
+    "genres": ["ポップス"],
+    "recommendTags": ["切ない"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -941,12 +651,8 @@
     "id": "yobanashideceive",
     "title": "夜咄ディセイブ",
     "titleKana": null,
-    "producerIds": [
-      "jin"
-    ],
-    "vocalIds": [
-      "ia"
-    ],
+    "producerIds": ["jin"],
+    "vocalIds": ["ia"],
     "released": null,
     "summary": null,
     "links": {
@@ -957,9 +663,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "IA"
-    ],
+    "tags": ["IA"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -974,12 +678,8 @@
     "id": "rosinyuukai",
     "title": "炉心融解",
     "titleKana": null,
-    "producerIds": [
-      "iroha"
-    ],
-    "vocalIds": [
-      "kagaminerin"
-    ],
+    "producerIds": ["iroha"],
+    "vocalIds": ["kagaminerin"],
     "released": null,
     "summary": null,
     "links": {
@@ -990,9 +690,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン"
-    ],
+    "tags": ["鏡音リン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1008,9 +706,7 @@
     "title": "右肩の蝶",
     "titleKana": null,
     "producerIds": [],
-    "vocalIds": [
-      "kagaminelen"
-    ],
+    "vocalIds": ["kagaminelen"],
     "released": "2009-05-03",
     "summary": null,
     "links": {
@@ -1021,9 +717,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音レン"
-    ],
+    "tags": ["鏡音レン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1038,12 +732,8 @@
     "id": "karakuripiero",
     "title": "からくりピエロ",
     "titleKana": "からくりぴえろ",
-    "producerIds": [
-      "p40mp"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["40mp"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2011-07-15",
     "summary": null,
     "links": {
@@ -1054,9 +744,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1071,12 +759,8 @@
     "id": "torinokosityi",
     "title": "トリノコシティ",
     "titleKana": "とりのこしてぃ",
-    "producerIds": [
-      "p40mp"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["40mp"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1087,9 +771,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1104,12 +786,8 @@
     "id": "renaisaiban",
     "title": "恋愛裁判",
     "titleKana": null,
-    "producerIds": [
-      "p40mp"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["40mp"],
+    "vocalIds": ["hatsunemiku"],
     "released": "2014-06-10",
     "summary": null,
     "links": {
@@ -1120,9 +798,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1137,12 +813,8 @@
     "id": "sinpakusuu0822",
     "title": "心拍数♯0822",
     "titleKana": null,
-    "producerIds": [
-      "chouchoup"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["chouchoup"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1153,9 +825,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1170,12 +840,8 @@
     "id": "justbefriends",
     "title": "Just Be Friends",
     "titleKana": null,
-    "producerIds": [
-      "dixieflatline"
-    ],
-    "vocalIds": [
-      "megurineluka"
-    ],
+    "producerIds": ["dixieflatline"],
+    "vocalIds": ["megurineluka"],
     "released": null,
     "summary": null,
     "links": {
@@ -1186,9 +852,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "巡音ルカ"
-    ],
+    "tags": ["巡音ルカ"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1203,12 +867,8 @@
     "id": "warudoizumain",
     "title": "ワールドイズマイン",
     "titleKana": "わーるどいずまいん",
-    "producerIds": [
-      "ryo"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["ryo"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1219,9 +879,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1236,12 +894,8 @@
     "id": "burakkurokkusyuta",
     "title": "ブラック★ロックシューター",
     "titleKana": null,
-    "producerIds": [
-      "ryo"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["ryo"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1252,9 +906,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1269,12 +921,8 @@
     "id": "sinkaisyouzyo",
     "title": "深海少女",
     "titleKana": null,
-    "producerIds": [
-      "yuuyu"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["yuuyu"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1285,9 +933,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1302,12 +948,8 @@
     "id": "calc",
     "title": "Calc.",
     "titleKana": null,
-    "producerIds": [
-      "jimmysamp"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["jimmysamp"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1318,9 +960,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1335,12 +975,8 @@
     "id": "glow",
     "title": "glow",
     "titleKana": null,
-    "producerIds": [
-      "keeno"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["keeno"],
+    "vocalIds": ["hatsunemiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1351,9 +987,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1368,12 +1002,8 @@
     "id": "harohawayu",
     "title": "ハロ／ハワユ",
     "titleKana": null,
-    "producerIds": [
-      "nanou"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["nanou"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1384,9 +1014,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1401,12 +1029,8 @@
     "id": "mozaikuroru",
     "title": "モザイクロール",
     "titleKana": "もざいくろーる",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -1417,9 +1041,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1434,12 +1056,8 @@
     "id": "mousoukansyoudaisyourenmei",
     "title": "妄想感傷代償連盟",
     "titleKana": "もうそうかんしょうだいしょうれんめい",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2016-11-18",
     "summary": "細かなリズムに初音ミクの切ないメロディが重なるポップス",
     "links": {
@@ -1450,15 +1068,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
-    "genres": [
-      "ポップス"
-    ],
-    "recommendTags": [
-      "切ない"
-    ],
+    "tags": ["初音ミク"],
+    "genres": ["ポップス"],
+    "recommendTags": ["切ない"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -1471,12 +1083,8 @@
     "id": "gosutoruru",
     "title": "ゴーストルール",
     "titleKana": "ごーすとるーる",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2016-01-08",
     "summary": "力強いギターに初音ミクの張りのある高音が乗るロック",
     "links": {
@@ -1487,16 +1095,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "疾走感",
-      "かっこいい"
-    ],
+    "tags": ["初音ミク"],
+    "genres": ["ロック"],
+    "recommendTags": ["疾走感", "かっこいい"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -1509,12 +1110,8 @@
     "id": "nisokuhokou",
     "title": "二息歩行",
     "titleKana": null,
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1525,9 +1122,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1542,12 +1137,8 @@
     "id": "aikotoba",
     "title": "愛言葉",
     "titleKana": null,
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1558,9 +1149,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1575,12 +1164,8 @@
     "id": "yowamusimonburan",
     "title": "弱虫モンブラン",
     "titleKana": null,
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -1591,9 +1176,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1608,12 +1191,8 @@
     "id": "anhappirihurein",
     "title": "アンハッピーリフレイン",
     "titleKana": "あんはっぴーりふれいん",
-    "producerIds": [
-      "wowaka"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["wowaka"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1624,9 +1203,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1641,12 +1218,8 @@
     "id": "uwaomoterabazu",
     "title": "裏表ラバーズ",
     "titleKana": null,
-    "producerIds": [
-      "wowaka"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["wowaka"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1657,9 +1230,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1674,12 +1245,8 @@
     "id": "roringaru",
     "title": "ローリンガール",
     "titleKana": "ろーりんがーる",
-    "producerIds": [
-      "wowaka"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["wowaka"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -1690,9 +1257,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1707,12 +1272,8 @@
     "id": "merankorikku",
     "title": "メランコリック",
     "titleKana": "めらんこりっく",
-    "producerIds": [
-      "junky"
-    ],
-    "vocalIds": [
-      "kagaminerin"
-    ],
+    "producerIds": ["junky"],
+    "vocalIds": ["kagamineRin"],
     "released": null,
     "summary": null,
     "links": {
@@ -1723,9 +1284,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン"
-    ],
+    "tags": ["鏡音リン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1740,12 +1299,8 @@
     "id": "iarufankurabu",
     "title": "いーあるふぁんくらぶ",
     "titleKana": "いーあるふぁんくらぶ",
-    "producerIds": [
-      "mikitop"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["mikitoP"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -1756,9 +1311,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1773,12 +1326,8 @@
     "id": "siryokusensa",
     "title": "シリョクケンサ",
     "titleKana": "しりょくけんさ",
-    "producerIds": [
-      "p40mp"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["p40mP"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -1789,9 +1338,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1806,12 +1353,8 @@
     "id": "hitorinboenvi",
     "title": "独りんぼエンヴィー",
     "titleKana": null,
-    "producerIds": [
-      "koyori"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["koyori"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2012-11-29",
     "summary": null,
     "links": {
@@ -1822,9 +1365,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1839,12 +1380,8 @@
     "id": "toukyoutedyibea",
     "title": "東京テディベア",
     "titleKana": null,
-    "producerIds": [
-      "neru"
-    ],
-    "vocalIds": [
-      "kagaminerin"
-    ],
+    "producerIds": ["neru"],
+    "vocalIds": ["kagamineRin"],
     "released": null,
     "summary": null,
     "links": {
@@ -1855,9 +1392,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン"
-    ],
+    "tags": ["鏡音リン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1872,12 +1407,8 @@
     "id": "rosutowannogoukoku",
     "title": "ロストワンの号哭",
     "titleKana": null,
-    "producerIds": [
-      "neru"
-    ],
-    "vocalIds": [
-      "kagaminerin"
-    ],
+    "producerIds": ["neru"],
+    "vocalIds": ["kagamineRin"],
     "released": "2013-03-04",
     "summary": null,
     "links": {
@@ -1888,9 +1419,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン"
-    ],
+    "tags": ["鏡音リン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1905,12 +1434,8 @@
     "id": "dappourokku",
     "title": "脱法ロック",
     "titleKana": null,
-    "producerIds": [
-      "neru"
-    ],
-    "vocalIds": [
-      "kagaminelen"
-    ],
+    "producerIds": ["neru"],
+    "vocalIds": ["kagamineLen"],
     "released": "2016-06-19",
     "summary": null,
     "links": {
@@ -1921,9 +1446,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音レン"
-    ],
+    "tags": ["鏡音レン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1938,12 +1461,8 @@
     "id": "inotinoyusutyityia",
     "title": "命のユースティティア",
     "titleKana": null,
-    "producerIds": [
-      "neru"
-    ],
-    "vocalIds": [
-      "kagaminelen"
-    ],
+    "producerIds": ["neru"],
+    "vocalIds": ["kagamineLen"],
     "released": null,
     "summary": null,
     "links": {
@@ -1954,9 +1473,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音レン"
-    ],
+    "tags": ["鏡音レン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -1971,12 +1488,8 @@
     "id": "akunomusume",
     "title": "悪ノ娘",
     "titleKana": null,
-    "producerIds": [
-      "mothy"
-    ],
-    "vocalIds": [
-      "kagaminerin"
-    ],
+    "producerIds": ["mothy"],
+    "vocalIds": ["kagamineRin"],
     "released": null,
     "summary": null,
     "links": {
@@ -1987,9 +1500,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン"
-    ],
+    "tags": ["鏡音リン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2004,12 +1515,8 @@
     "id": "akunomesitukai",
     "title": "悪ノ召使",
     "titleKana": null,
-    "producerIds": [
-      "mothy"
-    ],
-    "vocalIds": [
-      "kagaminelen"
-    ],
+    "producerIds": ["mothy"],
+    "vocalIds": ["kagamineLen"],
     "released": null,
     "summary": null,
     "links": {
@@ -2020,9 +1527,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音レン"
-    ],
+    "tags": ["鏡音レン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2037,12 +1542,8 @@
     "id": "sennannodokusouka",
     "title": "千年の独奏歌",
     "titleKana": null,
-    "producerIds": [
-      "yanagi"
-    ],
-    "vocalIds": [
-      "kaito"
-    ],
+    "producerIds": ["yanagi"],
+    "vocalIds": ["kaito"],
     "released": null,
     "summary": null,
     "links": {
@@ -2053,9 +1554,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "KAITO"
-    ],
+    "tags": ["KAITO"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2070,13 +1569,8 @@
     "id": "cantarella",
     "title": "カンタレラ",
     "titleKana": "かんたれら",
-    "producerIds": [
-      "kurousap"
-    ],
-    "vocalIds": [
-      "kaito",
-      "hatsunemiku"
-    ],
+    "producerIds": ["kurousaP"],
+    "vocalIds": ["kaito", "hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2087,10 +1581,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "KAITO",
-      "初音ミク"
-    ],
+    "tags": ["KAITO", "初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2105,13 +1596,8 @@
     "id": "magnet",
     "title": "magnet",
     "titleKana": null,
-    "producerIds": [
-      "minato"
-    ],
-    "vocalIds": [
-      "hatsunemiku",
-      "megurineluka"
-    ],
+    "producerIds": ["minato"],
+    "vocalIds": ["hatsuneMiku", "megurineLuka"],
     "released": null,
     "summary": null,
     "links": {
@@ -2122,10 +1608,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "巡音ルカ"
-    ],
+    "tags": ["初音ミク", "巡音ルカ"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2140,12 +1623,8 @@
     "id": "romiotosinderera",
     "title": "ロミオとシンデレラ",
     "titleKana": "ろみおとしんでれら",
-    "producerIds": [
-      "doriko"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["doriko"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2009-04-06",
     "summary": null,
     "links": {
@@ -2156,9 +1635,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2173,12 +1650,8 @@
     "id": "tPocket1925",
     "title": "1925",
     "titleKana": null,
-    "producerIds": [
-      "tpocket"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["tpocket"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2189,9 +1662,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2206,12 +1677,8 @@
     "id": "fireflower",
     "title": "Fire◎Flower",
     "titleKana": null,
-    "producerIds": [
-      "halyosy"
-    ],
-    "vocalIds": [
-      "kagaminelen"
-    ],
+    "producerIds": ["halyosy"],
+    "vocalIds": ["kagamineLen"],
     "released": null,
     "summary": null,
     "links": {
@@ -2222,9 +1689,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音レン"
-    ],
+    "tags": ["鏡音レン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2239,12 +1704,8 @@
     "id": "sakuranohana",
     "title": "桜ノ雨",
     "titleKana": null,
-    "producerIds": [
-      "halyosy"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["halyosy"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2255,9 +1716,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2272,13 +1731,8 @@
     "id": "worldsEndDancehall",
     "title": "ワールズエンド・ダンスホール",
     "titleKana": "わーるずえんど・だんすほーる",
-    "producerIds": [
-      "wowaka"
-    ],
-    "vocalIds": [
-      "hatsunemiku",
-      "megurineluka"
-    ],
+    "producerIds": ["wowaka"],
+    "vocalIds": ["hatsuneMiku", "megurineLuka"],
     "released": "2010-05-18",
     "summary": "速いビートの上で初音ミクと巡音ルカが畳みかけるダンスロック",
     "links": {
@@ -2289,18 +1743,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "巡音ルカ"
-    ],
-    "genres": [
-      "ロック",
-      "ダンスミュージック"
-    ],
-    "recommendTags": [
-      "疾走感",
-      "中毒性"
-    ],
+    "tags": ["初音ミク", "巡音ルカ"],
+    "genres": ["ロック", "ダンスミュージック"],
+    "recommendTags": ["疾走感", "中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -2313,12 +1758,8 @@
     "id": "pandaHero",
     "title": "パンダヒーロー",
     "titleKana": "ぱんだひーろー",
-    "producerIds": [
-      "hachi"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["hachi"],
+    "vocalIds": ["gumi"],
     "released": "2011-01-23",
     "summary": "勢いのあるギターとGUMIの歯切れのよい歌声が跳ねるロック",
     "links": {
@@ -2329,15 +1770,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "中毒性"
-    ],
+    "tags": ["GUMI"],
+    "genres": ["ロック"],
+    "recommendTags": ["中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -2350,12 +1785,8 @@
     "id": "mrspumpkinnokokkeinayume",
     "title": "Mrs.Pumpkinの滑稽な夢",
     "titleKana": null,
-    "producerIds": [
-      "hachi"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["hachi"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2366,9 +1797,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2383,12 +1812,8 @@
     "id": "musundehiraiterasetutomukuro",
     "title": "結ンデ開イテ羅刹ト骸",
     "titleKana": "むすんでひらいてらせつとむくろ",
-    "producerIds": [
-      "hachi"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["hachi"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2009-07-06",
     "summary": "わらべ歌のような旋律と不穏な伴奏が重なる和風ロック",
     "links": {
@@ -2399,16 +1824,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
-    "genres": [
-      "和風",
-      "ロック"
-    ],
-    "recommendTags": [
-      "幻想的"
-    ],
+    "tags": ["初音ミク"],
+    "genres": ["和風", "ロック"],
+    "recommendTags": ["幻想的"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -2421,12 +1839,8 @@
     "id": "rinne",
     "title": "リンネ",
     "titleKana": "りんね",
-    "producerIds": [
-      "hachi"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["hachi"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2437,9 +1851,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2454,12 +1866,8 @@
     "id": "burikiNoDance",
     "title": "ブリキノダンス",
     "titleKana": "ぶりきのだんす",
-    "producerIds": [
-      "hinatadenko"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["hinatadenko"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2470,9 +1878,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2487,12 +1893,8 @@
     "id": "toumaierezi",
     "title": "透明エレジー",
     "titleKana": null,
-    "producerIds": [
-      "nbuna"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["nbuna"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2503,9 +1905,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2520,12 +1920,8 @@
     "id": "yoaketohotaru",
     "title": "夜明けと蛍",
     "titleKana": null,
-    "producerIds": [
-      "nbuna"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["nbuna"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2536,9 +1932,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2553,12 +1947,8 @@
     "id": "aironi",
     "title": "アイロニ",
     "titleKana": "あいろに",
-    "producerIds": [
-      "scop"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["scop"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2569,9 +1959,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2586,12 +1974,8 @@
     "id": "kokoronasi",
     "title": "心做し",
     "titleKana": null,
-    "producerIds": [
-      "chouchoup"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["chouchouP"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -2602,9 +1986,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2619,12 +2001,8 @@
     "id": "mousouzei",
     "title": "妄想税",
     "titleKana": null,
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2635,9 +2013,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2652,12 +2028,8 @@
     "id": "otomekaibou",
     "title": "乙女解剖",
     "titleKana": "おとめかいぼう",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2019-01-18",
     "summary": "切れのよいギターと跳ねる歌のフレーズが絡むロック",
     "links": {
@@ -2668,15 +2040,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "中毒性"
-    ],
+    "tags": ["初音ミク"],
+    "genres": ["ロック"],
+    "recommendTags": ["中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-10",
@@ -2689,12 +2055,8 @@
     "id": "ribasiburukyanpen",
     "title": "リバーシブル・キャンペーン",
     "titleKana": "りばーしぶる・きゃんぺーん",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2705,9 +2067,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2722,12 +2082,8 @@
     "id": "terekyasutabiboi",
     "title": "テレキャスタービーボーイ",
     "titleKana": "てれきゃすたーびーぼーい",
-    "producerIds": [
-      "threee"
-    ],
-    "vocalIds": [
-      "kagaminelen"
-    ],
+    "producerIds": ["threee"],
+    "vocalIds": ["kagamineLen"],
     "released": null,
     "summary": null,
     "links": {
@@ -2738,9 +2094,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音レン"
-    ],
+    "tags": ["鏡音レン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2755,12 +2109,8 @@
     "id": "zyankinaitotaunokesutora",
     "title": "ジャンキーナイトタウンオーケストラ",
     "titleKana": "じゃんきーないとたうんおーけすとら",
-    "producerIds": [
-      "threee"
-    ],
-    "vocalIds": [
-      "kagaminelen"
-    ],
+    "producerIds": ["threee"],
+    "vocalIds": ["kagamineLen"],
     "released": "2019-12-20",
     "summary": null,
     "links": {
@@ -2771,9 +2121,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音レン"
-    ],
+    "tags": ["鏡音レン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2788,12 +2136,8 @@
     "id": "bokaderaberita",
     "title": "ボッカデラベリタ",
     "titleKana": "ぼっかでらべりた",
-    "producerIds": [
-      "hiiragikirai"
-    ],
-    "vocalIds": [
-      "flower"
-    ],
+    "producerIds": ["hiiragikirai"],
+    "vocalIds": ["flower"],
     "released": null,
     "summary": null,
     "links": {
@@ -2804,9 +2148,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "flower"
-    ],
+    "tags": ["flower"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2821,12 +2163,8 @@
     "id": "darindansu",
     "title": "ダーリンダンス",
     "titleKana": "だーりんだんす",
-    "producerIds": [
-      "kairikibear"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["kairikibear"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2020-08-30",
     "summary": null,
     "links": {
@@ -2837,9 +2175,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2854,12 +2190,8 @@
     "id": "sippaisakusyouzyo",
     "title": "失敗作少女",
     "titleKana": null,
-    "producerIds": [
-      "kairikibear"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["kairikibear"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2870,9 +2202,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2887,12 +2217,8 @@
     "id": "darekanosinzouninaretanara",
     "title": "だれかの心臓になれたなら",
     "titleKana": null,
-    "producerIds": [
-      "yurrycanon"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["yurrycanon"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -2903,9 +2229,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2920,12 +2244,8 @@
     "id": "arihuretasekaiseihuku",
     "title": "ありふれたせかいせいふく",
     "titleKana": "ありふれたせかいせいふく",
-    "producerIds": [
-      "pinocchiop"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["pinocchiop"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2936,9 +2256,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2953,12 +2271,8 @@
     "id": "kimimowaruihitodeyokatta",
     "title": "きみも悪い人でよかった",
     "titleKana": null,
-    "producerIds": [
-      "pinocchiop"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["pinocchiop"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -2969,9 +2283,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -2986,12 +2298,8 @@
     "id": "kamisamanezimaki",
     "title": "カミサマネジマキ",
     "titleKana": "かみさまねじまき",
-    "producerIds": [
-      "kemu"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["kemu"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -3002,9 +2310,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3019,13 +2325,8 @@
     "id": "inbiziburu",
     "title": "インビジブル",
     "titleKana": "いんびじぶる",
-    "producerIds": [
-      "kemu"
-    ],
-    "vocalIds": [
-      "gumi",
-      "kagaminerin"
-    ],
+    "producerIds": ["kemu"],
+    "vocalIds": ["gumi", "kagamineRin"],
     "released": "2011-12-20",
     "summary": null,
     "links": {
@@ -3036,10 +2337,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI",
-      "鏡音リン"
-    ],
+    "tags": ["GUMI", "鏡音リン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3054,12 +2352,8 @@
     "id": "tikyuusaigonokokuhakuwo",
     "title": "地球最後の告白を",
     "titleKana": null,
-    "producerIds": [
-      "kemu"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["kemu"],
+    "vocalIds": ["gumi"],
     "released": "2012-06-26",
     "summary": null,
     "links": {
@@ -3070,9 +2364,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3087,12 +2379,8 @@
     "id": "otukimirisaitaru",
     "title": "オツキミリサイタル",
     "titleKana": "おつきみりさいたる",
-    "producerIds": [
-      "jin"
-    ],
-    "vocalIds": [
-      "ia"
-    ],
+    "producerIds": ["jin"],
+    "vocalIds": ["ia"],
     "released": null,
     "summary": null,
     "links": {
@@ -3103,9 +2391,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "IA"
-    ],
+    "tags": ["IA"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3120,12 +2406,8 @@
     "id": "ayanonokouhukurinen",
     "title": "アヤノの幸福理論",
     "titleKana": null,
-    "producerIds": [
-      "jin"
-    ],
-    "vocalIds": [
-      "ia"
-    ],
+    "producerIds": ["jin"],
+    "vocalIds": ["ia"],
     "released": null,
     "summary": null,
     "links": {
@@ -3136,9 +2418,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "IA"
-    ],
+    "tags": ["IA"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3153,12 +2433,8 @@
     "id": "rosutaimumemori",
     "title": "ロスタイムメモリー",
     "titleKana": "ろすたいむめもりー",
-    "producerIds": [
-      "jin"
-    ],
-    "vocalIds": [
-      "ia"
-    ],
+    "producerIds": ["jin"],
+    "vocalIds": ["ia"],
     "released": null,
     "summary": null,
     "links": {
@@ -3169,9 +2445,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "IA"
-    ],
+    "tags": ["IA"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3186,12 +2460,8 @@
     "id": "tirudorenrekodo",
     "title": "チルドレンレコード",
     "titleKana": "ちるどれんれこーど",
-    "producerIds": [
-      "jin"
-    ],
-    "vocalIds": [
-      "ia"
-    ],
+    "producerIds": ["jin"],
+    "vocalIds": ["ia"],
     "released": null,
     "summary": null,
     "links": {
@@ -3202,9 +2472,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "IA"
-    ],
+    "tags": ["IA"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3219,12 +2487,8 @@
     "id": "samataimurekodo",
     "title": "サマータイムレコード",
     "titleKana": "さまーたいむれこーど",
-    "producerIds": [
-      "jin"
-    ],
-    "vocalIds": [
-      "ia"
-    ],
+    "producerIds": ["jin"],
+    "vocalIds": ["ia"],
     "released": null,
     "summary": null,
     "links": {
@@ -3235,9 +2499,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "IA"
-    ],
+    "tags": ["IA"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3252,12 +2514,8 @@
     "id": "eirianeirian",
     "title": "エイリアンエイリアン",
     "titleKana": "えいりあんえいりあん",
-    "producerIds": [
-      "nayutalien"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["nayutalien"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3268,9 +2526,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3285,12 +2541,8 @@
     "id": "wakuseirupu",
     "title": "惑星ループ",
     "titleKana": null,
-    "producerIds": [
-      "nayutalien"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["nayutalien"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3301,9 +2553,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3318,12 +2568,8 @@
     "id": "taiyoukeidesuko",
     "title": "太陽系デスコ",
     "titleKana": null,
-    "producerIds": [
-      "nayutalien"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["nayutalien"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3334,9 +2580,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3351,12 +2595,8 @@
     "id": "bitatyokodekoresyon",
     "title": "ビターチョコデコレーション",
     "titleKana": "びたーちょこでこれーしょん",
-    "producerIds": [
-      "syudou"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["syudou"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3367,9 +2607,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3384,12 +2622,8 @@
     "id": "kyutonakanozyo",
     "title": "キュートなカノジョ",
     "titleKana": "きゅーとなかのじょ",
-    "producerIds": [
-      "syudou"
-    ],
-    "vocalIds": [
-      "kafu"
-    ],
+    "producerIds": ["syudou"],
+    "vocalIds": ["kafu"],
     "released": null,
     "summary": null,
     "links": {
@@ -3400,9 +2634,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "可不"
-    ],
+    "tags": ["可不"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3417,12 +2649,8 @@
     "id": "huraziru",
     "title": "フラジール",
     "titleKana": "ふらじーる",
-    "producerIds": [
-      "nuyuri"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["nuyuri"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -3433,9 +2661,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3450,12 +2676,8 @@
     "id": "inotibakari",
     "title": "命ばっかり",
     "titleKana": null,
-    "producerIds": [
-      "nuyuri"
-    ],
-    "vocalIds": [
-      "flower"
-    ],
+    "producerIds": ["nuyuri"],
+    "vocalIds": ["flower"],
     "released": null,
     "summary": null,
     "links": {
@@ -3466,9 +2688,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "flower"
-    ],
+    "tags": ["flower"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3483,12 +2703,8 @@
     "id": "doramaturugi",
     "title": "ドラマツルギー",
     "titleKana": "どらまつるぎー",
-    "producerIds": [
-      "eve"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["eve"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2017-10-10",
     "summary": "細かく刻むギターと初音ミクの早口が絡むロック",
     "links": {
@@ -3499,16 +2715,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "疾走感",
-      "かっこいい"
-    ],
+    "tags": ["初音ミク"],
+    "genres": ["ロック"],
+    "recommendTags": ["疾走感", "かっこいい"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-11",
@@ -3521,12 +2730,8 @@
     "id": "nansensubungaku",
     "title": "ナンセンス文学",
     "titleKana": "なんせんすぶんがく",
-    "producerIds": [
-      "eve"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["eve"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2017-05-19",
     "summary": "跳ねるバンドのリズムと初音ミクの歯切れよい歌声が交差するロック",
     "links": {
@@ -3537,15 +2742,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
-    "genres": [
-      "ロック"
-    ],
-    "recommendTags": [
-      "中毒性"
-    ],
+    "tags": ["初音ミク"],
+    "genres": ["ロック"],
+    "recommendTags": ["中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-11",
@@ -3558,12 +2757,8 @@
     "id": "autosaida",
     "title": "アウトサイダー",
     "titleKana": "あうとさいだー",
-    "producerIds": [
-      "eve"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["eve"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3574,9 +2769,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3591,12 +2784,8 @@
     "id": "yorumosugarakimiomohu",
     "title": "夜もすがら君想ふ",
     "titleKana": null,
-    "producerIds": [
-      "tokotoko"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["tokotoko"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3607,9 +2796,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3624,12 +2811,8 @@
     "id": "aimairetuzyoulover",
     "title": "曖昧劣情Lover",
     "titleKana": null,
-    "producerIds": [
-      "koyori"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["koyori"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -3640,9 +2823,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3657,12 +2838,8 @@
     "id": "koizorayohou",
     "title": "恋空予報",
     "titleKana": null,
-    "producerIds": [
-      "koyori"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["koyori"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -3673,9 +2850,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3690,12 +2865,8 @@
     "id": "sainousanpura",
     "title": "サイノウサンプラー",
     "titleKana": "さいのうさんぷらー",
-    "producerIds": [
-      "koyori"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["koyori"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3706,9 +2877,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3723,12 +2892,8 @@
     "id": "tengaku",
     "title": "天樂",
     "titleKana": null,
-    "producerIds": [
-      "yuuyu"
-    ],
-    "vocalIds": [
-      "kagaminerin"
-    ],
+    "producerIds": ["yuuyu"],
+    "vocalIds": ["kagamineRin"],
     "released": "2009-08-12",
     "summary": null,
     "links": {
@@ -3739,9 +2904,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン"
-    ],
+    "tags": ["鏡音リン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3756,13 +2919,8 @@
     "id": "happySynthesizer",
     "title": "ハッピーシンセサイザ",
     "titleKana": "はっぴーしんせさいざ",
-    "producerIds": [
-      "easypop"
-    ],
-    "vocalIds": [
-      "gumi",
-      "megurineluka"
-    ],
+    "producerIds": ["easyPop"],
+    "vocalIds": ["gumi", "megurineLuka"],
     "released": null,
     "summary": null,
     "links": {
@@ -3773,10 +2931,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "巡音ルカ",
-      "GUMI"
-    ],
+    "tags": ["巡音ルカ", "GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3791,12 +2946,8 @@
     "id": "suitomazikku",
     "title": "スイートマジック",
     "titleKana": "すいーとまじっく",
-    "producerIds": [
-      "junky"
-    ],
-    "vocalIds": [
-      "kagaminerin"
-    ],
+    "producerIds": ["junky"],
+    "vocalIds": ["kagamineRin"],
     "released": null,
     "summary": null,
     "links": {
@@ -3807,9 +2958,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン"
-    ],
+    "tags": ["鏡音リン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3824,12 +2973,8 @@
     "id": "twuinkuru",
     "title": "トゥインクル",
     "titleKana": "とぅいんくる",
-    "producerIds": [
-      "junky"
-    ],
-    "vocalIds": [
-      "kagaminerin"
-    ],
+    "producerIds": ["junky"],
+    "vocalIds": ["kagamineRin"],
     "released": null,
     "summary": null,
     "links": {
@@ -3840,9 +2985,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン"
-    ],
+    "tags": ["鏡音リン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3857,13 +3000,8 @@
     "id": "rimokon",
     "title": "リモコン",
     "titleKana": "りもこん",
-    "producerIds": [
-      "jesusp"
-    ],
-    "vocalIds": [
-      "kagaminerin",
-      "kagaminelen"
-    ],
+    "producerIds": ["jesusP"],
+    "vocalIds": ["kagamineRin", "kagamineLen"],
     "released": "2011-02-16",
     "summary": "鏡音リン・レンの掛け合いが電子音に乗って弾むダンス曲",
     "links": {
@@ -3874,18 +3012,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン",
-      "鏡音レン"
-    ],
-    "genres": [
-      "エレクトロポップ",
-      "ダンスミュージック"
-    ],
-    "recommendTags": [
-      "明るい",
-      "中毒性"
-    ],
+    "tags": ["鏡音リン", "鏡音レン"],
+    "genres": ["エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["明るい", "中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-11",
@@ -3898,12 +3027,8 @@
     "id": "irohauta",
     "title": "いろは唄",
     "titleKana": null,
-    "producerIds": [
-      "ginsaku"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["ginsaku"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3914,9 +3039,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3931,12 +3054,8 @@
     "id": "wandarandotohituzinouta",
     "title": "ワンダーランドと羊の歌",
     "titleKana": null,
-    "producerIds": [
-      "hachi"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["hachi"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3947,9 +3066,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3964,12 +3081,8 @@
     "id": "aira",
     "title": "アイラ",
     "titleKana": "あいら",
-    "producerIds": [
-      "nbuna"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["nbuna"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -3980,9 +3093,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -3997,12 +3108,8 @@
     "id": "suroudauna",
     "title": "スロウダウナー",
     "titleKana": "すろうだうなー",
-    "producerIds": [
-      "rokuro"
-    ],
-    "vocalIds": [
-      "flower"
-    ],
+    "producerIds": ["rokuro"],
+    "vocalIds": ["flower"],
     "released": "2018-07-01",
     "summary": null,
     "links": {
@@ -4013,9 +3120,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "flower"
-    ],
+    "tags": ["flower"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4030,12 +3135,8 @@
     "id": "haidoandosiku",
     "title": "ハイドアンド・シーク",
     "titleKana": "はいどあんど・しーく",
-    "producerIds": [
-      "p19ssoundfactory"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["p19sSoundFactory"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4046,9 +3147,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4063,12 +3162,8 @@
     "id": "gurigurimeganetogekkoutyuu",
     "title": "グリグリメガネと月光蟲",
     "titleKana": null,
-    "producerIds": [
-      "furukawahompo"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["furukawahompo"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4079,9 +3174,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4096,12 +3189,8 @@
     "id": "toukyouretoro",
     "title": "東京レトロ",
     "titleKana": null,
-    "producerIds": [
-      "scop"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["scop"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4112,9 +3201,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4129,12 +3216,8 @@
     "id": "koihasensou",
     "title": "恋は戦争",
     "titleKana": null,
-    "producerIds": [
-      "ryo"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["ryo"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4145,9 +3228,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4162,12 +3243,8 @@
     "id": "adhisyonarumemori",
     "title": "アディショナルメモリー",
     "titleKana": "あでぃしょなるめもりー",
-    "producerIds": [
-      "jin"
-    ],
-    "vocalIds": [
-      "ia"
-    ],
+    "producerIds": ["jin"],
+    "vocalIds": ["ia"],
     "released": null,
     "summary": null,
     "links": {
@@ -4178,9 +3255,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "IA"
-    ],
+    "tags": ["IA"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4195,12 +3270,8 @@
     "id": "sutariminguhato",
     "title": "ストリーミングハート",
     "titleKana": "すとりーみんぐはーと",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4211,9 +3282,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4228,12 +3297,8 @@
     "id": "aimaierezi",
     "title": "愛迷エレジー",
     "titleKana": null,
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4244,9 +3309,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4261,12 +3324,8 @@
     "id": "raiadansu",
     "title": "ライアーダンス",
     "titleKana": "らいあーだんす",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4277,9 +3336,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4294,12 +3351,8 @@
     "id": "sizahanzu",
     "title": "シザーハンズ",
     "titleKana": "しざーはんず",
-    "producerIds": [
-      "nem"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["nem"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4310,9 +3363,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4327,12 +3378,8 @@
     "id": "burakkuauto",
     "title": "ブラックアウト",
     "titleKana": "ぶらっくあうと",
-    "producerIds": [
-      "azari"
-    ],
-    "vocalIds": [
-      "flower"
-    ],
+    "producerIds": ["azari"],
+    "vocalIds": ["flower"],
     "released": null,
     "summary": null,
     "links": {
@@ -4343,9 +3390,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "flower"
-    ],
+    "tags": ["flower"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4360,12 +3405,8 @@
     "id": "kyuukurarin",
     "title": "きゅうくらりん",
     "titleKana": "きゅうくらりん",
-    "producerIds": [
-      "iyowa"
-    ],
-    "vocalIds": [
-      "kafu"
-    ],
+    "producerIds": ["iyowa"],
+    "vocalIds": ["kafu"],
     "released": "2021-08-29",
     "summary": "跳ねる電子音に可不の揺れるような声が重なるエレクトロポップ",
     "links": {
@@ -4376,16 +3417,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "可不"
-    ],
-    "genres": [
-      "エレクトロポップ"
-    ],
-    "recommendTags": [
-      "かわいい",
-      "切ない"
-    ],
+    "tags": ["可不"],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["かわいい", "切ない"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-11",
@@ -4398,12 +3432,8 @@
     "id": "ragutorein",
     "title": "ラグトレイン",
     "titleKana": "らぐとれいん",
-    "producerIds": [
-      "inabakumori"
-    ],
-    "vocalIds": [
-      "kaaiyuki"
-    ],
+    "producerIds": ["inabakumori"],
+    "vocalIds": ["kaaiYuki"],
     "released": null,
     "summary": null,
     "links": {
@@ -4414,9 +3444,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "歌愛ユキ"
-    ],
+    "tags": ["歌愛ユキ"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4431,12 +3459,8 @@
     "id": "torafikkuzyamu",
     "title": "トラフィック・ジャム",
     "titleKana": "とらふぃっく・じゃむ",
-    "producerIds": [
-      "nirukajitsu"
-    ],
-    "vocalIds": [
-      "flower"
-    ],
+    "producerIds": ["nirukajitsu"],
+    "vocalIds": ["flower"],
     "released": null,
     "summary": null,
     "links": {
@@ -4447,9 +3471,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "flower"
-    ],
+    "tags": ["flower"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4464,13 +3486,8 @@
     "id": "guretohyiruta",
     "title": "グレートフィルター",
     "titleKana": "ぐれーとふぃるたー",
-    "producerIds": [
-      "ine"
-    ],
-    "vocalIds": [
-      "sekai",
-      "flower"
-    ],
+    "producerIds": ["ine"],
+    "vocalIds": ["sekai", "flower"],
     "released": null,
     "summary": null,
     "links": {
@@ -4481,9 +3498,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "flower"
-    ],
+    "tags": ["flower"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4498,12 +3513,8 @@
     "id": "mazikarudokuta",
     "title": "マジカルドクター",
     "titleKana": "まじかるどくたー",
-    "producerIds": [
-      "maretu"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["maretu"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4514,9 +3525,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4531,12 +3540,8 @@
     "id": "koinrokkabeibi",
     "title": "コインロッカーベイビー",
     "titleKana": "こいんろっかーべいびー",
-    "producerIds": [
-      "maretu"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["maretu"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4547,9 +3552,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4564,12 +3567,8 @@
     "id": "uminaosi",
     "title": "うみなおし",
     "titleKana": "うみなおし",
-    "producerIds": [
-      "maretu"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["maretu"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4580,9 +3579,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4597,13 +3594,8 @@
     "id": "identity",
     "title": "アイデンティティ",
     "titleKana": "あいでんてぃてぃ",
-    "producerIds": [
-      "kanaria"
-    ],
-    "vocalIds": [
-      "gumi",
-      "hatsunemiku"
-    ],
+    "producerIds": ["kanaria"],
+    "vocalIds": ["gumi", "hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4614,10 +3606,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI",
-      "初音ミク"
-    ],
+    "tags": ["GUMI", "初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4632,12 +3621,8 @@
     "id": "envibeibi",
     "title": "エンヴィーベイビー",
     "titleKana": "えんゔぃーべいびー",
-    "producerIds": [
-      "kanaria"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["kanaria"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -4648,9 +3633,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4665,12 +3648,8 @@
     "id": "andoroidogaru",
     "title": "アンドロイドガール",
     "titleKana": "あんどろいどがーる",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4681,9 +3660,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4698,12 +3675,8 @@
     "id": "sinderera",
     "title": "シンデレラ",
     "titleKana": "しんでれら",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4714,9 +3687,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4731,12 +3702,8 @@
     "id": "sukuranburukousai",
     "title": "スクランブル交際",
     "titleKana": null,
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4747,9 +3714,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4764,12 +3729,8 @@
     "id": "vanpaia",
     "title": "ヴァンパイア",
     "titleKana": "ゔぁんぱいあ",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2021-03-09",
     "summary": "初音ミクの明るい歌声と跳ねるビートが耳に残るポップス",
     "links": {
@@ -4780,16 +3741,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
-    "genres": [
-      "ポップス"
-    ],
-    "recommendTags": [
-      "かわいい",
-      "中毒性"
-    ],
+    "tags": ["初音ミク"],
+    "genres": ["ポップス"],
+    "recommendTags": ["かわいい", "中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-11",
@@ -4802,12 +3756,8 @@
     "id": "buresuyuaburesu",
     "title": "ブレス・ユア・ブレス",
     "titleKana": "ぶれす・ゆあ・ぶれす",
-    "producerIds": [
-      "wadatakeaki"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["wadatakeaki"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -4818,9 +3768,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4835,13 +3783,8 @@
     "id": "boukennosyogakiemasita",
     "title": "ぼうけんのしょがきえました！",
     "titleKana": "ぼうけんのしょがきえました！",
-    "producerIds": [
-      "jesusp"
-    ],
-    "vocalIds": [
-      "kagaminerin",
-      "kagaminelen"
-    ],
+    "producerIds": ["jesusP"],
+    "vocalIds": ["kagamineRin", "kagamineLen"],
     "released": null,
     "summary": null,
     "links": {
@@ -4852,10 +3795,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン",
-      "鏡音レン"
-    ],
+    "tags": ["鏡音リン", "鏡音レン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4870,19 +3810,8 @@
     "id": "badendnight",
     "title": "Bad∞End∞Night",
     "titleKana": null,
-    "producerIds": [
-      "hitoshizukuyama"
-    ],
-    "vocalIds": [
-      "hatsunemiku",
-      "kagaminerin",
-      "kagaminelen",
-      "megurineluka",
-      "kaito",
-      "meiko",
-      "gumi",
-      "kamuigakupo"
-    ],
+    "producerIds": ["hitoshizukuyama"],
+    "vocalIds": ["hatsuneMiku", "kagamineRin", "kagamineLen", "megurineLuka", "kaito", "meiko", "gumi", "kamuiGakupo"],
     "released": null,
     "summary": null,
     "links": {
@@ -4893,16 +3822,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "鏡音リン",
-      "鏡音レン",
-      "巡音ルカ",
-      "KAITO",
-      "MEIKO",
-      "GUMI",
-      "神威がくぽ"
-    ],
+    "tags": ["初音ミク", "鏡音リン", "鏡音レン", "巡音ルカ", "KAITO", "MEIKO", "GUMI", "神威がくぽ"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4917,19 +3837,8 @@
     "id": "crazynight",
     "title": "Crazy∞nighT",
     "titleKana": null,
-    "producerIds": [
-      "hitoshizukuyama"
-    ],
-    "vocalIds": [
-      "hatsunemiku",
-      "kagaminerin",
-      "kaito",
-      "meiko",
-      "gumi",
-      "kamuigakupo",
-      "kagaminelen",
-      "megurineluka"
-    ],
+    "producerIds": ["hitoshizukuyama"],
+    "vocalIds": ["hatsuneMiku", "kagamineRin", "kaito", "meiko", "gumi", "kamuiGakupo", "kagamineLen", "megurineLuka"],
     "released": null,
     "summary": null,
     "links": {
@@ -4940,16 +3849,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "鏡音リン",
-      "鏡音レン",
-      "巡音ルカ",
-      "KAITO",
-      "MEIKO",
-      "GUMI",
-      "神威がくぽ"
-    ],
+    "tags": ["初音ミク", "鏡音リン", "鏡音レン", "巡音ルカ", "KAITO", "MEIKO", "GUMI", "神威がくぽ"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -4964,14 +3864,8 @@
     "id": "acute",
     "title": "ACUTE",
     "titleKana": null,
-    "producerIds": [
-      "kurousap"
-    ],
-    "vocalIds": [
-      "hatsunemiku",
-      "kaito",
-      "megurineluka"
-    ],
+    "producerIds": ["kurousaP"],
+    "vocalIds": ["hatsuneMiku", "kaito", "megurineLuka"],
     "released": null,
     "summary": null,
     "links": {
@@ -4982,11 +3876,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "巡音ルカ",
-      "KAITO"
-    ],
+    "tags": ["初音ミク", "巡音ルカ", "KAITO"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5001,12 +3891,8 @@
     "id": "sinkaisityiandaguraundo",
     "title": "深海シティアンダーグラウンド",
     "titleKana": null,
-    "producerIds": [
-      "tanakab"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["tanakaB"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5017,9 +3903,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5034,12 +3918,8 @@
     "id": "kiminoondo",
     "title": "君の体温",
     "titleKana": null,
-    "producerIds": [
-      "kuwagatap"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["kuwagataP"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5050,9 +3930,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5067,12 +3945,8 @@
     "id": "rainstopsgoodbye",
     "title": "rain stops, good-bye",
     "titleKana": null,
-    "producerIds": [
-      "niop"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["nioP"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5083,9 +3957,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5100,12 +3972,8 @@
     "id": "monokuroburusukai",
     "title": "モノクロ∞ブルースカイ",
     "titleKana": null,
-    "producerIds": [
-      "noboru"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["noboru"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5116,9 +3984,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5133,12 +3999,8 @@
     "id": "palette",
     "title": "Palette",
     "titleKana": null,
-    "producerIds": [
-      "yuyoyuppe"
-    ],
-    "vocalIds": [
-      "megurineluka"
-    ],
+    "producerIds": ["yuyoyuppe"],
+    "vocalIds": ["megurineLuka"],
     "released": null,
     "summary": null,
     "links": {
@@ -5149,9 +4011,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "巡音ルカ"
-    ],
+    "tags": ["巡音ルカ"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5166,12 +4026,8 @@
     "id": "blackjack",
     "title": "Blackjack",
     "titleKana": null,
-    "producerIds": [
-      "yuchap"
-    ],
-    "vocalIds": [
-      "megurineluka"
-    ],
+    "producerIds": ["yuchaP"],
+    "vocalIds": ["megurineLuka"],
     "released": null,
     "summary": null,
     "links": {
@@ -5182,9 +4038,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "巡音ルカ"
-    ],
+    "tags": ["巡音ルカ"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5199,12 +4053,8 @@
     "id": "happiendo",
     "title": "ハッピーエンド",
     "titleKana": "はっぴーえんど",
-    "producerIds": [
-      "buzzg"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["buzzG"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -5215,9 +4065,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5232,12 +4080,8 @@
     "id": "siwa",
     "title": "しわ",
     "titleKana": "しわ",
-    "producerIds": [
-      "buzzg"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["buzzG"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -5248,9 +4092,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5265,12 +4107,8 @@
     "id": "monokuroauto",
     "title": "モノクロアクト",
     "titleKana": "ものくろあくと",
-    "producerIds": [
-      "doriko"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["doriko"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5281,9 +4119,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5298,12 +4134,8 @@
     "id": "toumaiansa",
     "title": "透明アンサー",
     "titleKana": null,
-    "producerIds": [
-      "jin"
-    ],
-    "vocalIds": [
-      "ia"
-    ],
+    "producerIds": ["jin"],
+    "vocalIds": ["ia"],
     "released": null,
     "summary": null,
     "links": {
@@ -5314,9 +4146,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "IA"
-    ],
+    "tags": ["IA"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5331,12 +4161,8 @@
     "id": "gekkousyokudou",
     "title": "月光食堂",
     "titleKana": null,
-    "producerIds": [
-      "furukawahompo"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["furukawahompo"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5347,9 +4173,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5364,12 +4188,8 @@
     "id": "sayonaramemorizu",
     "title": "さよならメモリーズ",
     "titleKana": "さよならめもりーず",
-    "producerIds": [
-      "supercell"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["supercell"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5380,9 +4200,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5397,12 +4215,8 @@
     "id": "oddsends",
     "title": "ODDS&ENDS",
     "titleKana": null,
-    "producerIds": [
-      "ryo"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["ryo"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5413,9 +4227,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5430,12 +4242,8 @@
     "id": "kiminosiranaimonogatari",
     "title": "君の知らない物語",
     "titleKana": null,
-    "producerIds": [
-      "supercell"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["supercell"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5446,9 +4254,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5463,12 +4269,8 @@
     "id": "antibito",
     "title": "アンチビート",
     "titleKana": "あんちびーと",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5479,9 +4281,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5496,12 +4296,8 @@
     "id": "hibari",
     "title": "ヒバリ",
     "titleKana": "ひばり",
-    "producerIds": [
-      "p40mp"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["p40mP"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5512,9 +4308,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5529,12 +4323,8 @@
     "id": "sekaizyumyoutosaigonoitiniti",
     "title": "世界寿命と最後の一日",
     "titleKana": null,
-    "producerIds": [
-      "suzumu"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["suzumu"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -5545,9 +4335,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5562,13 +4350,8 @@
     "id": "saikyouiku",
     "title": "再教育",
     "titleKana": null,
-    "producerIds": [
-      "neru"
-    ],
-    "vocalIds": [
-      "kagaminerin",
-      "kagaminelen"
-    ],
+    "producerIds": ["neru"],
+    "vocalIds": ["kagamineRin", "kagamineLen"],
     "released": null,
     "summary": null,
     "links": {
@@ -5579,10 +4362,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン",
-      "鏡音レン"
-    ],
+    "tags": ["鏡音リン", "鏡音レン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5597,12 +4377,8 @@
     "id": "haropuranetto",
     "title": "ハロープラネット",
     "titleKana": "はろーぷらねっと",
-    "producerIds": [
-      "sasakureuk"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["sasakureUK"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2009-05-24",
     "summary": null,
     "links": {
@@ -5613,9 +4389,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5630,12 +4404,8 @@
     "id": "wandarasuto",
     "title": "ワンダーラスト",
     "titleKana": "わんだーらすと",
-    "producerIds": [
-      "sasakureuk"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["sasakureUK"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5646,9 +4416,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5663,12 +4431,8 @@
     "id": "seventhheaven",
     "title": "SeventH-HeaveN",
     "titleKana": null,
-    "producerIds": [
-      "sasakureuk"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["sasakureUK"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5679,9 +4443,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5696,12 +4458,8 @@
     "id": "lastnightgoodnight",
     "title": "Last Night, Good Night",
     "titleKana": null,
-    "producerIds": [
-      "kz"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["kz"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5712,9 +4470,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5729,12 +4485,8 @@
     "id": "yellow",
     "title": "Yellow",
     "titleKana": null,
-    "producerIds": [
-      "kz"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["kz"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5745,9 +4497,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5762,12 +4512,8 @@
     "id": "decorator",
     "title": "DECORATOR",
     "titleKana": null,
-    "producerIds": [
-      "kz"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["kz"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5778,9 +4524,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5795,12 +4539,8 @@
     "id": "handinhand",
     "title": "Hand in Hand",
     "titleKana": null,
-    "producerIds": [
-      "kz"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["kz"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5811,9 +4551,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5828,12 +4566,8 @@
     "id": "freelytomorrow",
     "title": "FREELY TOMORROW",
     "titleKana": null,
-    "producerIds": [
-      "mitchiem"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["mitchieM"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5844,9 +4578,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5861,12 +4593,8 @@
     "id": "aidorusineitai",
     "title": "アイドル新鋭隊",
     "titleKana": null,
-    "producerIds": [
-      "mitchiem"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["mitchieM"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5877,9 +4605,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5894,12 +4620,8 @@
     "id": "sukiyukihonkimazikku",
     "title": "好き！雪！本気マジック",
     "titleKana": null,
-    "producerIds": [
-      "mitchiem"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["mitchieM"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5910,9 +4632,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5928,10 +4648,7 @@
     "title": "ポジティブ☆ダンスタイム",
     "titleKana": "ぽじてぃぶ☆だんすたいむ",
     "producerIds": [],
-    "vocalIds": [
-      "kagaminerin",
-      "otomachiuna"
-    ],
+    "vocalIds": ["kagamineRin", "otomachiUna"],
     "released": null,
     "summary": null,
     "links": {
@@ -5942,10 +4659,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "音街ウナ",
-      "鏡音リン"
-    ],
+    "tags": ["音街ウナ", "鏡音リン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5960,12 +4674,8 @@
     "id": "bokuranorettoittobi",
     "title": "ぼくらのレットイットビー",
     "titleKana": "ぼくらのれっといっとびー",
-    "producerIds": [
-      "harryp"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["harryP"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -5976,9 +4686,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -5993,12 +4701,8 @@
     "id": "miraikeiinosensu",
     "title": "未来景イノセンス",
     "titleKana": null,
-    "producerIds": [
-      "koyori"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["koyori"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6009,9 +4713,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6026,12 +4728,8 @@
     "id": "karahurumerodyi",
     "title": "カラフル×メロディ",
     "titleKana": null,
-    "producerIds": [
-      "doriko"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["doriko"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6042,9 +4740,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6059,12 +4755,8 @@
     "id": "hatunemikunosyousitu",
     "title": "初音ミクの消失",
     "titleKana": null,
-    "producerIds": [
-      "cosMobousoup"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["cosMobousouP"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6075,9 +4767,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6092,12 +4782,8 @@
     "id": "hatunemikunogekisyou",
     "title": "初音ミクの激唱",
     "titleKana": null,
-    "producerIds": [
-      "cosMobousoup"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["cosMobousouP"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6108,9 +4794,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6125,14 +4809,8 @@
     "id": "noda",
     "title": "のだ",
     "titleKana": "のだ",
-    "producerIds": [
-      "daibakuhashin"
-    ],
-    "vocalIds": [
-      "zundamon",
-      "hatsunemiku",
-      "kasaneteto"
-    ],
+    "producerIds": ["daibakuhashin"],
+    "vocalIds": ["zundamon", "hatsuneMiku", "kasaneTeto"],
     "released": "2023-11-06",
     "summary": "三つの歌声がめまぐるしく交代する、勢いのあるポップス",
     "links": {
@@ -6143,18 +4821,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "ずんだもん",
-      "初音ミク",
-      "重音テト"
-    ],
-    "genres": [
-      "ポップス"
-    ],
-    "recommendTags": [
-      "疾走感",
-      "中毒性"
-    ],
+    "tags": ["ずんだもん", "初音ミク", "重音テト"],
+    "genres": ["ポップス"],
+    "recommendTags": ["疾走感", "中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-11",
@@ -6167,12 +4836,8 @@
     "id": "imasugurinne",
     "title": "いますぐ輪廻",
     "titleKana": null,
-    "producerIds": [
-      "nakiso"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["nakiso"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6183,9 +4848,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6200,12 +4863,8 @@
     "id": "starduster",
     "title": "Starduster",
     "titleKana": null,
-    "producerIds": [
-      "jimmysamp"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["jimmysamP"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6216,9 +4875,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6233,12 +4890,8 @@
     "id": "warudoendoanburera",
     "title": "ワールドエンド・アンブレラ",
     "titleKana": "わーるどえんど・あんぶれら",
-    "producerIds": [
-      "hachi"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["hachi"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6249,9 +4902,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6266,12 +4917,8 @@
     "id": "antikurorobenzen",
     "title": "アンチクロロベンゼン",
     "titleKana": "あんちくろろべんぜん",
-    "producerIds": [
-      "owatap"
-    ],
-    "vocalIds": [
-      "kagaminelen"
-    ],
+    "producerIds": ["owataP"],
+    "vocalIds": ["kagamineLen"],
     "released": null,
     "summary": null,
     "links": {
@@ -6282,9 +4929,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音レン"
-    ],
+    "tags": ["鏡音レン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6299,12 +4944,8 @@
     "id": "puropozu",
     "title": "プロポーズ",
     "titleKana": "ぷろぽーず",
-    "producerIds": [
-      "naishonopierce"
-    ],
-    "vocalIds": [
-      "kafu"
-    ],
+    "producerIds": ["naishonopierce"],
+    "vocalIds": ["kafu"],
     "released": null,
     "summary": null,
     "links": {
@@ -6315,9 +4956,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "可不"
-    ],
+    "tags": ["可不"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6332,12 +4971,8 @@
     "id": "parazikurorobenzen",
     "title": "パラジクロロベンゼン",
     "titleKana": "ぱらじくろろべんぜん",
-    "producerIds": [
-      "owatap"
-    ],
-    "vocalIds": [
-      "kagaminelen"
-    ],
+    "producerIds": ["owataP"],
+    "vocalIds": ["kagamineLen"],
     "released": null,
     "summary": null,
     "links": {
@@ -6348,9 +4983,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音レン"
-    ],
+    "tags": ["鏡音レン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6365,12 +4998,8 @@
     "id": "dabururariatto",
     "title": "ダブルラリアット",
     "titleKana": "だぶるらりあっと",
-    "producerIds": [
-      "agoaniki"
-    ],
-    "vocalIds": [
-      "megurineluka"
-    ],
+    "producerIds": ["agoaniki"],
+    "vocalIds": ["megurineLuka"],
     "released": null,
     "summary": null,
     "links": {
@@ -6381,9 +5010,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "巡音ルカ"
-    ],
+    "tags": ["巡音ルカ"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6398,12 +5025,8 @@
     "id": "shunran",
     "title": "春嵐",
     "titleKana": "しゅんらん",
-    "producerIds": [
-      "john"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["john"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2019-12-07",
     "summary": "軽快なリズムと中毒性のあるメロディが特徴の楽曲",
     "links": {
@@ -6414,19 +5037,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "VOCALOID"
-    ],
-    "genres": [
-      "ポップス",
-      "エレクトロポップ"
-    ],
-    "recommendTags": [
-      "中毒性",
-      "かっこいい",
-      "初心者向け"
-    ],
+    "tags": ["初音ミク", "VOCALOID"],
+    "genres": ["ポップス", "エレクトロポップ"],
+    "recommendTags": ["中毒性", "かっこいい", "初心者向け"],
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2026-11",
@@ -6439,12 +5052,8 @@
     "id": "pianoforutesukyandaru",
     "title": "ピアノ×フォルテ×スキャンダル",
     "titleKana": null,
-    "producerIds": [
-      "osterproject"
-    ],
-    "vocalIds": [
-      "meiko"
-    ],
+    "producerIds": ["osteRproject"],
+    "vocalIds": ["meiko"],
     "released": null,
     "summary": null,
     "links": {
@@ -6455,9 +5064,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "MEIKO"
-    ],
+    "tags": ["MEIKO"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6472,12 +5079,8 @@
     "id": "warudoranpusyedo",
     "title": "ワールド・ランプシェード",
     "titleKana": "わーるど・らんぷしぇーど",
-    "producerIds": [
-      "buzzg"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["buzzG"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -6488,9 +5091,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6505,12 +5106,8 @@
     "id": "kokoro",
     "title": "ココロ",
     "titleKana": "こころ",
-    "producerIds": [
-      "toraboruta"
-    ],
-    "vocalIds": [
-      "kagaminerin"
-    ],
+    "producerIds": ["toraboruta"],
+    "vocalIds": ["kagamineRin"],
     "released": null,
     "summary": null,
     "links": {
@@ -6521,9 +5118,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "鏡音リン"
-    ],
+    "tags": ["鏡音リン"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6538,13 +5133,8 @@
     "id": "sandoriyon",
     "title": "サンドリヨン",
     "titleKana": "さんどりよん",
-    "producerIds": [
-      "signalp"
-    ],
-    "vocalIds": [
-      "hatsunemiku",
-      "kaito"
-    ],
+    "producerIds": ["signalP"],
+    "vocalIds": ["hatsuneMiku", "kaito"],
     "released": "2008-08-25",
     "summary": null,
     "links": {
@@ -6555,10 +5145,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "KAITO"
-    ],
+    "tags": ["初音ミク", "KAITO"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6573,12 +5160,8 @@
     "id": "spica",
     "title": "SPiCa",
     "titleKana": null,
-    "producerIds": [
-      "tokup"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["tokuP"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6589,9 +5172,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6606,12 +5187,8 @@
     "id": "toeto",
     "title": "トエト",
     "titleKana": "とえと",
-    "producerIds": [
-      "toraboruta"
-    ],
-    "vocalIds": [
-      "megurineluka"
-    ],
+    "producerIds": ["toraboruta"],
+    "vocalIds": ["megurineLuka"],
     "released": null,
     "summary": null,
     "links": {
@@ -6622,9 +5199,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "巡音ルカ"
-    ],
+    "tags": ["巡音ルカ"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6639,12 +5214,8 @@
     "id": "eaasou",
     "title": "え？あぁ、そう。",
     "titleKana": "え？あぁ、そう。",
-    "producerIds": [
-      "chouchoup"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["chouchouP"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2010-03-22",
     "summary": null,
     "links": {
@@ -6655,9 +5226,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6672,12 +5241,8 @@
     "id": "kimiironisomaru",
     "title": "君色に染まる",
     "titleKana": null,
-    "producerIds": [
-      "tokotoko"
-    ],
-    "vocalIds": [
-      "gumi"
-    ],
+    "producerIds": ["tokotoko"],
+    "vocalIds": ["gumi"],
     "released": null,
     "summary": null,
     "links": {
@@ -6688,9 +5253,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "GUMI"
-    ],
+    "tags": ["GUMI"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6705,12 +5268,8 @@
     "id": "aikotobaii",
     "title": "愛言葉II",
     "titleKana": null,
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6721,9 +5280,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6738,12 +5295,8 @@
     "id": "aikotobaiii",
     "title": "愛言葉III",
     "titleKana": "あいことばすりー",
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2018-10-08",
     "summary": "初音ミクの軽やかな歌声に明るいメロディが重なるポップス",
     "links": {
@@ -6754,16 +5307,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
-    "genres": [
-      "ポップス"
-    ],
-    "recommendTags": [
-      "明るい",
-      "エモい"
-    ],
+    "tags": ["初音ミク"],
+    "genres": ["ポップス"],
+    "recommendTags": ["明るい", "エモい"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-11",
@@ -6776,12 +5322,8 @@
     "id": "aikotobaiv",
     "title": "愛言葉IV",
     "titleKana": null,
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6792,9 +5334,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6809,12 +5349,8 @@
     "id": "aikotobav",
     "title": "愛言葉V",
     "titleKana": null,
-    "producerIds": [
-      "deco27"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["deco27"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6825,9 +5361,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6842,12 +5376,8 @@
     "id": "bokarokorosiamu",
     "title": "ボカロコロシアム",
     "titleKana": "ぼかろころしあむ",
-    "producerIds": [
-      "divela"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["divela"],
+    "vocalIds": ["hatsuneMiku"],
     "released": null,
     "summary": null,
     "links": {
@@ -6858,9 +5388,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク"
-    ],
+    "tags": ["初音ミク"],
     "genres": [],
     "recommendTags": [],
     "isRepresentative": false,
@@ -6875,14 +5403,8 @@
     "id": "watashiYanderella",
     "title": "ワタシヤンデレラ",
     "titleKana": "わたしやんでれら",
-    "producerIds": [
-      "yamunekop"
-    ],
-    "vocalIds": [
-      "hatsunemiku",
-      "kafu",
-      "kasaneteto"
-    ],
+    "producerIds": ["yamuNekoP"],
+    "vocalIds": ["hatsuneMiku", "kafu", "kasaneTeto"],
     "released": "2026-05-03",
     "summary": "三つの歌声で恋の強がりを描く、軽快なアイドルポップ",
     "links": {
@@ -6894,13 +5416,8 @@
       "lyrics": "https://linkco.re/psfXFPrB/songs/4704259/lyrics?lang=ja"
     },
     "tags": [],
-    "genres": [
-      "ポップス"
-    ],
-    "recommendTags": [
-      "かわいい",
-      "中毒性"
-    ],
+    "genres": ["ポップス"],
+    "recommendTags": ["かわいい", "中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-12",
@@ -6913,12 +5430,8 @@
     "id": "yararara",
     "title": "ヤラララ",
     "titleKana": "やららら",
-    "producerIds": [
-      "anythingbecomemoe"
-    ],
-    "vocalIds": [
-      "kasaneteto"
-    ],
+    "producerIds": ["anythingBecomeMoe"],
+    "vocalIds": ["kasaneTeto"],
     "released": "2026-05-25",
     "summary": "重音テトの歯切れのよい歌声が跳ねるエレクトロポップ",
     "links": {
@@ -6930,12 +5443,8 @@
       "lyrics": ""
     },
     "tags": [],
-    "genres": [
-      "エレクトロポップ"
-    ],
-    "recommendTags": [
-      "中毒性"
-    ],
+    "genres": ["エレクトロポップ"],
+    "recommendTags": ["中毒性"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-12",
@@ -6948,12 +5457,8 @@
     "id": "hanataba",
     "title": "ハナタバ",
     "titleKana": "はなたば",
-    "producerIds": [
-      "mimi"
-    ],
-    "vocalIds": [
-      "kafu"
-    ],
+    "producerIds": ["mimi"],
+    "vocalIds": ["kafu"],
     "released": "2022-11-19",
     "summary": "軽やかなピアノと可不の柔らかな歌声が重なるポップス",
     "links": {
@@ -6965,13 +5470,8 @@
       "lyrics": ""
     },
     "tags": [],
-    "genres": [
-      "ピアノ",
-      "ポップス"
-    ],
-    "recommendTags": [
-      "切ない"
-    ],
+    "genres": ["ピアノ", "ポップス"],
+    "recommendTags": ["切ない"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-12",
@@ -6984,12 +5484,8 @@
     "id": "marshmary",
     "title": "マシュマリー",
     "titleKana": "ましゅまりー",
-    "producerIds": [
-      "mimi"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["mimi"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2018-01-04",
     "summary": "流れるピアノに初音ミクの澄んだ声が重なるポップス",
     "links": {
@@ -7001,13 +5497,8 @@
       "lyrics": ""
     },
     "tags": [],
-    "genres": [
-      "ピアノ",
-      "ポップス"
-    ],
-    "recommendTags": [
-      "幻想的"
-    ],
+    "genres": ["ピアノ", "ポップス"],
+    "recommendTags": ["幻想的"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-12",
@@ -7020,13 +5511,8 @@
     "id": "kuuNiNaru",
     "title": "くうになる",
     "titleKana": "くうになる",
-    "producerIds": [
-      "mimi"
-    ],
-    "vocalIds": [
-      "hatsunemiku",
-      "kafu"
-    ],
+    "producerIds": ["mimi"],
+    "vocalIds": ["hatsuneMiku", "kafu"],
     "released": "2022-01-15",
     "summary": "軽快なピアノと二つの歌声が寄り添うポップス",
     "links": {
@@ -7038,13 +5524,8 @@
       "lyrics": ""
     },
     "tags": [],
-    "genres": [
-      "ピアノ",
-      "ポップス"
-    ],
-    "recommendTags": [
-      "切ない"
-    ],
+    "genres": ["ピアノ", "ポップス"],
+    "recommendTags": ["切ない"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-12",
@@ -7057,12 +5538,8 @@
     "id": "imaWaIindayo",
     "title": "今はいいんだよ。",
     "titleKana": "いまはいいんだよ",
-    "producerIds": [
-      "mimi"
-    ],
-    "vocalIds": [
-      "kafu"
-    ],
+    "producerIds": ["mimi"],
+    "vocalIds": ["kafu"],
     "released": "2022-12-21",
     "summary": "静かなピアノと穏やかな歌声で語りかけるバラード",
     "links": {
@@ -7074,14 +5551,8 @@
       "lyrics": ""
     },
     "tags": [],
-    "genres": [
-      "ピアノ",
-      "バラード"
-    ],
-    "recommendTags": [
-      "切ない",
-      "泣ける"
-    ],
+    "genres": ["ピアノ", "バラード"],
+    "recommendTags": ["切ない", "泣ける"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-12",
@@ -7094,12 +5565,8 @@
     "id": "muriNiWarawanakuteIiYo",
     "title": "無理に笑わなくて良いよ",
     "titleKana": "むりにわらわなくていいよ",
-    "producerIds": [
-      "mizunoatsu"
-    ],
-    "vocalIds": [
-      "kafu"
-    ],
+    "producerIds": ["mizunoatsu"],
+    "vocalIds": ["kafu"],
     "released": "2022-02-19",
     "summary": "柔らかい歌声がゆっくりと言葉を届けるバラード",
     "links": {
@@ -7111,13 +5578,8 @@
       "lyrics": ""
     },
     "tags": [],
-    "genres": [
-      "バラード"
-    ],
-    "recommendTags": [
-      "切ない",
-      "エモい"
-    ],
+    "genres": ["バラード"],
+    "recommendTags": ["切ない", "エモい"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-12",
@@ -7130,12 +5592,8 @@
     "id": "demoNe",
     "title": "でもね",
     "titleKana": "でもね",
-    "producerIds": [
-      "mizunoatsu"
-    ],
-    "vocalIds": [
-      "kafu"
-    ],
+    "producerIds": ["mizunoatsu"],
+    "vocalIds": ["kafu"],
     "released": "2021-12-03",
     "summary": "可不の繊細な歌声が広がる、切ないバラード",
     "links": {
@@ -7147,13 +5605,8 @@
       "lyrics": "https://linkco.re/7gaxnmdB?lang=ja"
     },
     "tags": [],
-    "genres": [
-      "バラード"
-    ],
-    "recommendTags": [
-      "切ない",
-      "泣ける"
-    ],
+    "genres": ["バラード"],
+    "recommendTags": ["切ない", "泣ける"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-12",
@@ -7166,12 +5619,8 @@
     "id": "shinjiruKotoGaKowai",
     "title": "信じることが怖い",
     "titleKana": "しんじることがこわい",
-    "producerIds": [
-      "mizunoatsu"
-    ],
-    "vocalIds": [
-      "kafu"
-    ],
+    "producerIds": ["mizunoatsu"],
+    "vocalIds": ["kafu"],
     "released": "2021-08-15",
     "summary": "静かな伴奏と息を含んだ歌声が重なるバラード",
     "links": {
@@ -7183,13 +5632,8 @@
       "lyrics": ""
     },
     "tags": [],
-    "genres": [
-      "バラード"
-    ],
-    "recommendTags": [
-      "切ない",
-      "エモい"
-    ],
+    "genres": ["バラード"],
+    "recommendTags": ["切ない", "エモい"],
     "isRepresentative": false,
     "isPopular": false,
     "addedWeek": "2026-12",
@@ -7202,12 +5646,8 @@
     "id": "kontonbugi",
     "title": "混沌ブギ",
     "titleKana": "こんとんぶぎ",
-    "producerIds": [
-      "jonyakitory"
-    ],
-    "vocalIds": [
-      "hatsunemiku"
-    ],
+    "producerIds": ["jonYakitory"],
+    "vocalIds": ["hatsuneMiku"],
     "released": "2023-08-30",
     "summary": "テンポの速い曲調と中毒性のあるメロディが特徴の楽曲",
     "links": {
@@ -7218,20 +5658,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "初音ミク",
-      "VOCALOID"
-    ],
-    "genres": [
-      "ポップス",
-      "ロック"
-    ],
-    "recommendTags": [
-      "中毒性",
-      "疾走感",
-      "かっこいい",
-      "初心者向け"
-    ],
+    "tags": ["初音ミク", "VOCALOID"],
+    "genres": ["ポップス", "ロック"],
+    "recommendTags": ["中毒性", "疾走感", "かっこいい", "初心者向け"],
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2026-12",
@@ -7244,12 +5673,8 @@
     "id": "kokuhaku",
     "title": "告白",
     "titleKana": "こくはく",
-    "producerIds": [
-      "naishonopierce"
-    ],
-    "vocalIds": [
-      "kafu"
-    ],
+    "producerIds": ["naishonoPierce"],
+    "vocalIds": ["kafu"],
     "released": "2026-03-28",
     "summary": "切ないメロディと感情のこもった力強い歌声が特徴の楽曲",
     "links": {
@@ -7260,19 +5685,9 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": [
-      "可不",
-      "CeVIO AI"
-    ],
-    "genres": [
-      "バラード",
-      "ポップス"
-    ],
-    "recommendTags": [
-      "エモい",
-      "切ない",
-      "泣ける"
-    ],
+    "tags": ["可不", "CeVIO AI"],
+    "genres": ["バラード", "ポップス"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": true,
     "isPopular": true,
     "addedWeek": "2027-01",
