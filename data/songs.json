@@ -5651,7 +5651,7 @@
     "released": "2023-08-30",
     "summary": "テンポの速い曲調と中毒性のあるメロディが特徴の楽曲",
     "links": {
-      "youtube": "https://www.youtube.com/watch?v=_h4Rv2pthT8",
+      "youtube": "",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
@@ -5668,5 +5668,32 @@
     "recommendedAddedDate": false,
     "recommended": true,
     "publicationStatus": "published"
+  },
+  {
+    "id": "kokuhaku",
+    "title": "告白",
+    "titleKana": "こくはく",
+    "producerIds": ["naishonoPierce"],
+    "vocalIds": ["kafu"],
+    "released": "2026-03-28",
+    "summary": "切ないメロディと感情のこもった力強い歌声が特徴の楽曲",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "lyrics": ""
+    },
+    "tags": ["可不", "CeVIO AI"],
+    "genres": ["バラード", "ポップス"],
+    "recommendTags": ["エモい", "切ない", "泣ける"],
+    "isRepresentative": true,
+    "isPopular": true,
+    "addedWeek": "2026-12",
+    "isNewWeeklyPick": false,
+    "recommendedAddedDate": false,
+    "recommended": true,
+    "publicationStatus": "unverified"
   }
 ]
