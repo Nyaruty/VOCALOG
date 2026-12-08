@@ -88,7 +88,7 @@ async function main() {
     if (songsNote) {
       songsNote.textContent = repSongs.length
         ? ""
-        : "代表曲未設定のため、最新曲を表示中"
+        : "未設定のため、最新曲を表示中"
     }
 
     songsBox.innerHTML = repItems.length
