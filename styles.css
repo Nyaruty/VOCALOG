@@ -430,3 +430,15 @@ html {
     outline:none;
   }
 }
+
+/* Touch feedback: no navigation delay. */
+.vocalog-touch-outline {
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
+.archiveItem.vocalog-touch-outline, .cardLink.vocalog-touch-outline {
+  border-color:var(--accent);
+  box-shadow:var(--shadow),0 0 0 1px var(--accent);
+  outline:2px solid var(--accent);
+  outline-offset:0;
+}
