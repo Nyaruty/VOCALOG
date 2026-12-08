@@ -15,7 +15,7 @@
       "youtubeMusic": "https://music.youtube.com/watch?v=_3oqwklUSQ4&si=c-Rfy5zUQTpcc1mB",
       "lyrics": "https://linkco.re/2PCCmyPA?lang=ja"
     },
-    "tags": ["可不", "CeVIO AI"],
+    "tags": ["可不"],
     "genres": ["バラード", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "泣ける", "初心者向け"],
     "isRepresentative": true,
@@ -41,7 +41,7 @@
       "youtubeMusic": "https://music.youtube.com/watch?v=nHGW_wUfqkQ&si=iJyhmV5dIkIiZWQM",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック", "和風"],
     "recommendTags": ["かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -67,7 +67,7 @@
       "youtubeMusic": "https://music.youtube.com/watch?v=hxSg2Ioz3LM&si=mRdkFApcqBUBmiUa",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -93,7 +93,7 @@
       "youtubeMusic": "https://music.youtube.com/watch?v=4n94ukt15qg&si=u-HaZGsCwY3htpWK",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "エレクトロポップ"],
     "recommendTags": ["明るい", "エモい", "初心者向け"],
     "isRepresentative": true,
@@ -119,7 +119,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "ロック"],
     "recommendTags": ["明るい", "かわいい", "エモい", "初心者向け"],
     "isRepresentative": true,
@@ -145,7 +145,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["鏡音リン", "VOCALOID"],
+    "tags": ["鏡音リン"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -171,7 +171,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "ヒップホップ"],
     "recommendTags": ["かっこいい", "エモい", "中毒性", "初心者向け"],
     "isRepresentative": true,
@@ -197,7 +197,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["GUMI", "VOCALOID"],
+    "tags": ["GUMI"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "エモい", "切ない", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -223,7 +223,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["GUMI", "初音ミク", "VOCALOID"],
+    "tags": ["GUMI", "初音ミク"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -249,7 +249,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["GUMI", "初音ミク", "VOCALOID"],
+    "tags": ["GUMI", "初音ミク"],
     "genres": ["ロック", "ピアノ"],
     "recommendTags": ["かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -275,7 +275,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["GUMI", "VOCALOID"],
+    "tags": ["GUMI"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "エモい", "切ない", "泣ける", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -301,7 +301,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["IA", "VOCALOID"],
+    "tags": ["IA"],
     "genres": ["ロック", "和風"],
     "recommendTags": ["かっこいい", "エモい", "切ない", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -327,7 +327,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "切ない", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -353,7 +353,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["IA", "VOCALOID"],
+    "tags": ["IA"],
     "genres": ["ロック", "エレクトロポップ"],
     "recommendTags": ["かっこいい", "エモい", "切ない", "幻想的", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -379,7 +379,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["flower", "VOCALOID"],
+    "tags": ["flower"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "エモい", "切ない", "中毒性", "初心者向け"],
     "isRepresentative": true,
@@ -405,7 +405,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": true,
@@ -431,7 +431,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["GUMI", "VOCALOID"],
+    "tags": ["GUMI"],
     "genres": ["エレクトロポップ"],
     "recommendTags": ["かっこいい", "中毒性", "初心者向け"],
     "isRepresentative": true,
@@ -457,7 +457,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["鏡音レン", "VOCALOID"],
+    "tags": ["鏡音レン"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": false,
@@ -483,7 +483,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["flower", "VOCALOID"],
+    "tags": ["flower"],
     "genres": ["ポップス", "ロック"],
     "recommendTags": ["かっこいい", "エモい", "中毒性", "初心者向け"],
     "isRepresentative": false,
@@ -509,7 +509,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["flower", "VOCALOID"],
+    "tags": ["flower"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -535,7 +535,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["flower", "VOCALOID"],
+    "tags": ["flower"],
     "genres": ["ポップス", "ロック"],
     "recommendTags": ["明るい", "かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -561,7 +561,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["可不", "CeVIO AI"],
+    "tags": ["可不"],
     "genres": ["ポップス", "エレクトロポップ"],
     "recommendTags": ["かっこいい", "エモい", "切ない", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -587,7 +587,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["エレクトロポップ"],
     "recommendTags": ["かっこいい", "中毒性", "初心者向け"],
     "isRepresentative": true,
@@ -613,7 +613,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "ロック"],
     "recommendTags": ["エモい", "切ない", "泣ける", "中毒性", "初心者向け"],
     "isRepresentative": true,
@@ -639,7 +639,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["IA", "VOCALOID"],
+    "tags": ["IA"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": false,
@@ -665,7 +665,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["鏡音リン", "VOCALOID"],
+    "tags": ["鏡音リン"],
     "genres": ["エレクトロポップ"],
     "recommendTags": ["かっこいい", "エモい", "切ない", "幻想的", "中毒性", "初心者向け"],
     "isRepresentative": true,
@@ -691,7 +691,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["鏡音レン", "VOCALOID"],
+    "tags": ["鏡音レン"],
     "genres": ["エレクトロポップ", "ダンスミュージック"],
     "recommendTags": ["かっこいい", "切ない", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -717,7 +717,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "泣ける", "初心者向け"],
     "isRepresentative": true,
@@ -743,7 +743,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "中毒性", "初心者向け"],
     "isRepresentative": false,
@@ -769,7 +769,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "ピアノ"],
     "recommendTags": ["明るい", "かわいい", "中毒性", "初心者向け"],
     "isRepresentative": false,
@@ -795,7 +795,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["バラード", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "泣ける", "初心者向け"],
     "isRepresentative": false,
@@ -821,7 +821,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["巡音ルカ", "VOCALOID"],
+    "tags": ["巡音ルカ"],
     "genres": ["エレクトロポップ", "ダンスミュージック"],
     "recommendTags": ["エモい", "切ない", "泣ける", "初心者向け"],
     "isRepresentative": true,
@@ -847,7 +847,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "ロック", "ピアノ"],
     "recommendTags": ["明るい", "かわいい", "中毒性", "初心者向け"],
     "isRepresentative": true,
@@ -873,7 +873,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "エモい", "疾走感", "初心者向け"],
     "isRepresentative": false,
@@ -899,7 +899,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "ロック"],
     "recommendTags": ["エモい", "切ない", "泣ける", "幻想的", "初心者向け"],
     "isRepresentative": true,
@@ -925,7 +925,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "ロック"],
     "recommendTags": ["エモい", "切ない", "泣ける", "疾走感", "初心者向け"],
     "isRepresentative": false,
@@ -951,7 +951,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック", "バラード"],
     "recommendTags": ["エモい", "切ない", "泣ける", "初心者向け"],
     "isRepresentative": false,
@@ -977,7 +977,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "バラード"],
     "recommendTags": ["エモい", "切ない", "泣ける", "初心者向け"],
     "isRepresentative": false,
@@ -1003,7 +1003,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["GUMI", "VOCALOID"],
+    "tags": ["GUMI"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "エモい", "切ない", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -1029,7 +1029,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "エレクトロポップ"],
     "recommendTags": ["エモい", "切ない", "中毒性", "初心者向け"],
     "isRepresentative": false,
@@ -1055,7 +1055,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "エモい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -1081,7 +1081,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "エモい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": false,
@@ -1107,7 +1107,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス"],
     "recommendTags": ["明るい", "かわいい", "エモい", "初心者向け"],
     "isRepresentative": false,
@@ -1133,7 +1133,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["GUMI", "VOCALOID"],
+    "tags": ["GUMI"],
     "genres": ["ポップス", "ロック"],
     "recommendTags": ["エモい", "切ない", "泣ける", "中毒性", "初心者向け"],
     "isRepresentative": false,
@@ -1159,7 +1159,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": false,
@@ -1185,7 +1185,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": false,
@@ -1211,7 +1211,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック", "ピアノ"],
     "recommendTags": ["かっこいい", "エモい", "切ない", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -1237,7 +1237,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["鏡音リン", "VOCALOID"],
+    "tags": ["鏡音リン"],
     "genres": ["ポップス", "エレクトロポップ"],
     "recommendTags": ["明るい", "かわいい", "中毒性", "初心者向け"],
     "isRepresentative": true,
@@ -1263,7 +1263,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["鏡音リン", "GUMI", "VOCALOID"],
+    "tags": ["鏡音リン", "GUMI"],
     "genres": ["ポップス", "ロック"],
     "recommendTags": ["明るい", "かわいい", "中毒性", "初心者向け"],
     "isRepresentative": true,
@@ -1289,7 +1289,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["GUMI", "VOCALOID"],
+    "tags": ["GUMI"],
     "genres": ["ポップス", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "中毒性", "初心者向け"],
     "isRepresentative": false,
@@ -1315,7 +1315,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "切ない", "中毒性", "初心者向け"],
     "isRepresentative": true,
@@ -1341,7 +1341,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["鏡音リン", "VOCALOID"],
+    "tags": ["鏡音リン"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "エモい", "切ない", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": false,
@@ -1367,7 +1367,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["鏡音リン", "VOCALOID"],
+    "tags": ["鏡音リン"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "エモい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
@@ -1393,7 +1393,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["鏡音レン", "VOCALOID"],
+    "tags": ["鏡音レン"],
     "genres": ["ロック"],
     "recommendTags": ["明るい", "かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": false,
@@ -1419,7 +1419,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["鏡音レン", "VOCALOID"],
+    "tags": ["鏡音レン"],
     "genres": ["ロック"],
     "recommendTags": ["かっこいい", "エモい", "疾走感", "初心者向け"],
     "isRepresentative": false,
@@ -1445,7 +1445,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["鏡音リン", "VOCALOID"],
+    "tags": ["鏡音リン"],
     "genres": ["ポップス"],
     "recommendTags": ["切ない", "幻想的", "中毒性", "初心者向け"],
     "isRepresentative": true,
@@ -4695,7 +4695,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "エレクトロポップ"],
     "recommendTags": ["かっこいい", "切ない", "中毒性", "初心者向け"],
     "isRepresentative": false,
@@ -4955,7 +4955,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス"],
     "recommendTags": ["明るい", "エモい"],
     "isRepresentative": false,
@@ -5059,7 +5059,7 @@
       "youtubeMusic": "",
       "lyrics": "https://linkco.re/psfXFPrB/songs/4704259/lyrics?lang=ja"
     },
-    "tags": ["重音テト", "可不", "初音ミク", "CeVIO AI"],
+    "tags": ["重音テト", "可不", "初音ミク"],
     "genres": ["ポップス"],
     "recommendTags": ["かわいい", "中毒性"],
     "isRepresentative": false,
@@ -5111,7 +5111,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["可不", "CeVIO AI"],
+    "tags": ["可不"],
     "genres": ["ポップス", "バラード", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "泣ける", "幻想的"],
     "isRepresentative": true,
@@ -5137,7 +5137,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["ポップス", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "幻想的", "疾走感"],
     "isRepresentative": false,
@@ -5163,7 +5163,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["可不", "初音ミク", "CeVIO AI", "VOCALOID"],
+    "tags": ["可不", "初音ミク"],
     "genres": ["ポップス", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "幻想的", "初心者向け"],
     "isRepresentative": false,
@@ -5189,7 +5189,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["可不", "CeVIO AI"],
+    "tags": ["可不"],
     "genres": ["バラード", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "泣ける", "初心者向け"],
     "isRepresentative": false,
@@ -5215,7 +5215,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["可不", "CeVIO AI"],
+    "tags": ["可不"],
     "genres": ["バラード", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "泣ける", "初心者向け"],
     "isRepresentative": false,
@@ -5241,7 +5241,7 @@
       "youtubeMusic": "",
       "lyrics": "https://linkco.re/7gaxnmdB?lang=ja"
     },
-    "tags": ["可不", "CeVIO AI"],
+    "tags": ["可不"],
     "genres": ["バラード", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "泣ける", "幻想的"],
     "isRepresentative": false,
@@ -5267,7 +5267,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["可不", "CeVIO AI"],
+    "tags": ["可不"],
     "genres": ["バラード", "ピアノ"],
     "recommendTags": ["エモい", "切ない", "泣ける"],
     "isRepresentative": false,
@@ -5293,7 +5293,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["初音ミク", "VOCALOID"],
+    "tags": ["初音ミク"],
     "genres": ["エレクトロポップ", "EDM"],
     "recommendTags": ["明るい", "かっこいい", "中毒性", "疾走感"],
     "isRepresentative": true,
@@ -5319,7 +5319,7 @@
       "youtubeMusic": "",
       "lyrics": ""
     },
-    "tags": ["可不", "CeVIO AI"],
+    "tags": ["可不"],
     "genres": ["ロック", "バラード"],
     "recommendTags": ["かっこいい", "エモい", "切ない", "泣ける"],
     "isRepresentative": false,
