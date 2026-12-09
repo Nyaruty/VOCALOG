@@ -1495,12 +1495,12 @@
     "debuted": "2010",
     "summary": "重厚な電子音と洗練されたダンスビートが特徴のボカロP",
     "links": {
-      "youtube": "",
-      "niconico": "",
-      "spotify": "",
-      "appleMusic": "",
-      "youtubeMusic": "",
-      "x": ""
+      "youtube": "https://www.youtube.com/@GigaVideos",
+      "niconico": "https://www.nicovideo.jp/user/4845576",
+      "spotify": "https://open.spotify.com/intl-ja/artist/73agKiU7x2AtIEH2IAK2iS",
+      "appleMusic": "https://music.apple.com/jp/artist/giga/1419361847",
+      "youtubeMusic": "https://music.youtube.com/@GigaVideos",
+      "x": "https://x.com/GigaMozuku"
     }
   }
 ]
