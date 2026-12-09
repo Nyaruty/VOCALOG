@@ -1486,5 +1486,21 @@
       "youtubeMusic": "https://music.youtube.com/@jon-yakitory1142",
       "x": "https://x.com/jon_408"
     }
+  },
+  {
+    "id": "giga",
+    "name": "Giga",
+    "nameKana": "ぎが",
+    "aliases": ["ギガP"],
+    "debuted": "2010",
+    "summary": "重厚な電子音と洗練されたダンスビートが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    }
   }
 ]
