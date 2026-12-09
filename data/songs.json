@@ -13,7 +13,7 @@
       "spotify": "https://open.spotify.com/intl-ja/track/4B6rDxockZoeeIw8Vx02T6",
       "appleMusic": "https://music.apple.com/jp/song/%E7%94%9F%E3%81%8D%E3%82%8B-feat-%E5%8F%AF%E4%B8%8D/1577298685",
       "youtubeMusic": "https://music.youtube.com/watch?v=_3oqwklUSQ4&si=c-Rfy5zUQTpcc1mB",
-      "lyrics": "https://linkco.re/2PCCmyPA?lang=ja"
+      "lyrics": ""
     },
     "tags": ["可不"],
     "genres": ["バラード", "ピアノ"],
@@ -39,7 +39,7 @@
       "spotify": "https://open.spotify.com/intl-ja/track/38mUTswfszVFQ952r89AP8",
       "appleMusic": "",
       "youtubeMusic": "https://music.youtube.com/watch?v=nHGW_wUfqkQ&si=iJyhmV5dIkIiZWQM",
-      "lyrics": ""
+      "lyrics": "https://utaten.com/lyric/jb51202055/"
     },
     "tags": ["初音ミク"],
     "genres": ["ロック", "和風"],
@@ -63,7 +63,7 @@
       "youtube": "https://www.youtube.com/watch?v=hxSg2Ioz3LM",
       "niconico": "https://www.nicovideo.jp/watch/sm31685272",
       "spotify": "https://open.spotify.com/intl-ja/track/2Rn8WVUI9l4SkzjbfISX7p",
-      "appleMusic": "https://music.apple.com/jp/song/%E3%83%92%E3%83%90%E3%83%8A-reloaded/1801477850",
+      "appleMusic": "",
       "youtubeMusic": "https://music.youtube.com/watch?v=hxSg2Ioz3LM&si=mRdkFApcqBUBmiUa",
       "lyrics": ""
     },
@@ -89,7 +89,7 @@
       "youtube": "https://www.youtube.com/watch?v=PqJNc9KVIZE",
       "niconico": "",
       "spotify": "https://open.spotify.com/intl-ja/track/6kBNaF6seD0JqFl4aBJ55e",
-      "appleMusic": "https://music.apple.com/us/album/tell-your-world-feat-hatsune-miku-single/491291344",
+      "appleMusic": "",
       "youtubeMusic": "https://music.youtube.com/watch?v=4n94ukt15qg&si=u-HaZGsCwY3htpWK",
       "lyrics": ""
     },
@@ -115,7 +115,7 @@
       "youtube": "",
       "niconico": "https://www.nicovideo.jp/watch/sm1715919",
       "spotify": "",
-      "appleMusic": "https://music.apple.com/jp/song/%E3%83%A1%E3%83%AB%E3%83%88-miku-expo-2014-in-indonesia-live/925583034",
+      "appleMusic": "",
       "youtubeMusic": "",
       "lyrics": ""
     },
@@ -217,7 +217,7 @@
     "summary": "独特なリズムと中毒性のあるメロディが特徴の楽曲",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=HOz-9FzIDf0",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm11809611",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -424,8 +424,8 @@
     "released": "2020-08-02",
     "summary": "ダークな電子音と中毒性のあるメロディが特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=cm-l2h6GB8Q",
+      "niconico": "https://www.nicovideo.jp/watch/sm37287661",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -528,7 +528,7 @@
     "released": "2020-04-13",
     "summary": "軽快なギターサウンドとキャッチーなメロディが特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=dHXC_ahjtEE",
       "niconico": "https://www.nicovideo.jp/watch/sm36668789",
       "spotify": "",
       "appleMusic": "",
@@ -554,7 +554,7 @@
     "released": "2021-06-05",
     "summary": "独特なリズムと切なく中毒性のあるメロディが特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=9QLT1Aw_45s",
       "niconico": "https://www.nicovideo.jp/watch/sm38833751",
       "spotify": "",
       "appleMusic": "",
@@ -737,7 +737,7 @@
     "summary": "軽快なピアノの音色と孤独をテーマにした歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm11559163",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -1022,7 +1022,7 @@
     "released": "2016-11-18",
     "summary": "軽快なリズムと恋愛のすれ違いや葛藤を描いた歌詞が特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=8pGRdRhjX3o",
       "niconico": "https://www.nicovideo.jp/watch/sm30067009",
       "spotify": "",
       "appleMusic": "",
@@ -1048,7 +1048,7 @@
     "released": "2016-01-08",
     "summary": "力強いギターサウンドと疾走感のあるメロディが特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=KushW6zvazM",
       "niconico": "https://www.nicovideo.jp/watch/sm27965309",
       "spotify": "",
       "appleMusic": "",
@@ -1075,7 +1075,7 @@
     "summary": "力強いギターサウンドと人とのつながりを描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm8061508",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -1101,7 +1101,7 @@
     "summary": "明るく優しいメロディと感謝や愛を伝える歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm7696158",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -1127,7 +1127,7 @@
     "summary": "切ないメロディと恋愛に対する弱さや葛藤を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm10393864",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -1179,7 +1179,7 @@
     "summary": "テンポの速いロックサウンドと畳みかけるような歌声が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm8082467",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -1334,8 +1334,8 @@
     "released": "2011-08-14",
     "summary": "激しいギターサウンドと力強く感情的な歌声が特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=eSI7RsjZy1E",
+      "niconico": "https://www.nicovideo.jp/watch/sm15308214",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -1386,7 +1386,7 @@
     "released": "2016-06-19",
     "summary": "勢いのあるギターサウンドと皮肉の効いた歌詞が特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=u5mHVUwDf_0",
       "niconico": "https://www.nicovideo.jp/watch/sm29081909",
       "spotify": "",
       "appleMusic": "",
@@ -1439,7 +1439,7 @@
     "summary": "華やかな旋律と王女を中心に展開する物語性のある歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm2916956",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -1465,7 +1465,7 @@
     "summary": "切ないメロディと忠誠を描いた物語性のある歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm3133304",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -1698,8 +1698,8 @@
     "released": "2011-01-23",
     "summary": "勢いのあるギターと歯切れのよい歌声が特徴の楽曲",
     "links": {
-      "youtube": "https://www.youtube.com/watch?v=0RU_05zpETo",
-      "niconico": "https://www.nicovideo.jp/watch/sm13386216",
+      "youtube": "",
+      "niconico": "",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2011,7 +2011,7 @@
     "summary": "勢いのあるギターサウンドとテンポの速い歌声が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm34963198",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2036,7 +2036,7 @@
     "released": "2019-12-20",
     "summary": "軽快なリズムと勢いのあるメロディが特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=E1PGiyRjqkU",
       "niconico": "https://www.nicovideo.jp/watch/sm36109943",
       "spotify": "",
       "appleMusic": "",
@@ -2062,8 +2062,8 @@
     "released": "2020-04-26",
     "summary": "ダークな電子音と力強い歌声が特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=wp9Z2wZ-2bs",
+      "niconico": "https://www.nicovideo.jp/watch/sm36731216",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2089,7 +2089,7 @@
     "summary": "軽快な電子音と繰り返しの多いキャッチーなメロディが特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "https://www.nicovideo.jp/watch/sm37441963",
+      "niconico": "",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2114,8 +2114,8 @@
     "released": "2015-08-08",
     "summary": "力強いギターサウンドと自己への葛藤を描いた歌詞が特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=6mCmR2gGgho",
+      "niconico": "https://www.nicovideo.jp/watch/sm26885931",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2140,8 +2140,8 @@
     "released": "2018-02-12",
     "summary": "疾走感のあるロックサウンドと切ないメロディが特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=hZFBTnzKa54",
+      "niconico": "https://www.nicovideo.jp/watch/sm32727744",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2192,7 +2192,7 @@
     "released": "2016-08-26",
     "summary": "穏やかなメロディと日常の小さな幸せを描いた歌詞が特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=PLevj9bdRRA",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
@@ -2219,7 +2219,7 @@
     "summary": "テンポの速いロックサウンドと畳みかける歌声が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm18511216",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2375,7 +2375,7 @@
     "summary": "疾走感のあるギターサウンドと力強い歌声が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm18406343",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2400,8 +2400,8 @@
     "released": "2013-09-02",
     "summary": "爽やかなギターサウンドと夏の思い出を描いた歌詞が特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=qB4xRKllyeI",
+      "niconico": "https://www.nicovideo.jp/watch/sm21737751",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2557,7 +2557,7 @@
     "summary": "軽快なピアノの音色と切ないメロディが特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm29610327",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2583,7 +2583,7 @@
     "summary": "落ち着いた曲調と切なく伸びやかなメロディが特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm31680050",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2661,7 +2661,7 @@
     "summary": "疾走感のあるギターサウンドと力強いメロディが特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm33009959",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2686,8 +2686,8 @@
     "released": "2014-03-27",
     "summary": "爽やかなギターサウンドと前向きなメロディが特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=sFhKP57Nk1U",
+      "niconico": "https://www.nicovideo.jp/watch/sm23189603",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2816,7 +2816,7 @@
     "released": "2010-11-22",
     "summary": "明るい電子音と二人の歌声の掛け合いが特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=xOKplMgHxxA",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
@@ -2869,7 +2869,7 @@
     "summary": "軽快な電子音と鏡音リン・レンの掛け合いが特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "https://www.nicovideo.jp/watch/sm13612500",
+      "niconico": "",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2921,7 +2921,7 @@
     "summary": "幻想的な曲調と物語を感じさせる歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm11264170",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -2972,7 +2972,7 @@
     "released": "2018-07-01",
     "summary": "疾走感のあるリズムと二人の歌声の掛け合いが特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=ZMj07n9PDxk",
       "niconico": "https://www.nicovideo.jp/watch/sm33454146",
       "spotify": "",
       "appleMusic": "",
@@ -3154,8 +3154,8 @@
     "released": "2016-05-27",
     "summary": "軽快な電子音と繰り返しの多いメロディが特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=FOvfM0fe-FE",
+      "niconico": "https://www.nicovideo.jp/watch/sm28929186",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -3232,7 +3232,7 @@
     "released": "2021-08-29",
     "summary": "跳ねる電子音と揺れるような歌声が特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=2b1IexhKPz4",
       "niconico": "https://www.nicovideo.jp/watch/sm39257413",
       "spotify": "",
       "appleMusic": "",
@@ -3414,8 +3414,8 @@
     "released": "2022-01-09",
     "summary": "軽快な電子音と二人の歌声の掛け合いが特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=M9moY0hEJRE",
+      "niconico": "https://www.nicovideo.jp/watch/sm39875801",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -3440,8 +3440,8 @@
     "released": "2021-02-13",
     "summary": "ダークな電子音とキャッチーなメロディが特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=dgS6HvEohsw",
+      "niconico": "https://www.nicovideo.jp/watch/sm38268550",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -3467,7 +3467,7 @@
     "summary": "力強いギターサウンドと疾走感のあるメロディが特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm35070488",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -3519,7 +3519,7 @@
     "summary": "軽快なリズムと恋愛の葛藤を描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm34812268",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -3545,7 +3545,7 @@
     "summary": "明るい歌声と跳ねるビートが特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "https://www.nicovideo.jp/watch/sm38387707",
+      "niconico": "",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -3727,7 +3727,7 @@
     "summary": "爽やかなギターサウンドと切ないメロディが特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm9189786",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -3779,7 +3779,7 @@
     "summary": "疾走感のあるメロディと前向きな気持ちを描いた歌詞が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm10150980",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -3960,7 +3960,7 @@
     "released": "2012-08-15",
     "summary": "力強いギターサウンドと創作への思いを描いた歌詞が特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=iOFZKwv_LfA",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
@@ -4038,7 +4038,7 @@
     "released": "2012-09-02",
     "summary": "力強いギターサウンドと二人の歌声の掛け合いが特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=xauTD6nRMio",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
@@ -4143,7 +4143,7 @@
     "summary": "幻想的な電子音とゆったりとした高音が特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm4141643",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -4194,7 +4194,7 @@
     "released": "2014-02-20",
     "summary": "華やかな電子音と弾むようなリズムが特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=zweVJrnE1uY",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
@@ -4276,7 +4276,7 @@
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
-      "youtubeMusic": "",
+      "youtubeMusic": "https://music.youtube.com/watch?v=oDk0_huHL0M",
       "lyrics": ""
     },
     "tags": ["初音ミク"],
@@ -4481,7 +4481,7 @@
     "summary": "めまぐるしく交代する三つの歌声と勢いのある曲調が特徴の楽曲",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=vY8iwpN3GXQ",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm42983761",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -4793,7 +4793,7 @@
     "summary": "クラシカルな旋律と男女の歌声の重なりが特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "https://www.nicovideo.jp/watch/sm4410647",
+      "niconico": "",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -4871,7 +4871,7 @@
     "summary": "ジャズ風の曲調と大人っぽいメロディが特徴の楽曲",
     "links": {
       "youtube": "",
-      "niconico": "https://www.nicovideo.jp/watch/sm10122021",
+      "niconico": "",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -4922,8 +4922,8 @@
     "released": "2013-10-08",
     "summary": "明るいメロディと感謝の気持ちを伝える歌詞が特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=KgpROErtiBY",
+      "niconico": "https://www.nicovideo.jp/watch/sm21986543",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -4949,7 +4949,7 @@
     "summary": "軽やかな歌声と明るいメロディが特徴の楽曲",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=WptXk39wiIQ",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm33965071",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -4974,8 +4974,8 @@
     "released": "2022-05-27",
     "summary": "軽快な電子音と感謝や愛を伝える歌詞が特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=aHNWL7MBXoc",
+      "niconico": "https://www.nicovideo.jp/watch/sm40510213",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -5000,8 +5000,8 @@
     "released": "2026-02-14",
     "summary": "明るいメロディと感謝をテーマにした歌詞が特徴の楽曲",
     "links": {
-      "youtube": "",
-      "niconico": "",
+      "youtube": "https://www.youtube.com/watch?v=hK82hfN_ymQ",
+      "niconico": "https://www.nicovideo.jp/watch/sm45938997",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -5052,8 +5052,8 @@
     "released": "2022-11-19",
     "summary": "軽やかなピアノと柔らかな歌声が特徴の楽曲",
     "links": {
-      "youtube": "https://www.youtube.com/watch?v=7xht3kQO_TM",
-      "niconico": "",
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm41383081",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -5078,8 +5078,8 @@
     "released": "2018-01-04",
     "summary": "流れるようなピアノと澄んだ歌声が特徴の楽曲",
     "links": {
-      "youtube": "https://www.youtube.com/watch?v=qtuX4cHk-vE",
-      "niconico": "https://www.nicovideo.jp/watch/sm32528864",
+      "youtube": "",
+      "niconico": "",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -5104,8 +5104,8 @@
     "released": "2022-01-15",
     "summary": "軽快なピアノと二つの歌声が特徴の楽曲",
     "links": {
-      "youtube": "https://www.youtube.com/watch?v=f6TytcA47rI",
-      "niconico": "https://www.nicovideo.jp/watch/sm39889004",
+      "youtube": "",
+      "niconico": "",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -5130,12 +5130,12 @@
     "released": "2021-12-03",
     "summary": "繊細な歌声と切ないメロディが特徴の楽曲",
     "links": {
-      "youtube": "https://www.youtube.com/watch?v=Yd8P4K7pQ6A",
+      "youtube": "",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
-      "lyrics": "https://linkco.re/7gaxnmdB?lang=ja"
+      "lyrics": ""
     },
     "tags": ["可不"],
     "genres": ["バラード", "ピアノ"],
@@ -5156,7 +5156,7 @@
     "released": "2021-08-15",
     "summary": "静かな伴奏と息を含んだ歌声が特徴の楽曲",
     "links": {
-      "youtube": "https://www.youtube.com/watch?v=_h4Rv2pthT8",
+      "youtube": "",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
@@ -5208,12 +5208,12 @@
     "released": "2026-05-03",
     "summary": "軽快なメロディと三つの歌声が特徴の楽曲",
     "links": {
-      "youtube": "https://www.youtube.com/watch?v=G3eFI29xvJQ",
+      "youtube": "",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
-      "lyrics": "https://linkco.re/psfXFPrB/songs/4704259/lyrics?lang=ja"
+      "lyrics": ""
     },
     "tags": ["重音テト", "可不", "初音ミク"],
     "genres": ["ポップス", "エレクトロポップ", "ダンスミュージック"],
@@ -5234,7 +5234,7 @@
     "released": "2026-05-25",
     "summary": "歯切れのよい歌声と跳ねる電子音が特徴の楽曲",
     "links": {
-      "youtube": "https://www.youtube.com/watch?v=T24rF_x0TmQ",
+      "youtube": "",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
@@ -5261,7 +5261,7 @@
     "summary": "静かなピアノと穏やかな歌声が特徴の楽曲",
     "links": {
       "youtube": "https://www.youtube.com/watch?v=340OXvocRMM",
-      "niconico": "",
+      "niconico": "https://www.nicovideo.jp/watch/sm41536168",
       "spotify": "",
       "appleMusic": "",
       "youtubeMusic": "",
@@ -5286,7 +5286,7 @@
     "released": "2022-02-19",
     "summary": "柔らかな歌声とゆったりとした曲調が特徴の楽曲",
     "links": {
-      "youtube": "https://www.youtube.com/watch?v=8eHDGWOFgm8",
+      "youtube": "",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
@@ -5312,7 +5312,7 @@
     "released": "2026-03-28",
     "summary": "切ないメロディと感情のこもった力強い歌声が特徴の楽曲",
     "links": {
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=Ficg3iAOUp8",
       "niconico": "",
       "spotify": "",
       "appleMusic": "",
