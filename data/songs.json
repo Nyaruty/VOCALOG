@@ -5034,7 +5034,7 @@
       "lyrics": ""
     },
     "tags": ["初音ミク"],
-    "genres": ["エレクトロポップ"],
+    "genres": ["エレクトロポップ", "EDM"],
     "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
@@ -5216,8 +5216,8 @@
       "lyrics": "https://linkco.re/psfXFPrB/songs/4704259/lyrics?lang=ja"
     },
     "tags": ["重音テト", "可不", "初音ミク"],
-    "genres": ["ポップス"],
-    "recommendTags": ["かわいい", "中毒性"],
+    "genres": ["ポップス", "エレクトロポップ", "ダンスミュージック"],
+    "recommendTags": ["明るい", "かわいい", "エモい", "中毒性"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-12",
@@ -5242,8 +5242,8 @@
       "lyrics": ""
     },
     "tags": ["重音テト"],
-    "genres": ["エレクトロポップ"],
-    "recommendTags": ["中毒性"],
+    "genres": ["ロック", "エレクトロポップ"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-12",
