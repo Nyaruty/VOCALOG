@@ -4,6 +4,7 @@
   "items": {
     "type": "object",
     "properties": {
+      "publicationStatus": {"enum": ["published", "unverified", "private", "notApplicable"]},
       "id": {
         "type": "string",
         "pattern": "^[a-z][A-Za-z0-9]*$"
@@ -139,6 +140,7 @@
       }
     },
     "required": [
+      "publicationStatus",
       "id",
       "name",
       "nameKana",
