@@ -238,5 +238,20 @@
       "wikipedia": "https://ja.wikipedia.org/wiki/巡音ルカ"
     },
     "publicationStatus": "published"
+  },
+  {
+    "id": "yuzukiyukari",
+    "name": "結月ゆかり",
+    "nameKana": "ゆづきゆかり",
+    "voiceSystems": ["VOCALOID3", "VOCALOID4", "CeVIO AI", "VoiSona", "VOCALOID6 AI"],
+    "voiceProvider": "石黒千尋",
+    "released": "2011-12-22",
+    "developer": "VOCALOMAKETS",
+    "summary": "落ち着いた柔らかな歌声と豊かな表現力が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://vocalomakets.com/gallery-yukari",
+      "wikipedia": "https://ja.wikipedia.org/wiki/結月ゆかり"
+    },
+    "publicationStatus": "published"
   }
 ]
