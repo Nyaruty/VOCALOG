@@ -11,7 +11,8 @@
     "links": {
       "official": "https://ia-aria.com",
       "wikipedia": "https://ja.wikipedia.org/wiki/IA_-ARIA_ON_THE_PLANETES-"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "otomachiuna",
@@ -25,7 +26,8 @@
     "links": {
       "official": "https://otomachiuna.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/音街ウナ"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "kaaiyuki",
@@ -39,7 +41,8 @@
     "links": {
       "official": "https://www.ah-soft.com/vocaloid/yuki",
       "wikipedia": "https://ja.wikipedia.org/wiki/歌愛ユキ"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "kaito",
@@ -53,7 +56,8 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov3",
       "wikipedia": "https://ja.wikipedia.org/wiki/KAITO"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "kagaminerin",
@@ -67,7 +71,8 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
       "wikipedia": "https://ja.wikipedia.org/wiki/鏡音リン・レン"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "kagaminelen",
@@ -81,7 +86,8 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt",
       "wikipedia": "https://ja.wikipedia.org/wiki/鏡音リン・レン"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "kasaneteto",
@@ -95,7 +101,8 @@
     "links": {
       "official": "https://kasaneteto.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/重音テト"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "kafu",
@@ -109,7 +116,8 @@
     "links": {
       "official": "https://kaf-u.kamitsubaki.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/可不"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "kamuigakupo",
@@ -123,7 +131,8 @@
     "links": {
       "official": "https://www.ssw.co.jp/products/vocaloid4/gackpoid",
       "wikipedia": "https://ja.wikipedia.org/wiki/がくっぽいど"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "gumi",
@@ -137,7 +146,8 @@
     "links": {
       "official": "https://www.ssw.co.jp/products/vocal/gumi",
       "wikipedia": "https://ja.wikipedia.org/wiki/メグッポイド"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "zundamon",
@@ -151,7 +161,8 @@
     "links": {
       "official": "https://zunko.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/東北ずん子・ずんだもんプロジェクト"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "sekai",
@@ -165,7 +176,8 @@
     "links": {
       "official": "https://musical-isotope.kamitsubaki.jp/product/sekai",
       "wikipedia": "https://ja.wikipedia.org/wiki/星界_(CeVIO)"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "hatsunemiku",
@@ -179,7 +191,8 @@
     "links": {
       "official": "https://piapro.net",
       "wikipedia": "https://ja.wikipedia.org/wiki/初音ミク"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "flower",
@@ -193,7 +206,8 @@
     "links": {
       "official": "https://www.gynoid.co.jp",
       "wikipedia": "https://ja.wikipedia.org/wiki/V_flower"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "meiko",
@@ -207,7 +221,8 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3",
       "wikipedia": "https://ja.wikipedia.org/wiki/MEIKO"
-    }
+    },
+    "publicationStatus": "published"
   },
   {
     "id": "megurineluka",
@@ -221,6 +236,7 @@
     "links": {
       "official": "https://ec.crypton.co.jp/pages/prod/virtualsinger/lukav4x",
       "wikipedia": "https://ja.wikipedia.org/wiki/巡音ルカ"
-    }
+    },
+    "publicationStatus": "published"
   }
 ]

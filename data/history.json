@@ -4,174 +4,199 @@
     "title": "MEIKO 発売",
     "summary": "2004年11月5日、クリプトン・フューチャー・メディアより「MEIKO」が発売。初代VOCALOIDエンジンを採用",
     "links": ["https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3"],
-    "date": "2004-11-05"
+    "date": "2004-11-05",
+    "publicationStatus": "published"
   },
   {
     "id": "kaito",
     "title": "KAITO 発売",
     "summary": "2006年2月17日、クリプトン・フューチャー・メディアより「KAITO」が発売。初代VOCALOIDエンジンを採用",
     "links": ["https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov3"],
-    "date": "2006-02-17"
+    "date": "2006-02-17",
+    "publicationStatus": "published"
   },
   {
     "id": "hatsunemiku",
     "title": "初音ミク 発売",
     "summary": "2007年8月31日、クリプトン・フューチャー・メディアより「初音ミク」が発売。VOCALOID2エンジンを採用",
     "links": ["https://piapro.net"],
-    "date": "2007-08-31"
+    "date": "2007-08-31",
+    "publicationStatus": "published"
   },
   {
     "id": "meltniconico",
     "title": "ryo「メルト」ニコニコ公開",
     "summary": "2007年12月07日、ニコニコにて「メルト（feat. 初音ミク）」公開",
     "links": ["https://www.nicovideo.jp/watch/sm1715919"],
-    "date": "2007-12-07"
+    "date": "2007-12-07",
+    "publicationStatus": "published"
   },
   {
     "id": "kagaminerinkagaminelen",
     "title": "鏡音リン・レン 発売",
     "summary": "2007年12月27日、クリプトン・フューチャー・メディアより「鏡音リン・レン」が発売。VOCALOID2エンジンを採用",
     "links": ["https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlennt"],
-    "date": "2007-12-27"
+    "date": "2007-12-27",
+    "publicationStatus": "published"
   },
   {
     "id": "kasaneteto",
     "title": "重音テト 公開",
     "summary": "2008年4月1日、エイプリルフール企画として「重音テト」が公開",
     "links": ["https://kasaneteto.jp"],
-    "date": "2008-04-01"
+    "date": "2008-04-01",
+    "publicationStatus": "published"
   },
   {
     "id": "kamuigakupo",
     "title": "神威がくぽ 発売",
     "summary": "2008年7月31日、インターネット株式会社より「神威がくぽ（Gackpoid）」が発売。VOCALOID2エンジンを採用",
     "links": ["https://www.ssw.co.jp/products/vocaloid4/gackpoid"],
-    "date": "2008-07-31"
+    "date": "2008-07-31",
+    "publicationStatus": "published"
   },
   {
     "id": "megurineluka",
     "title": "巡音ルカ 発売",
     "summary": "2009年1月30日、クリプトン・フューチャー・メディアより「巡音ルカ」が発売。VOCALOID2エンジンを採用",
     "links": ["https://ec.crypton.co.jp/pages/prod/virtualsinger/lukav4x"],
-    "date": "2009-01-30"
+    "date": "2009-01-30",
+    "publicationStatus": "published"
   },
   {
     "id": "gumi",
     "title": "GUMI 発売",
     "summary": "2009年6月26日、インターネット株式会社より「Megpoid（GUMI）」が発売。VOCALOID2エンジンを採用",
     "links": ["https://www.ssw.co.jp/products/vocal/gumi"],
-    "date": "2009-06-26"
+    "date": "2009-06-26",
+    "publicationStatus": "published"
   },
   {
     "id": "kaaiyuki",
     "title": "歌愛ユキ 発売",
     "summary": "2009年12月4日、AH-Softwareより「歌愛ユキ」が発売。VOCALOID2エンジンを採用",
     "links": ["https://www.ah-soft.com/vocaloid/yuki"],
-    "date": "2009-12-04"
+    "date": "2009-12-04",
+    "publicationStatus": "published"
   },
   {
     "id": "senbonzakuraniconico",
     "title": "黒うさP「千本桜」ニコニコ公開",
     "summary": "2011年9月17日、ニコニコにて「千本桜（feat. 初音ミク）」公開",
     "links": ["https://www.nicovideo.jp/watch/sm15630734"],
-    "date": "2011-09-17"
+    "date": "2011-09-17",
+    "publicationStatus": "published"
   },
   {
     "id": "ia",
     "title": "IA 発売",
     "summary": "2012年1月27日、1st PLACEより「IA -ARIA ON THE PLANETES-」が発売。VOCALOID3エンジンを採用",
     "links": ["https://ia-aria.com"],
-    "date": "2012-01-27"
+    "date": "2012-01-27",
+    "publicationStatus": "published"
   },
   {
     "id": "tellyourworldyoutube",
     "title": "kz「Tell Your World」YouTube公開",
     "summary": "2012年3月12日、YouTubeにて「Tell Your World（feat. 初音ミク）」公開",
     "links": ["https://www.youtube.com/watch?v=PqJNc9KVIZE"],
-    "date": "2012-03-12"
+    "date": "2012-03-12",
+    "publicationStatus": "published"
   },
   {
     "id": "flower",
     "title": "v flower 発売",
     "summary": "2014年5月9日、ガイノイドより「v flower」が発売。VOCALOID3エンジンを採用",
     "links": ["https://www.gynoid.co.jp"],
-    "date": "2014-05-09"
+    "date": "2014-05-09",
+    "publicationStatus": "published"
   },
   {
     "id": "senbonzakurayoutube",
     "title": "黒うさP「千本桜」YouTube公開",
     "summary": "2014年12月2日、YouTubeにて「千本桜（feat. 初音ミク）」公開",
     "links": ["https://www.youtube.com/watch?v=shs0rAiwsGQ"],
-    "date": "2014-12-02"
+    "date": "2014-12-02",
+    "publicationStatus": "published"
   },
   {
     "id": "otomachiuna",
     "title": "音街ウナ 発売",
     "summary": "2016年7月30日、株式会社インターネットより「音街ウナ」が発売。VOCALOID4エンジンを採用",
     "links": ["https://otomachiuna.jp"],
-    "date": "2016-07-30"
+    "date": "2016-07-30",
+    "publicationStatus": "published"
   },
   {
     "id": "hibanayoutube",
     "title": "DECO*27「ヒバナ」YouTube公開",
     "summary": "2017年8月4日、YouTubeにて「ヒバナ（feat. 初音ミク）」公開",
     "links": ["https://www.youtube.com/watch?v=hxSg2Ioz3LM"],
-    "date": "2017-08-04"
+    "date": "2017-08-04",
+    "publicationStatus": "published"
   },
   {
     "id": "hibananiconico",
     "title": "DECO*27「ヒバナ」ニコニコ公開",
     "summary": "2017年8月4日、ニコニコにて「ヒバナ（feat. 初音ミク）」公開",
     "links": ["https://www.nicovideo.jp/watch/sm31685272"],
-    "date": "2017-08-04"
+    "date": "2017-08-04",
+    "publicationStatus": "published"
   },
   {
     "id": "kafu",
     "title": "可不 発売",
     "summary": "2021年7月7日、音楽的同位体プロジェクトより「可不（KAFU）」が発売。CeVIO AIエンジンを採用",
     "links": ["https://kaf-u.kamitsubaki.jp"],
-    "date": "2021-07-07"
+    "date": "2021-07-07",
+    "publicationStatus": "published"
   },
   {
     "id": "ikiruyoutube",
     "title": "水野あつ「生きる」YouTube公開",
     "summary": "2021年7月22日、YouTubeにて「生きる（feat. 可不）」公開",
     "links": ["https://www.youtube.com/watch?v=91R2hdV_-aQ"],
-    "date": "2021-07-22"
+    "date": "2021-07-22",
+    "publicationStatus": "published"
   },
   {
     "id": "ikiruniconico",
     "title": "水野あつ「生きる」ニコニコ公開",
     "summary": "2021年7月22日、ニコニコにて「生きる（feat. 可不）」公開",
     "links": ["https://www.nicovideo.jp/watch/sm39067316"],
-    "date": "2021-07-22"
+    "date": "2021-07-22",
+    "publicationStatus": "published"
   },
   {
     "id": "zundamon",
     "title": "ずんだもん 公開",
     "summary": "2021年8月、無料音声合成ソフト「VOICEVOX」の音声として「ずんだもん」が公開",
     "links": ["https://zunko.jp"],
-    "date": "2021-08-01"
+    "date": "2021-08-01",
+    "publicationStatus": "published"
   },
   {
     "id": "sekai",
     "title": "星界 発売",
     "summary": "2022年5月20日、音楽的同位体プロジェクトより「星界（SEKAI）」が発売。CeVIO AIエンジンを採用",
     "links": ["https://musical-isotope.kamitsubaki.jp/product/sekai"],
-    "date": "2022-05-20"
+    "date": "2022-05-20",
+    "publicationStatus": "published"
   },
   {
     "id": "rokiyoutube",
     "title": "みきとP「ロキ」YouTube公開",
     "summary": "2021年7月22日、YouTubeにて「ロキ（feat. 鏡音リン・鏡音レン）」公開",
     "links": ["https://www.youtube.com/watch?v=Xg-qfsKN2_E"],
-    "date": "2018-02-27"
+    "date": "2018-02-27",
+    "publicationStatus": "published"
   },
   {
     "id": "rokiniconico",
     "title": "みきとP「ロキ」ニコニコ公開",
     "summary": "2021年7月22日、ニコニコにて「ロキ（feat. 鏡音リン・鏡音レン）」公開",
     "links": ["https://www.nicovideo.jp/watch/sm32798041"],
-    "date": "2018-02-27"
+    "date": "2018-02-27",
+    "publicationStatus": "published"
   }
 ]
