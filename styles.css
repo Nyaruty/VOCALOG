@@ -356,7 +356,7 @@ html {
   .producerControls .input,
   .historyControls .input{ padding-inline:6px; }
   .producerControls select,
-  .historyControls select{ padding:12px 32px 12px 6px; }
+  .historyControls select{ padding:12px 32px 12px 12px; }
 }
 
 
