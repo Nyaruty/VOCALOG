@@ -40,6 +40,7 @@ export async function loadJson(path) {
       && (key !== "vocals" || data.every(vocal => Array.isArray(vocal?.voiceSystems) && vocal.voiceSystems.length > 0 && vocal.voiceSystems.every(name => typeof name === "string" && name.trim())))
   if (!valid) throw new Error("データ形式が異なります")
   if (key === "songs") return data.map(normalizeSong).filter(song => song.publicationStatus === "published")
+  if (["producers", "vocals", "history"].includes(key)) return data.filter(row => row.publicationStatus === "published")
   return data
 }
 
