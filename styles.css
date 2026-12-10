@@ -354,7 +354,7 @@ html {
 
 @media (max-width:899px){
   .producerControls .input,
-  .historyControls .input{ padding-inline:6px; }
+  .historyControls .input{ padding-inline:12px; }
   .producerControls select,
   .historyControls select{ padding:12px 32px 12px 12px; }
 }
