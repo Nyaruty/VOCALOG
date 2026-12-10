@@ -1502,5 +1502,21 @@
       "youtubeMusic": "https://music.youtube.com/@GigaVideos",
       "x": "https://x.com/GigaMozuku"
     }
+  },
+  {
+    "id": "lamazep",
+    "name": "ラマーズP",
+    "nameKana": "らまーずぴー",
+    "aliases": ["ゴジマジP"],
+    "debuted": "2008",
+    "summary": "かわいらしいメロディと中毒性のあるリズムが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    }
   }
 ]
