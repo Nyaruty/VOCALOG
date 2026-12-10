@@ -10,8 +10,8 @@ const site = new URL('https://' + (await read('CNAME')).trim())
 const staticPaths = ['', 'producers.html', 'vocals.html', 'history.html', 'new.html', 'recommend.html', 'request.html', 'contact.html']
 const detailPaths = [
   ...datasets.songs.filter(song => (song.publicationStatus ?? 'published') === 'published').map(song => ['song', song]),
-  ...datasets.producers.map(producer => ['producer', producer]),
-  ...datasets.vocals.map(vocal => ['vocal', vocal])
+  ...datasets.producers.filter(row => row.publicationStatus === "published").map(producer => ['producer', producer]),
+  ...datasets.vocals.filter(row => row.publicationStatus === "published").map(vocal => ['vocal', vocal])
 ].map(([page, row]) => page + '.html?id=' + encodeURIComponent(row.id))
 const urls = [...staticPaths, ...detailPaths].map(path => '  <url><loc>' + new URL(path, site).href + '</loc></url>')
 await write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
