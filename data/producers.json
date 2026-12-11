@@ -1630,5 +1630,22 @@
       "x": ""
     },
     "publicationStatus": "published"
+  },
+  {
+    "id": "crusher",
+    "name": "Crusher",
+    "nameKana": "くらっしゃー",
+    "aliases": ["Crusher-P"],
+    "debuted": "2010",
+    "summary": "重厚な電子音と英語の歌詞を用いた楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
   }
 ]
