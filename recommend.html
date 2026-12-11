@@ -2,6 +2,12 @@
 <html lang="ja" data-theme="light">
 <head>
   <meta charset="utf-8" />
+  <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vocalog-theme')==='dark'?'dark':'light')}catch(e){}</script>
+  <style>html{background:#fff2f8;color-scheme:light}html[data-theme="dark"]{background:#211530;color-scheme:dark}select{-webkit-appearance:none;appearance:none}
+@view-transition { navigation: auto; }
+::view-transition-group(root), ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+::view-transition-old(root) { display: none; }
+</style>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="VOCALOGのおすすめ曲を特徴で絞り込めます。">
   <link rel="canonical" href="https://vocalog.jp/recommend.html">
@@ -14,8 +20,6 @@
   <link rel="modulepreload" href="./app.js">
   <link rel="modulepreload" href="./catalog.js">
   <link rel="modulepreload" href="./recommend.js">
-  <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vocalog-theme')==='dark'?'dark':'light')}catch(e){}</script>
-  <style>html{background:#fff2f8}html[data-theme="dark"]{background:#211530}select{-webkit-appearance:none;appearance:none}</style>
   <script defer src="./theme.js"></script>
   
   <link rel="stylesheet" href="./styles.css?v=performance-1" />
