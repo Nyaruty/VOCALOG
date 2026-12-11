@@ -198,5 +198,13 @@
     "links": ["https://www.nicovideo.jp/watch/sm32798041"],
     "date": "2018-02-27",
     "publicationStatus": "published"
+  },
+  {
+    "id": "yuzukiyukari",
+    "title": "結月ゆかり 発売",
+    "summary": "2011年12月22日、AH-Softwareより「結月ゆかり」が発売。VOCALOID3エンジンを採用",
+    "links": ["https://www.ah-soft.com/vocaloid/yukari"],
+    "date": "2011-12-22",
+    "publicationStatus": "published"
   }
 ]
