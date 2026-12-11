@@ -4862,32 +4862,6 @@
     "publicationStatus": "published"
   },
   {
-    "id": "eaasou",
-    "title": "え？あぁ、そう。",
-    "titleKana": "えあぁそう",
-    "producerIds": ["chouchoup"],
-    "vocalIds": ["hatsunemiku"],
-    "released": "2010-03-22",
-    "summary": "ジャズ風の曲調と大人っぽいメロディが特徴の楽曲",
-    "links": {
-      "youtube": "",
-      "niconico": "",
-      "spotify": "",
-      "appleMusic": "",
-      "youtubeMusic": "",
-      "lyrics": ""
-    },
-    "tags": ["初音ミク"],
-    "genres": ["ポップス", "ロック"],
-    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
-    "isRepresentative": true,
-    "recommended": false,
-    "addedWeek": "2026-11",
-    "isNewWeeklyPick": false,
-    "recommendedAddedDate": false,
-    "publicationStatus": "published"
-  },
-  {
     "id": "kimiironisomaru",
     "title": "君色に染まる",
     "titleKana": "きみいろにそまる",
@@ -4908,6 +4882,32 @@
     "recommendTags": ["明るい", "かわいい", "エモい", "初心者向け"],
     "isRepresentative": false,
     "recommended": false,
+    "addedWeek": "2026-11",
+    "isNewWeeklyPick": false,
+    "recommendedAddedDate": false,
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kimaguremercy",
+    "title": "気まぐれメルシィ",
+    "titleKana": "きまぐれめるしぃ",
+    "producerIds": ["hachiojip"],
+    "vocalIds": ["hatsunemiku"],
+    "released": "2016-06-03",
+    "summary": "華やかな電子音と軽快なダンスビートが特徴の楽曲",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "lyrics": ""
+    },
+    "tags": ["初音ミク"],
+    "genres": ["エレクトロポップ", "EDM", "ダンスミュージック"],
+    "recommendTags": ["明るい", "かわいい", "中毒性", "初心者向け"],
+    "isRepresentative": true,
+    "recommended": true,
     "addedWeek": "2026-11",
     "isNewWeeklyPick": false,
     "recommendedAddedDate": false,
@@ -5770,5 +5770,31 @@
     "isNewWeeklyPick": false,
     "recommendedAddedDate": false,
     "publicationStatus": "unverified"
-  }
+  },
+  {
+    "id": "eaasou",
+    "title": "え？あぁ、そう。",
+    "titleKana": "えあぁそう",
+    "producerIds": ["chouchoup"],
+    "vocalIds": ["hatsunemiku"],
+    "released": "2010-03-22",
+    "summary": "ジャズ風の曲調と大人っぽいメロディが特徴の楽曲",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "lyrics": ""
+    },
+    "tags": ["初音ミク"],
+    "genres": ["ポップス", "ロック"],
+    "recommendTags": ["かっこいい", "中毒性", "疾走感"],
+    "isRepresentative": true,
+    "recommended": false,
+    "addedWeek": "2027-02",
+    "isNewWeeklyPick": false,
+    "recommendedAddedDate": false,
+    "publicationStatus": "unverified"
+  },
 ]
