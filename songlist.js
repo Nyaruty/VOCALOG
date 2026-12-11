@@ -1,5 +1,5 @@
 import { headerHtml, norm, qs } from "./app.js"
-import { ja, loadCatalog, matchesSearch, newest, options, related, reportError, romanizeKana, searchAliases, searchWords, songCard } from "./catalog.js"
+import { ja, loadCatalog, searchKey, newest, options, related, reportError, romanizeKana, searchAliases, searchWords, songCard } from "./catalog.js"
 
 qs("header").innerHTML = headerHtml("songs")
 
@@ -10,14 +10,14 @@ async function main() {
   options(tag, config.tags)
   options(genre, config.genres)
   options(feature, config.recommendTags)
-  const search = new Map(songs.map(s => [s.id, norm([
+  const search = new Map(songs.map(s => [s.id, searchKey([
     s.title,s.titleEn,s.titleKana,romanizeKana(norm(s.titleKana)),s.id,...searchAliases(s),...(s.legacyIds || []),
     ...related(s.producerIds,producers).flatMap(searchWords),
     ...related(s.vocalIds,vocals).flatMap(searchWords)
   ].join(" "))]))
   function render() {
-    const word = norm(q.value.trim())
-    const rows = songs.filter(s => matchesSearch(search.get(s.id),word)
+    const word = searchKey(q.value.trim())
+    const rows = songs.filter(s => search.get(s.id).includes(word)
       && (!tag.value || s.tags.includes(tag.value))
       && (!genre.value || s.genres.includes(genre.value))
       && (!feature.value || s.recommendTags.includes(feature.value)))

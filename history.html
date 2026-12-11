@@ -9,7 +9,7 @@
 
   <script src="./theme.js"></script>
   
-  <link rel="stylesheet" href="./styles.css?v=select-arrows-3" />
+  <link rel="stylesheet" href="./styles.css?v=performance-1" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
 </head>
 <body>
@@ -18,9 +18,9 @@
   <main class="wrap">
     <div class="card">
       <div class="row historyControls">
-        <select id="year" aria-label="年で絞り込む">
+        <div class="selectWrap"><select id="year" aria-label="年で絞り込む">
           <option value="">全ての年</option>
-        </select>
+        </select></div>
         <input id="q" aria-label="出来事を検索" class="input" placeholder="出来事を検索" />
       </div>
       <p class="muted" id="count" role="status"></p>

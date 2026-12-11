@@ -9,7 +9,7 @@
 
   <script src="./theme.js"></script>
   
-  <link rel="stylesheet" href="./styles.css?v=select-arrows-3" />
+  <link rel="stylesheet" href="./styles.css?v=performance-1" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
 </head>
 <body>
@@ -25,9 +25,9 @@
     <section class="card">
       <div class="row recommendControls">
         <h3 class="title" style="margin:0;">全体のおすすめ</h3>
-        <select id="recTag" aria-label="特徴で絞り込む">
+        <div class="selectWrap"><select id="recTag" aria-label="特徴で絞り込む">
           <option value="" selected>特徴</option>
-        </select>
+        </select></div>
       </div>
       <p class="muted" id="tagHint" role="status"></p>
       <div id="tagList" class="grid"></div>

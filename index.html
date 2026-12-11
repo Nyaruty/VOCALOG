@@ -9,7 +9,7 @@
 
   <script src="./theme.js"></script>
   
-  <link rel="stylesheet" href="./styles.css?v=theme-center-1" />
+  <link rel="stylesheet" href="./styles.css?v=performance-1" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
 </head>
 <body>
@@ -19,16 +19,16 @@
     <div class="card songFilters">
       <input id="q" aria-label="楽曲を検索" class="input" placeholder="曲名／ボカロP／ボカロで検索" />
       <div class="row" style="margin-top:10px;">
-        <select id="sort" aria-label="並べ替え">
+        <div class="selectWrap"><select id="sort" aria-label="並べ替え">
   <option value="new">新しい順</option>
   <option value="old">古い順</option>
   <option value="kana">かな順</option>
-</select>
-        <select id="tag" aria-label="タグ">
+</select></div>
+        <div class="selectWrap"><select id="tag" aria-label="タグ">
           <option value="">タグ</option>
-        </select>
-        <select id="genre" aria-label="ジャンル"><option value="">ジャンル</option></select>
-        <select id="feature" aria-label="特徴"><option value="">特徴</option></select>
+        </select></div>
+        <div class="selectWrap"><select id="genre" aria-label="ジャンル"><option value="">ジャンル</option></select></div>
+        <div class="selectWrap"><select id="feature" aria-label="特徴"><option value="">特徴</option></select></div>
       </div>
       <p class="muted" id="count" role="status"></p>
     </div>
