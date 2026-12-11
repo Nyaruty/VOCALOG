@@ -429,6 +429,7 @@ html {
   }
 }
 
+/* Mobile select labels: keep the arrow clear and truncate long labels. */
 @media (max-width:899px){
   .selectWrap select{
     min-width:0;
@@ -438,4 +439,13 @@ html {
     text-overflow:ellipsis;
   }
   .selectWrap::after{ right:12px; }
+}
+
+/* Use a consistent Japanese-capable font for desktop menu options. */
+@media (min-width:900px){
+  select option{
+    font-family:"Yu Gothic UI", Meiryo, "Noto Sans JP", sans-serif;
+    font-size:16px;
+    line-height:1.5;
+  }
 }
