@@ -1647,5 +1647,22 @@
       "x": ""
     },
     "publicationStatus": "published"
+  },
+  {
+    "id": "hachiojip",
+    "name": "八王子P",
+    "nameKana": "はちおうじぴー",
+    "aliases": ["8#Prince"],
+    "debuted": "2009",
+    "summary": "華やかな電子音と軽快なダンスビートが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
   }
 ]
