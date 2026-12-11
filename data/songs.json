@@ -5744,5 +5744,31 @@
     "isNewWeeklyPick": false,
     "recommendedAddedDate": false,
     "publicationStatus": "unverified"
+  },
+  {
+    "id": "tenseiringo",
+    "title": "転生林檎",
+    "titleKana": "てんせいりんご",
+    "producerIds": ["pinocchiop"],
+    "vocalIds": ["hatsunemiku"],
+    "released": "2022-06-03",
+    "summary": "軽快な電子音と中毒性のあるメロディが特徴の楽曲",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "lyrics": ""
+    },
+    "tags": ["初音ミク"],
+    "genres": ["ポップス", "エレクトロポップ"],
+    "recommendTags": ["かっこいい", "中毒性", "初心者向け"],
+    "isRepresentative": true,
+    "recommended": false,
+    "addedWeek": "2027-02",
+    "isNewWeeklyPick": false,
+    "recommendedAddedDate": false,
+    "publicationStatus": "unverified"
   }
 ]
