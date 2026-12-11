@@ -429,7 +429,6 @@ html {
   }
 }
 
-/* Mobile select labels: keep the arrow clear and truncate long labels. */
 @media (max-width:899px){
   .selectWrap select{
     min-width:0;
@@ -439,13 +438,4 @@ html {
     text-overflow:ellipsis;
   }
   .selectWrap::after{ right:12px; }
-}
-
-/* Keep desktop select height independent of the selected label. */
-@media (min-width:900px){
-  select{
-    height:48px;
-    min-height:48px;
-    line-height:22px;
-  }
 }
