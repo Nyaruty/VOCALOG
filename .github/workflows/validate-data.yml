@@ -43,8 +43,9 @@ jobs:
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           mkdir _site
-          cp ./*.html ./*.js styles.css robots.txt sitemap.xml CNAME _site/
+          cp ./*.html ./*.js styles.css favicon.png robots.txt sitemap.xml CNAME _site/
           cp -R assets data _site/
+          node scripts/prerender.mjs _site
       - uses: actions/upload-pages-artifact@v4
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
