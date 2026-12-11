@@ -7,7 +7,7 @@
       "publicationStatus": {"enum": ["published", "unverified", "private", "notApplicable"]},
       "id": {
         "type": "string",
-        "pattern": "^[a-z][A-Za-z0-9]*$"
+        "pattern": "^[a-z0-9][A-Za-z0-9]*$"
       },
       "legacyIds": {
         "type": "array",
@@ -85,7 +85,8 @@
               },
               {
                 "type": "null"
-              }
+              },
+              {"const": ""}
             ]
           },
           "youtube": {
@@ -97,7 +98,8 @@
               },
               {
                 "type": "null"
-              }
+              },
+              {"const": ""}
             ]
           },
           "niconico": {
@@ -109,7 +111,8 @@
               },
               {
                 "type": "null"
-              }
+              },
+              {"const": ""}
             ]
           },
           "x": {
@@ -121,7 +124,8 @@
               },
               {
                 "type": "null"
-              }
+              },
+              {"const": ""}
             ]
           },
           "wikipedia": {
@@ -133,7 +137,8 @@
               },
               {
                 "type": "null"
-              }
+              },
+              {"const": ""}
             ]
           },
           "spotify": {
@@ -145,7 +150,8 @@
               },
               {
                 "type": "null"
-              }
+              },
+              {"const": ""}
             ]
           },
           "appleMusic": {
@@ -157,7 +163,8 @@
               },
               {
                 "type": "null"
-              }
+              },
+              {"const": ""}
             ]
           },
           "youtubeMusic": {
@@ -169,7 +176,8 @@
               },
               {
                 "type": "null"
-              }
+              },
+              {"const": ""}
             ]
           }
         },

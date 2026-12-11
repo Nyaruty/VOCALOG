@@ -7,7 +7,7 @@
       "publicationStatus": {"enum": ["published", "unverified", "private", "notApplicable"]},
       "id": {
         "type": "string",
-        "pattern": "^[a-z][A-Za-z0-9]*$"
+        "pattern": "^[a-z0-9][A-Za-z0-9]*$"
       },
       "legacyIds": {
         "type": "array",
@@ -144,7 +144,6 @@
       "id",
       "name",
       "nameKana",
-      "aliases",
       "summary",
       "released",
       "developer",
