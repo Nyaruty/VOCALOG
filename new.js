@@ -37,7 +37,7 @@ function groupByWeek(){
 
 function renderArchive(weeks, map, selectedWeek){
   if(weeks.length === 0){
-    archiveEl.innerHTML = `<div class="muted">まだ新着履歴がありません。</div>`
+    archiveEl.innerHTML = `<div class="muted">まだ新着履歴がありません</div>`
     return
   }
   archiveEl.innerHTML = weeks.map(wk=>{

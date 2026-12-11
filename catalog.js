@@ -75,7 +75,7 @@ export function searchKey(value) {
     .replace(/ou/g,"o").replace(/oo/g,"o").replace(/uu/g,"u").replace(/ii/g,"i")
 }
 export const matchesSearch = (target, query) => searchKey(target).includes(searchKey(query))
-export const empty = '<p class="muted">該当するデータはありません。</p>'
+export const empty = '<p class="muted">該当するデータはありません</p>'
 const isKanaOnly = value => /^[ぁ-ゖァ-ヺー・･／\/！!？?〜～、。\s]+$/.test(String(value || ""))
 export const reading = (name, nameKana) =>
   nameKana && !isKanaOnly(name)
@@ -109,7 +109,7 @@ export async function loadCatalog(includeConfig = true) {
 
 export function reportError(error) {
   const target = qs("content") || qs("list") || qs("weeklyPicks")
-  if (target) target.textContent = "データの読み込みに失敗しました。ページを再読み込みしてください。"
+  if (target) target.textContent = "データの読み込みに失敗しました。ページを再読み込みしてください"
   console.error(error)
 }
 
