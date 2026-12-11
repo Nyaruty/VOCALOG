@@ -144,7 +144,7 @@
     "developer": "インターネット",
     "summary": "人間に近い自然で伸びやかな歌声が特徴のバーチャル・シンガー",
     "links": {
-      "official": "https://www.ssw.co.jp/products/vocal/gumi",
+      "official": "https://www.ssw.co.jp/characters",
       "wikipedia": "https://ja.wikipedia.org/wiki/メグッポイド"
     },
     "publicationStatus": "published"
@@ -252,6 +252,6 @@
       "official": "https://vocalomakets.com/gallery-yukari",
       "wikipedia": "https://ja.wikipedia.org/wiki/結月ゆかり"
     },
-    "publicationStatus": "unverified"
+    "publicationStatus": "published"
   }
 ]
