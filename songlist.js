@@ -10,14 +10,16 @@ async function main() {
   options(tag, config.tags)
   options(genre, config.genres)
   options(feature, config.recommendTags)
-  const search = new Map(songs.map(s => [s.id, searchKey([
+  let search
+  const buildSearch = () => new Map(songs.map(s => [s.id, searchKey([
     s.title,s.titleEn,s.titleKana,romanizeKana(norm(s.titleKana)),s.id,...searchAliases(s),...(s.legacyIds || []),
     ...related(s.producerIds,producers).flatMap(searchWords),
     ...related(s.vocalIds,vocals).flatMap(searchWords)
   ].join(" "))]))
   function render() {
     const word = searchKey(q.value.trim())
-    const rows = songs.filter(s => search.get(s.id).includes(word)
+    if (word && !search) search = buildSearch()
+    const rows = songs.filter(s => (!word || search.get(s.id).includes(word))
       && (!tag.value || s.tags.includes(tag.value))
       && (!genre.value || s.genres.includes(genre.value))
       && (!feature.value || s.recommendTags.includes(feature.value)))

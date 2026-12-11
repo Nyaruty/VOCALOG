@@ -100,9 +100,9 @@ export function options(select, values) {
   }
 }
 
-export async function loadCatalog() {
+export async function loadCatalog(includeConfig = true) {
   const [songs, producerRows, vocalRows, config] = await Promise.all(
-    ["songs","producers","vocals","config"].map(name => loadJson(`./data/${name}.json`))
+    (includeConfig ? ["songs","producers","vocals","config"] : ["songs","producers","vocals"]).map(name => loadJson(`./data/${name}.json`))
   )
   return {songs, producers: byId(producerRows), vocals: byId(vocalRows), config}
 }

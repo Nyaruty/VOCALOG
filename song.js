@@ -21,7 +21,7 @@ function videoId(url, platform) {
 }
 
 async function main() {
-  const {songs,producers,vocals} = await loadCatalog()
+  const {songs,producers,vocals} = await loadCatalog(false)
   const s = lookup(songs,getParam("id"))
   if (!s) {
     content.textContent = "曲が見つかりませんでした。"

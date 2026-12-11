@@ -26,7 +26,7 @@ export function recommendationMonth(song) {
 
 export async function loadJson(path) {
   const key = path.split("/").at(-1).replace(/\.json$/, "")
-  const response = await fetch(path, {cache: "no-cache", signal: AbortSignal.timeout(8000)})
+  const response = await fetch(path, {cache: "default", signal: AbortSignal.timeout(8000)})
   if (!response.ok) throw new Error(path + " " + response.status)
   const data = await response.json()
   const valid = key === "config"
