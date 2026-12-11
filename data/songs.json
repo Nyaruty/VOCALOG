@@ -5584,10 +5584,10 @@
     "recommendTags": ["かっこいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
     "recommended": false,
-    "addedWeek": "2027-01",
+    "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
     "recommendedAddedDate": false,
-    "publicationStatus": "unverified"
+    "publicationStatus": "published"
   },
   {
     "id": "chigau",
@@ -5610,10 +5610,10 @@
     "recommendTags": ["明るい", "かわいい", "中毒性", "疾走感", "初心者向け"],
     "isRepresentative": true,
     "recommended": false,
-    "addedWeek": "2027-01",
+    "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
     "recommendedAddedDate": false,
-    "publicationStatus": "unverified"
+    "publicationStatus": "published"
   },
   {
     "id": "echo",
@@ -5636,10 +5636,10 @@
     "recommendTags": ["かっこいい", "中毒性", "初心者向け"],
     "isRepresentative": true,
     "recommended": true,
-    "addedWeek": "2027-01",
+    "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
     "recommendedAddedDate": false,
-    "publicationStatus": "unverified"
+    "publicationStatus": "published"
   },
   {
     "id": "parasite",
@@ -5740,9 +5740,9 @@
     "recommendTags": ["明るい", "かわいい", "中毒性", "初心者向け"],
     "isRepresentative": true,
     "recommended": true,
-    "addedWeek": "2027-01",
+    "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
     "recommendedAddedDate": false,
-    "publicationStatus": "unverified"
+    "publicationStatus": "published"
   }
 ]
