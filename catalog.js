@@ -76,7 +76,7 @@ export function searchKey(value) {
 }
 export const matchesSearch = (target, query) => searchKey(target).includes(searchKey(query))
 export const empty = '<p class="muted">該当するデータはありません。</p>'
-const isKanaOnly = value => /^(?:[ぁ-ゖー・･\s]+|[ァ-ヺー・･\s]+)$/.test(String(value || ""))
+const isKanaOnly = value => /^[ぁ-ゖァ-ヺー・･／\/！!？?〜～、。\s]+$/.test(String(value || ""))
 export const reading = (name, nameKana) =>
   nameKana && !isKanaOnly(name)
     ? `<span class="reading">（${e(nameKana)}）</span>`
