@@ -62,7 +62,7 @@ function filter(){
     const target = norm(`${x.date} ${formatYear(x.date)} ${formatMonthDay(x.date)} ${x.title} ${x.summary||""}`)
     const hitWord = !word || target.includes(word) ||
       /[a-z0-9ぁ-ゖ]/i.test(word) &&
-      [target, ...searchAliases(x)].some(value => matchesSearch(value, word))
+      [target, x.id, ...searchAliases(x), ...(target.includes("初音みく") ? ["はつねみく"] : []), ...(target.includes("千本桜") ? ["せんぼんざくら"] : []), ...(target.includes("youtube") ? ["ユーチューブ"] : [])].some(value => matchesSearch(value, word))
     return hitYear && hitWord
   }).sort((a,b)=> b.date.localeCompare(a.date) || a.id.localeCompare(b.id))
 

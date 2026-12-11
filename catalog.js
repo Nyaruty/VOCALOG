@@ -1,7 +1,7 @@
 import { escapeHtml as e, loadJson, norm, qs } from "./app.js"
 
 export const byId = rows => new Map(rows.map(row => [row.id, row]))
-export const lookup = (rows, id) => rows.find(row => row.id === id || row.legacyIds?.includes(id))
+export const lookup = (rows, id) => rows.find(row => row.id.toLowerCase() === String(id).toLowerCase() || row.legacyIds?.includes(id))
 export const ja = (a, b) => String(a || "").localeCompare(String(b || ""), "ja")
 export const newest = (a,b) => (b.released || "").localeCompare(a.released || "") || ja(a.titleKana,b.titleKana)
 export const related = (ids, map) => ids.map(id => map.get(id)).filter(Boolean)
