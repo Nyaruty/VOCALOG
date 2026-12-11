@@ -167,13 +167,13 @@ try {
     for (const keyword of ['ichirokuyon','itiroku yon']) {
       await set('q',keyword,'input')
       assert.equal(await run('document.querySelectorAll("#list a").length'),1)
-      assert.equal(await run('document.querySelector("#list a").href.endsWith("id=p164")'),true)
+      assert.equal(await run('document.querySelector("#list a").href.endsWith("id=164")'),true)
     }
     await set('q','yonzyu metoru pi','input')
     assert.equal(await run('document.querySelectorAll("#list a").length'),1)
-    assert.equal(await run('document.querySelector("#list a").href.endsWith("id=p40mP")'),true)
+    assert.equal(await run('document.querySelector("#list a").href.endsWith("id=40mp")'),true)
     await set('q','','input')
-    for (const [mode,id] of [['new','mizunoatsu'],['old','hachi']]) {
+    for (const [mode,id] of [['new','anythingbecomemoe'],['old','osterproject']]) {
       await set('sort',mode)
       assert.equal(await run('document.querySelector("#list a").href.endsWith("id='+id+'")'),true)
     }

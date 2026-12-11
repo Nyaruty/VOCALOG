@@ -4,7 +4,7 @@ import { resolve } from 'node:path'
 import { escapeHtml, headerHtml } from '../app.js'
 const root = new URL('../', import.meta.url)
 const dest = resolve(process.argv[2] || '_site')
-const pages = {index:'songlist', producers:'producers', vocals:'vocals', history:'history', recommend:'recommend'}
+const pages = {index:'songlist', producers:'producers', vocals:'vocals', history:'history', recommend:'recommend',new:'new'}
 class Control {
   constructor(value=''){ this.value=value; this.innerHTML=''; this.textContent='' }
   append(){} appendChild(){} addEventListener(){}
@@ -17,11 +17,11 @@ for(const [page,script] of Object.entries(pages)){
   globalThis.document={getElementById:id=>controls.get(id),createElement:()=>new Control(),documentElement:{getAttribute:()=> 'light'}}
   globalThis.location={search:''}
   // The modules start their async main functions on import. Wait for their data render.
-  const countId=page==='recommend'?'tagHint':'count'
+  const countId=page==='recommend'?'tagHint':page==='new'?'weekCount':'count'
   await import(new URL(script+'.js',root))
   for(let i=0;!controls.get(countId).textContent && i<500;i++) await new Promise(r=>setTimeout(r,10))
   if(!controls.get(countId).textContent) throw new Error('Prerender failed: '+page)
-  const ids=page==='recommend'?['tagHint','tagList']:['count','list']
+  const ids=page==='recommend'?['tagHint','tagList']:page==='new'?['sub','weeklyPicks','weekCount','weekList','archive']:['count','list']
   for(const id of ids){
     const control=controls.get(id)
     const pattern=new RegExp(`(<(?:div|p)\\b[^>]*\\bid="${id}"[^>]*>)(</(?:div|p)>)`)
