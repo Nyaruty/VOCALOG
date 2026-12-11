@@ -5221,7 +5221,7 @@
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-12",
-    "isNewWeeklyPick": false,
+    "isNewWeeklyPick": true,
     "recommendedAddedDate": false,
     "publicationStatus": "published"
   },
@@ -5247,7 +5247,7 @@
     "isRepresentative": false,
     "recommended": false,
     "addedWeek": "2026-12",
-    "isNewWeeklyPick": false,
+    "isNewWeeklyPick": true,
     "recommendedAddedDate": false,
     "publicationStatus": "published"
   },
@@ -5352,7 +5352,7 @@
     "recommended": true,
     "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
-    "recommendedAddedDate": false,
+    "recommendedAddedDate": true,
     "publicationStatus": "published"
   },
   {
@@ -5378,7 +5378,7 @@
     "recommended": true,
     "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
-    "recommendedAddedDate": false,
+    "recommendedAddedDate": true,
     "publicationStatus": "published"
   },
   {
@@ -5456,7 +5456,7 @@
     "recommended": true,
     "addedWeek": "2026-12",
     "isNewWeeklyPick": false,
-    "recommendedAddedDate": false,
+    "recommendedAddedDate": true,
     "publicationStatus": "published"
   },
   {
