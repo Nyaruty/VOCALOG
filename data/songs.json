@@ -469,6 +469,7 @@
   },
   {
     "id": "villain",
+    "legacyIds": ["viran-flower-teniwoha"],
     "title": "ヴィラン",
     "titleKana": "ゔぃらん",
     "producerIds": ["teniwoha"],

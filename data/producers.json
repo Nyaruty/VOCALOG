@@ -137,6 +137,7 @@
   },
   {
     "id": "164",
+    "legacyIds": ["p164"],
     "name": "164",
     "nameKana": "いちろくよん",
     "aliases": [],
@@ -392,6 +393,7 @@
   },
   {
     "id": "40mp",
+    "legacyIds": ["p40mP"],
     "name": "40mP",
     "nameKana": "よんじゅうめーとるぴー",
     "aliases": [],
