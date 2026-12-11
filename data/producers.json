@@ -1612,6 +1612,23 @@
       "youtubeMusic": "",
       "x": ""
     },
-    "publicationStatus": "unverified"
+    "publicationStatus": "published"
+  },
+  {
+    "id": "carloshakamada",
+    "name": "カルロス袴田",
+    "nameKana": "かるろすはかまだ",
+    "aliases": ["ダイナミック自演ズ", "サイゼP"],
+    "debuted": "2015",
+    "summary": "疾走感のあるロックサウンドとコミカルなメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
   }
 ]
