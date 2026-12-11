@@ -17,7 +17,8 @@ function applyTheme(t){
 
 let saved = "light"
 try { saved = localStorage.getItem(key) || saved } catch {}
-root.setAttribute("data-theme", saved)
+root.setAttribute("data-theme", saved === "dark" ? "dark" : "light")
+setIcon()
 
 
 document.addEventListener("click", (e)=>{

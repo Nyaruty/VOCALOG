@@ -27,7 +27,8 @@ async function main() {
       kana:(a,b)=>ja(a.titleKana,b.titleKana)||ja(a.title,b.title)}
     rows.sort(comparisons[sort.value] || newest)
     qs("count").textContent = rows.length + " 曲"
-    qs("list").innerHTML = rows.map(s => songCard(s,producers,vocals)).join("")
+    const markup = rows.map(s => songCard(s,producers,vocals)).join("")
+    if (qs("list").innerHTML !== markup) qs("list").innerHTML = markup
   }
   for (const control of controls) control.addEventListener(control === q ? "input" : "change",render)
   render()

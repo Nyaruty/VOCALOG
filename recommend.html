@@ -14,7 +14,9 @@
   <link rel="modulepreload" href="./app.js">
   <link rel="modulepreload" href="./catalog.js">
   <link rel="modulepreload" href="./recommend.js">
-  <script src="./theme.js"></script>
+  <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vocalog-theme')==='dark'?'dark':'light')}catch(e){}</script>
+  <style>html{background:#fff2f8}html[data-theme="dark"]{background:#211530}select{-webkit-appearance:none;appearance:none}</style>
+  <script defer src="./theme.js"></script>
   
   <link rel="stylesheet" href="./styles.css?v=performance-1" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
