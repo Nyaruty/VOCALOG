@@ -472,6 +472,10 @@ html::-webkit-scrollbar-thumb{
   cursor:default;
 }
 .vocalogOptionMenu [aria-selected="true"]{
-  background:Highlight;
-  color:HighlightText;
+  background:#0085B5;
+  color:#ffffff;
+}
+
+[data-theme="dark"] .vocalogOptionMenu [aria-selected="true"]{
+  color:#000000;
 }
