@@ -443,6 +443,7 @@ html {
 @media (min-width:900px){
   select option{
     font-size:inherit;
-    line-height:normal;
+    line-height:1.5;
+    min-height:24px;
   }
 }
