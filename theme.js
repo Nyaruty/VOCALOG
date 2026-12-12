@@ -34,6 +34,7 @@ if (typeof window.matchMedia === "function") {
   function closeOptions(restore = false) {
     if (!menu) return
     const previous = control
+    previous.classList.remove("vocalogSelectOpen")
     menu.remove()
     menu = control = rows = null
     if (restore) previous.focus({preventScroll:true})
@@ -58,6 +59,7 @@ if (typeof window.matchMedia === "function") {
     closeOptions()
     if (!select.options.length) return
     control = select
+    select.classList.add("vocalogSelectOpen")
     const rect = select.getBoundingClientRect()
     const font = getComputedStyle(select)
     menu = document.createElement("div")

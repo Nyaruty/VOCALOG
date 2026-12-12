@@ -338,14 +338,15 @@ html::-webkit-scrollbar-track{
 }
 
 html::-webkit-scrollbar-thumb{
-  background:var(--scroll-thumb);
+  background:var(--accent);
+  background-clip:padding-box;
   border-radius:10px;
   border:3px solid var(--scroll-track);
 }
 
 @supports not selector(::-webkit-scrollbar){
   html{
-    scrollbar-color:var(--scroll-thumb) var(--scroll-track);
+    scrollbar-color:var(--accent) var(--scroll-track);
   }
 }
 
@@ -478,4 +479,12 @@ html::-webkit-scrollbar-thumb{
 
 [data-theme="dark"] .vocalogOptionMenu [aria-selected="true"]{
   color:#000000;
+}
+
+.input:focus,
+select:focus,
+select:active,
+select.vocalogSelectOpen{
+  outline:2px solid var(--accent);
+  outline-offset:3px;
 }
