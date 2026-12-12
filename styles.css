@@ -490,3 +490,7 @@ select.vocalogSelectOpen{
   outline:2px solid var(--accent);
   outline-offset:3px;
 }
+
+#themeToggle:is(:active,:focus):not(:focus-visible){
+  outline:none;
+}
