@@ -106,7 +106,7 @@ body{
 
 .nav a[aria-current="page"]{
   background:var(--tint);
-  color:var(--link);
+  color:var(--accent);
   font-weight:750;
 }
 
@@ -472,7 +472,7 @@ html::-webkit-scrollbar-thumb{
   cursor:default;
 }
 .vocalogOptionMenu [aria-selected="true"]{
-  background:#0085B5;
+  background:var(--accent);
   color:#ffffff;
 }
 
