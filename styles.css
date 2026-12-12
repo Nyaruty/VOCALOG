@@ -494,3 +494,9 @@ select.vocalogSelectOpen{
 #themeToggle:is(:active,:focus):not(:focus-visible){
   outline:none;
 }
+
+@media (hover:none) and (pointer:coarse){
+  #themeToggle:is(:active,:focus){
+    outline:none;
+  }
+}
