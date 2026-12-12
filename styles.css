@@ -441,9 +441,33 @@ html {
 }
 
 @media (min-width:900px){
-  select option{
-    font-size:inherit;
-    line-height:1.5;
-    min-height:24px;
+  @supports (appearance:base-select) and selector(::picker(select)){
+    .selectWrap select,
+    .selectWrap select::picker(select){
+      appearance:base-select;
+    }
+    .selectWrap select::picker-icon{
+      display:none;
+    }
+    .selectWrap select::picker(select){
+      background:var(--card);
+      color:var(--text);
+      border:1px solid var(--border);
+      border-radius:10px;
+      font:inherit;
+    }
+    .selectWrap select option{
+      box-sizing:border-box;
+      display:flex;
+      align-items:center;
+      height:28px;
+      min-height:28px;
+      padding:0 12px;
+      font:inherit;
+    }
+    .selectWrap select option:is(:hover,:focus-visible){
+      background:Highlight;
+      color:HighlightText;
+    }
   }
 }
