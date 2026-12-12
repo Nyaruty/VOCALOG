@@ -4,27 +4,27 @@ html {
 
 :root{
   color-scheme:light;
-  --bg:#fff2f8;
+  --bg:#fff3f8;
   --card:#ffffff;
   --text:#392438;
   --muted:#6c4e65;
-  --border:#ead0df;
-  --link:#8a285c;
-  --accent:#a73372;
-  --tint:#f9deec;
+  --border:color-mix(in srgb, var(--accent) 28%, var(--bg));
+  --link:#cf76a5;
+  --accent:#cf76a5;
+  --tint:#f5d9e8;
   --shadow:0 6px 20px #35226c0c;
 }
 
 [data-theme="dark"]{
   color-scheme:dark;
-  --bg:#211530;
+  --bg:#241b33;
   --card:#19171e;
   --text:#fff7ff;
   --muted:#e2d4ef;
-  --border:#8a70a2;
-  --link:#cbb7ff;
-  --accent:#d1aaff;
-  --tint:#4b3566;
+  --border:color-mix(in srgb, var(--accent) 60%, var(--bg));
+  --link:#c3a0e8;
+  --accent:#c3a0e8;
+  --tint:#49365e;
   --shadow:0 6px 20px #09071b42;
 }
 
@@ -320,13 +320,13 @@ html {
 }
 
 html{
-  --scroll-thumb:#ffffff;
-  --scroll-track:#d9b5cb;
+  --scroll-thumb:var(--accent);
+  --scroll-track:var(--tint);
 }
 
 html[data-theme="dark"]{
-  --scroll-thumb:#000000;
-  --scroll-track:#806b94;
+  --scroll-thumb:var(--accent);
+  --scroll-track:var(--tint);
 }
 
 html::-webkit-scrollbar{
