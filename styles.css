@@ -442,7 +442,6 @@ html {
 
 @media (min-width:900px){
   select option{
-    font-family:"Hiragino Sans", "Yu Gothic", Meiryo, "Noto Sans JP", sans-serif;
     font-size:inherit;
     line-height:normal;
   }
