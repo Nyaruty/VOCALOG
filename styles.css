@@ -498,3 +498,9 @@ select.vocalogSelectOpen{
     outline:none;
   }
 }
+
+@media (hover:none) and (pointer:coarse){
+  a[href]:is(:active,:focus){
+    outline:none;
+  }
+}
