@@ -27,3 +27,95 @@ document.addEventListener("click", (e)=>{
     applyTheme(now === "dark" ? "light" : "dark")
   }
 })
+
+if (typeof window.matchMedia === "function") {
+  const desktop = window.matchMedia("(min-width:900px) and (hover:hover) and (pointer:fine)")
+  let menu, control, rows, active
+  function closeOptions(restore = false) {
+    if (!menu) return
+    const previous = control
+    menu.remove()
+    menu = control = rows = null
+    if (restore) previous.focus({preventScroll:true})
+  }
+  function highlight(index) {
+    active = index
+    rows.forEach((row, i) => row.setAttribute("aria-selected", String(i === active)))
+    menu.setAttribute("aria-activedescendant", rows[active].id)
+    rows[active].scrollIntoView({block:"nearest"})
+  }
+  function choose(index) {
+    const select = control
+    const changed = select.selectedIndex !== index
+    select.selectedIndex = index
+    closeOptions(true)
+    if (changed) {
+      select.dispatchEvent(new Event("input", {bubbles:true}))
+      select.dispatchEvent(new Event("change", {bubbles:true}))
+    }
+  }
+  function openOptions(select) {
+    closeOptions()
+    if (!select.options.length) return
+    control = select
+    const rect = select.getBoundingClientRect()
+    const font = getComputedStyle(select)
+    menu = document.createElement("div")
+    menu.className = "vocalogOptionMenu"
+    menu.setAttribute("role", "listbox")
+    menu.setAttribute("aria-label", select.getAttribute("aria-label") || "選択肢")
+    menu.tabIndex = -1
+    Object.assign(menu.style, {left:rect.left+"px", width:rect.width+"px", fontFamily:font.fontFamily, fontSize:font.fontSize, fontWeight:font.fontWeight, fontStyle:font.fontStyle})
+    const below = window.innerHeight - rect.bottom
+    const above = rect.top
+    const down = below >= Math.min(select.options.length * 30 + 2, 240) || below >= above
+    menu.style.maxHeight = Math.max(0, (down ? below : above) - 4)+"px"
+    if (down) menu.style.top = rect.bottom+"px"
+    else menu.style.bottom = (window.innerHeight-rect.top)+"px"
+    rows = Array.from(select.options, (option, i) => {
+      const row = document.createElement("div")
+      row.id = "vocalog-option-"+i
+      row.setAttribute("role", "option")
+      row.textContent = option.textContent
+      row.addEventListener("pointermove", () => highlight(i))
+      row.addEventListener("click", () => choose(i))
+      menu.append(row)
+      return row
+    })
+    document.body.append(menu)
+    menu.focus({preventScroll:true})
+    highlight(Math.max(0,select.selectedIndex))
+    menu.addEventListener("keydown", e => {
+      let next = active
+      if (e.key === "ArrowDown") next = Math.min(rows.length-1,active+1)
+      else if (e.key === "ArrowUp") next = Math.max(0,active-1)
+      else if (e.key === "Home") next = 0
+      else if (e.key === "End") next = rows.length-1
+      else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(active); return }
+      else if (e.key === "Escape" || e.key === "Tab") { if(e.key === "Escape") e.preventDefault(); closeOptions(true); return }
+      else if (e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        const found = rows.findIndex(row => row.textContent.toLowerCase().startsWith(e.key.toLowerCase()))
+        if (found >= 0) next = found
+      } else return
+      e.preventDefault()
+      highlight(next)
+    })
+  }
+  document.addEventListener("pointerdown", e => {
+    if (menu && menu.contains(e.target)) return
+    const select = e.target.closest?.(".selectWrap select")
+    if (!desktop.matches || !select || select.disabled || select.multiple || e.button !== 0) { closeOptions(); return }
+    e.preventDefault()
+    if (control === select) closeOptions(true)
+    else openOptions(select)
+  })
+  document.addEventListener("keydown", e => {
+    if (!desktop.matches || !e.target.matches?.(".selectWrap select") || e.target.disabled) return
+    if (["Enter", " ", "F4"].includes(e.key) || (e.altKey && e.key === "ArrowDown")) {
+      e.preventDefault()
+      openOptions(e.target)
+    }
+  })
+  window.addEventListener("resize", () => closeOptions(true))
+  window.addEventListener("scroll", e => { if (menu && !menu.contains(e.target)) closeOptions() }, true)
+}
