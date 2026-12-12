@@ -29,7 +29,6 @@ for (const p of removed) {
   else if (songs.some(s=>s.producerId===p.id || s.producerIds?.includes(p.id))) throw Error(`Cannot safely identify replacement for ${p.id}. Change only the ID in a separate commit, or update song references explicitly.`)
 }
 if (changes.size) {
-  // Preserve the existing JSON formatting by replacing only producer ID values.
   const path = new URL('../data/songs.json',import.meta.url)
   const source = await readFile(path,'utf8')
   const replace = id=>changes.get(id)??id

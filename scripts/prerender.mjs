@@ -1,4 +1,3 @@
-// Generate initial list markup from the same rendering code used in the browser.
 import { readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { escapeHtml, headerHtml } from '../app.js'
@@ -16,7 +15,6 @@ for(const [page,script] of Object.entries(pages)){
   const controls=new Map([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>[m[1],new Control(m[1]==='sort'?'new':'')]))
   globalThis.document={getElementById:id=>controls.get(id),createElement:()=>new Control(),documentElement:{getAttribute:()=> 'light'}}
   globalThis.location={search:''}
-  // The modules start their async main functions on import. Wait for their data render.
   const countId=page==='recommend'?'tagHint':page==='new'?'weekCount':'count'
   await import(new URL(script+'.js',root))
   for(let i=0;!controls.get(countId).textContent && i<500;i++) await new Promise(r=>setTimeout(r,10))
@@ -32,7 +30,6 @@ for(const [page,script] of Object.entries(pages)){
   console.log(page,controls.get(countId).textContent)
 }
 
-// Embed only the data each page needs, in the same HTML response. No separate data round trip.
 const dependencies={index:['songs','producers','vocals','config'],new:['songs','producers','vocals'],recommend:['songs','producers','vocals','config'],song:['songs','producers','vocals'],producer:['songs','producers','vocals'],vocal:['songs','producers','vocals'],producers:['producers'],vocals:['vocals'],history:['history'],request:[],contact:[]}
 const active={index:'songs',song:'songs',producer:'producers',vocal:'vocals'}
 for(const [page,keys] of Object.entries(dependencies)){
