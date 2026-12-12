@@ -319,22 +319,34 @@ html {
   overflow-y: scroll;
 }
 
-::-webkit-scrollbar {
-  width: 10px;
+html{
+  --scroll-thumb:#ffffff;
+  --scroll-track:#d9b5cb;
 }
 
-::-webkit-scrollbar-track {
-  background: var(--bg);
+html[data-theme="dark"]{
+  --scroll-thumb:#000000;
+  --scroll-track:#806b94;
 }
 
-::-webkit-scrollbar-thumb {
-  background: #d6d6d6;
-  border-radius: 10px;
-  border: 2px solid var(--bg);
+html::-webkit-scrollbar{
+  width:10px;
 }
 
-[data-theme="dark"] ::-webkit-scrollbar-thumb {
-  background: #2f3540;
+html::-webkit-scrollbar-track{
+  background:var(--scroll-track);
+}
+
+html::-webkit-scrollbar-thumb{
+  background:var(--scroll-thumb);
+  border-radius:10px;
+  border:1px solid var(--scroll-track);
+}
+
+@supports not selector(::-webkit-scrollbar){
+  html{
+    scrollbar-color:var(--scroll-thumb) var(--scroll-track);
+  }
 }
 
 .songMedia iframe { display:block; width:100%; aspect-ratio:16/9; height:auto; margin-top:12px; }
