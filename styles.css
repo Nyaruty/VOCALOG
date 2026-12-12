@@ -330,7 +330,7 @@ html[data-theme="dark"]{
 }
 
 html::-webkit-scrollbar{
-  width:10px;
+  width:14px;
 }
 
 html::-webkit-scrollbar-track{
@@ -340,7 +340,7 @@ html::-webkit-scrollbar-track{
 html::-webkit-scrollbar-thumb{
   background:var(--scroll-thumb);
   border-radius:10px;
-  border:1px solid var(--scroll-track);
+  border:3px solid var(--scroll-track);
 }
 
 @supports not selector(::-webkit-scrollbar){
