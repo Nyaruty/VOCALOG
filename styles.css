@@ -193,7 +193,7 @@ textarea{
 }
 
 .tag{
-  border:1px solid var(--accent);
+  border:1px solid transparent;
   padding:4px 8px;
   border-radius:999px;
   font-size:12px;
@@ -422,8 +422,6 @@ html::-webkit-scrollbar-thumb{
   }
   .archiveItem:is(:active,:focus),
   .cardLink:is(:active,:focus){
-    border-color:var(--accent);
-    box-shadow:var(--shadow),0 0 0 1px var(--accent);
     outline:none;
   }
 }
