@@ -525,15 +525,13 @@ select.vocalogSelectOpen{
   }
 }
 
-@media (hover:none) and (pointer:coarse){
-  .input,
-  input,
-  textarea{
-    caret-color:#000000;
-  }
-  [data-theme="dark"] .input,
-  [data-theme="dark"] input,
-  [data-theme="dark"] textarea{
-    caret-color:#ffffff;
-  }
+.input,
+input,
+textarea{
+  caret-color:#000000;
+}
+[data-theme="dark"] .input,
+[data-theme="dark"] input,
+[data-theme="dark"] textarea{
+  caret-color:#ffffff;
 }
