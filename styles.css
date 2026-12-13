@@ -482,11 +482,14 @@ html::-webkit-scrollbar-thumb{
 }
 
 .input:focus,
+input:focus,
+textarea:focus,
 select:focus,
 select:active,
 select.vocalogSelectOpen{
-  outline:2px solid var(--accent);
-  outline-offset:3px;
+  outline:none;
+  border-color:var(--accent);
+  box-shadow:inset 0 0 0 1px var(--accent);
 }
 
 #themeToggle:is(:active,:focus):not(:focus-visible){
