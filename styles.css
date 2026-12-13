@@ -413,7 +413,7 @@ html::-webkit-scrollbar-thumb{
 }
 
 @media (hover:none) and (pointer:coarse){
-  :where(a[href],button,input,select,textarea):is(:active,:focus){
+  :where(a[href],button):is(:active,:focus){
     outline:2px solid var(--accent);
     outline-offset:2px;
   }
@@ -505,5 +505,22 @@ select.vocalogSelectOpen{
 @media (hover:none) and (pointer:coarse){
   a[href]:is(:active,:focus){
     outline:none;
+  }
+}
+
+@media (hover:none) and (pointer:coarse){
+  .input,
+  input,
+  select,
+  textarea{
+    -webkit-tap-highlight-color:transparent;
+  }
+  .input:is(:active,:focus,:focus-visible),
+  input:is(:active,:focus,:focus-visible),
+  select:is(:active,:focus,:focus-visible),
+  textarea:is(:active,:focus,:focus-visible){
+    outline:none;
+    border-color:var(--accent);
+    box-shadow:inset 0 0 0 1px var(--accent);
   }
 }
