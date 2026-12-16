@@ -45,6 +45,7 @@ let run=0
 const files=await readdir(root)
 for(const file of files.filter(f=>f.endsWith('.html'))){
   const html=await read(file)
+  if(/^google[0-9a-f]+\.html$/.test(file) && html.trim()===`google-site-verification: ${file}`) continue
   assert.match(html,/<meta name="viewport"/)
   for(const match of html.matchAll(/(?:src|href)="(\.\/[^"#?]+)"/g)) await access(new URL(match[1],root))
 }
