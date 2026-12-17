@@ -458,11 +458,22 @@ html::-webkit-scrollbar-thumb{
   z-index:10000;
   box-sizing:border-box;
   overflow:auto;
+  scrollbar-color:var(--scroll-thumb) var(--scroll-track);
   border:1px solid #999;
   background:var(--card);
   color:var(--text);
   outline:none;
 }
+
+@supports not (scrollbar-color:auto){
+  .vocalogOptionMenu::-webkit-scrollbar-track{
+    background:var(--scroll-track);
+  }
+  .vocalogOptionMenu::-webkit-scrollbar-thumb{
+    background:var(--scroll-thumb);
+  }
+}
+
 .vocalogOptionMenu [role="option"]{
   box-sizing:border-box;
   height:30px;
