@@ -259,6 +259,10 @@ iframe{
   font-weight:600;
 }
 
+.archiveItem > .muted{
+  margin:4px 0;
+}
+
 .repCard{
   border:1px solid var(--border);
   box-shadow:0 8px 24px rgba(0,0,0,.06);
