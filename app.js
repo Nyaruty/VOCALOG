@@ -24,7 +24,23 @@ export function recommendationMonth(song) {
   return song.recommendedAddedDate === true ? song.addedWeek : song.recommendedAddedDate
 }
 
-export async function loadJson(path) {
+let pageReady = Promise.resolve()
+export function setPageReady(promise){ pageReady = Promise.resolve(promise) }
+export function waitPageReady(){ return pageReady }
+
+const jsonCache = new Map()
+export function loadJson(path) {
+  if(typeof window === "undefined") return readJson(path)
+  if(!jsonCache.has(path)){
+    jsonCache.set(path,readJson(path).catch(error=>{
+      jsonCache.delete(path)
+      throw error
+    }))
+  }
+  return jsonCache.get(path)
+}
+
+async function readJson(path) {
   const key = path.split("/").at(-1).replace(/\.json$/, "")
   const embedded = document.getElementById("data-" + key)
   let data
@@ -76,4 +92,35 @@ export function headerHtml(active){
     </div>
   </header>
   `
+}
+
+if(typeof window !== "undefined"){
+  const detailNavigation = import("./detail-navigation.js")
+  detailNavigation.catch(()=>{})
+
+  function detailTarget(event){
+    const anchor = event.target.closest?.("a[href]")
+    if(!anchor || anchor.hasAttribute("download") || (anchor.target && anchor.target !== "_self")) return
+    const url = new URL(anchor.href,location.href)
+    if(url.origin !== location.origin || url.hash || !url.searchParams.has("id")) return
+    const type = ["song","producer","vocal"].find(name=>url.pathname === new URL("./"+name+".html",location.href).pathname)
+    if(type) return {url,type}
+  }
+
+  const warm = event => {
+    if(detailTarget(event)) detailNavigation.then(module=>module.warmDetailNavigation()).catch(()=>{})
+  }
+  document.addEventListener("pointerover",warm)
+  document.addEventListener("pointerdown",warm)
+  document.addEventListener("focusin",warm)
+  document.addEventListener("click",event=>{
+    if(event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return
+    const target = detailTarget(event)
+    if(!target){
+      if(event.target.closest?.("a[href]")) detailNavigation.then(module=>module.cancelDetailNavigation()).catch(()=>{})
+      return
+    }
+    event.preventDefault()
+    detailNavigation.then(module=>module.openDetail(target.url,target.type)).catch(()=>location.assign(target.url.href))
+  })
 }

@@ -1,5 +1,5 @@
 import { songCard, reportError } from "./catalog.js"
-import { escapeHtml, qs, loadJson, headerHtml, currentMonth, recommendationMonth } from "./app.js"
+import { escapeHtml, qs, loadJson, headerHtml, currentMonth, recommendationMonth, setPageReady } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("recommend")
 
@@ -63,5 +63,5 @@ async function main(){
   buildRecTagOptions()
 }
 
-main().catch(reportError)
+setPageReady(main().catch(reportError))
 recTagSel.addEventListener("change", ()=> renderTag(recTagSel.value))

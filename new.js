@@ -1,5 +1,5 @@
 import { songCard, reportError } from "./catalog.js"
-import { escapeHtml, qs, loadJson, headerHtml, getParam, currentMonth } from "./app.js"
+import { escapeHtml, qs, loadJson, headerHtml, getParam, currentMonth, setPageReady } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("new")
 
@@ -81,4 +81,4 @@ async function main(){
   renderWeek(selectedWeek)
 }
 
-main().catch(reportError)
+setPageReady(main().catch(reportError))

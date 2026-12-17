@@ -1,5 +1,5 @@
 import { ja, matchesSearch, reading, searchWords, reportError } from "./catalog.js"
-import { escapeHtml, norm, qs, loadJson, headerHtml } from "./app.js"
+import { escapeHtml, norm, qs, loadJson, headerHtml, setPageReady } from "./app.js"
 
 document.getElementById("header").innerHTML = headerHtml("producers")
 
@@ -45,7 +45,7 @@ async function main(){
   filter()
 }
 
-main().catch(reportError)
+setPageReady(main().catch(reportError))
 q.addEventListener("input", filter)
 
 sort.addEventListener("change",filter)

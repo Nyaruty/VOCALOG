@@ -1,4 +1,4 @@
-import { headerHtml, norm, qs } from "./app.js"
+import { headerHtml, norm, qs, setPageReady } from "./app.js"
 import { ja, loadCatalog, searchKey, newest, options, related, reportError, romanizeKana, searchAliases, searchWords, songCard } from "./catalog.js"
 
 qs("header").innerHTML = headerHtml("songs")
@@ -34,4 +34,4 @@ async function main() {
   render()
 }
 
-main().catch(reportError)
+setPageReady(main().catch(reportError))
