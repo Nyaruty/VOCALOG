@@ -331,23 +331,33 @@ html[data-theme="dark"]{
   --scroll-track:var(--tint);
 }
 
-html::-webkit-scrollbar{
+html::-webkit-scrollbar,
+.vocalogOptionMenu::-webkit-scrollbar{
   width:14px;
 }
 
-html::-webkit-scrollbar-track{
+html::-webkit-scrollbar-track,
+.vocalogOptionMenu::-webkit-scrollbar-track{
   background:var(--scroll-track);
 }
 
-html::-webkit-scrollbar-thumb{
+html::-webkit-scrollbar-thumb,
+.vocalogOptionMenu::-webkit-scrollbar-thumb{
   background:var(--accent);
   background-clip:padding-box;
   border-radius:10px;
   border:3px solid var(--scroll-track);
 }
 
+.vocalogOptionMenu::-webkit-scrollbar-button{
+  display:none;
+  width:0;
+  height:0;
+}
+
 @supports not selector(::-webkit-scrollbar){
-  html{
+  html,
+  .vocalogOptionMenu{
     scrollbar-color:var(--accent) var(--scroll-track);
   }
 }
@@ -458,20 +468,10 @@ html::-webkit-scrollbar-thumb{
   z-index:10000;
   box-sizing:border-box;
   overflow:auto;
-  scrollbar-color:var(--scroll-thumb) var(--scroll-track);
   border:1px solid #999;
   background:var(--card);
   color:var(--text);
   outline:none;
-}
-
-@supports not (scrollbar-color:auto){
-  .vocalogOptionMenu::-webkit-scrollbar-track{
-    background:var(--scroll-track);
-  }
-  .vocalogOptionMenu::-webkit-scrollbar-thumb{
-    background:var(--scroll-thumb);
-  }
 }
 
 .vocalogOptionMenu [role="option"]{
