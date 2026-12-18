@@ -1,5 +1,5 @@
 import { headerHtml, waitPageReady, loadJson } from "./app.js"
-import { prepareDetail, detailCatalog, detailMain, loadThumbnail, resetVideoPreviews } from "./detail-render.js"
+import { prepareDetail, detailCatalog, detailMain, loadThumbnail, resetVideoPreviews, resumeVideoPreviews, warmVideoPlayers } from "./detail-render.js"
 import { mountPage } from "./page-renderers.js"
 import { pageTemplates } from "./page-templates.js"
 
@@ -77,6 +77,7 @@ function show(view){
   if(view.description) document.head.append(view.description)
   if(view.canonical) document.head.append(view.canonical)
   window.scrollTo(view.scroll.x,view.scroll.y)
+  resumeVideoPreviews(view.main)
 }
 
 export function cancelDetailNavigation(){ revision++ }
@@ -86,6 +87,7 @@ export function warmDetailNavigation(){
 }
 
 export function warmPage(type){
+  if(type === "song") warmVideoPlayers()
   if(detailTypes.has(type)) return warmDetailNavigation()
   for(const key of dataKeys[type] || []) loadJson("./data/"+key+".json").catch(()=>{})
 }
@@ -103,6 +105,9 @@ export function installDetailNavigation(){
   window.addEventListener("pagehide",()=>{
     cancelDetailNavigation()
     resetVideoPreviews(document.querySelector("main"))
+  })
+  window.addEventListener("pageshow",event=>{
+    if(event.persisted) resumeVideoPreviews(document.querySelector("main"))
   })
   window.addEventListener("popstate",()=>{
     cancelDetailNavigation()
@@ -135,6 +140,7 @@ async function preparePage(url,type){
 }
 
 export async function openPage(url,type){
+  if(type === "song") warmVideoPlayers()
   installDetailNavigation()
   const token = ++revision
   clearError()
