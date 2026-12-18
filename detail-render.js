@@ -30,7 +30,7 @@ function nativeNiconico(id,title){
 
 function videoPreview(platform,id,title,thumbnail){
   const isYoutube = platform === "youtube"
-  const brand = isYoutube ? "YouTube" : "ニコニコ動画"
+  const brand = isYoutube ? "YouTube" : "ニコニコ"
   const iframe = isYoutube
     ? `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&amp;playsinline=1" title="${e(title)} — YouTube" loading="eager"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
@@ -58,6 +58,43 @@ function warmVideoPlayer(platform){
   playerConnections.add(origin)
 }
 
+let nextNiconicoPlayer = 0
+function enableNiconicoAutoplay(frame){
+  const origin = "https://embed.nicovideo.jp"
+  const playerId = "vocalog-"+(++nextNiconicoPlayer)
+  const url = new URL(frame.src)
+  url.searchParams.set("jsapi","1")
+  url.searchParams.set("playerId",playerId)
+  frame.src = url.href
+  frame.allow = "autoplay; encrypted-media; fullscreen"
+
+  let done = false, fallback, deadline
+  const cleanup = ()=>{
+    done = true
+    clearTimeout(fallback)
+    clearTimeout(deadline)
+    window.removeEventListener("message",onMessage)
+    frame.removeEventListener("load",onLoad)
+  }
+  const play = ()=>{
+    if(done) return
+    const target = frame.contentWindow
+    cleanup()
+    target?.postMessage({eventName:"play",sourceConnectorType:1,playerId},origin)
+  }
+  const onMessage = event=>{
+    if(event.origin !== origin || event.source !== frame.contentWindow) return
+    if(event.data?.eventName === "loadComplete" && String(event.data.playerId) === playerId) play()
+  }
+  const onLoad = ()=>{
+    if(!done) fallback = setTimeout(play,1000)
+  }
+  window.addEventListener("message",onMessage)
+  frame.addEventListener("load",onLoad,{once:true})
+  deadline = setTimeout(cleanup,15000)
+  return cleanup
+}
+
 function setupVideoPreviews(content){
   for(const host of content?.querySelectorAll?.(".videoPreview") || []){
     if(videoControls.has(host)) continue
@@ -72,9 +109,11 @@ function setupVideoPreviews(content){
     },{once:true})
 
     const warm = ()=>warmVideoPlayer(host.dataset.platform)
-    let frame, timeout
+    let frame, timeout, cancelAutoplay
     const reset = ()=>{
       clearTimeout(timeout)
+      cancelAutoplay?.()
+      cancelAutoplay = undefined
       frame?.remove()
       frame = undefined
       button.disabled = false
@@ -90,6 +129,7 @@ function setupVideoPreviews(content){
       warm()
       const next = template.content.firstElementChild.cloneNode(true)
       frame = next
+      if(host.dataset.platform === "niconico") cancelAutoplay = enableNiconicoAutoplay(next)
       button.disabled = true
       button.setAttribute("aria-busy","true")
       status.hidden = false
