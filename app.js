@@ -95,32 +95,43 @@ export function headerHtml(active){
 }
 
 if(typeof window !== "undefined"){
-  const detailNavigation = import("./detail-navigation.js")
-  detailNavigation.catch(()=>{})
+  const navigation = import("./detail-navigation.js")
+  navigation.catch(()=>{})
 
-  function detailTarget(event){
+  function pageTarget(event){
     const anchor = event.target.closest?.("a[href]")
     if(!anchor || anchor.hasAttribute("download") || (anchor.target && anchor.target !== "_self")) return
     const url = new URL(anchor.href,location.href)
-    if(url.origin !== location.origin || url.hash || !url.searchParams.has("id")) return
-    const type = ["song","producer","vocal"].find(name=>url.pathname === new URL("./"+name+".html",location.href).pathname)
+    if(url.origin !== location.origin || url.hash) return
+    const pages = ["index","producers","vocals","history","new","recommend","request","contact","song","producer","vocal"]
+    const type = pages.find(name => url.pathname === new URL("./"+name+".html",location.href).pathname)
+      || (url.pathname === new URL("./",location.href).pathname ? "index" : undefined)
     if(type) return {url,type}
   }
 
   const warm = event => {
-    if(detailTarget(event)) detailNavigation.then(module=>module.warmDetailNavigation()).catch(()=>{})
+    const target = pageTarget(event)
+    if(target) navigation.then(module=>module.warmPage(target.type)).catch(()=>{})
   }
   document.addEventListener("pointerover",warm)
   document.addEventListener("pointerdown",warm)
   document.addEventListener("focusin",warm)
   document.addEventListener("click",event=>{
     if(event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return
-    const target = detailTarget(event)
+    const target = pageTarget(event)
     if(!target){
-      if(event.target.closest?.("a[href]")) detailNavigation.then(module=>module.cancelDetailNavigation()).catch(()=>{})
+      if(event.target.closest?.("a[href]")) navigation.then(module=>module.cancelDetailNavigation()).catch(()=>{})
       return
     }
     event.preventDefault()
-    detailNavigation.then(module=>module.openDetail(target.url,target.type)).catch(()=>location.assign(target.url.href))
+    navigation.then(module=>module.openPage(target.url,target.type)).catch(()=>location.assign(target.url.href))
   })
+
+  if(typeof window.dispatchEvent === "function") window.dispatchEvent(new Event("vocalog:navigation-ready"))
+
+  if(typeof window.requestIdleCallback === "function" || typeof window.setTimeout === "function"){
+    const background = () => waitPageReady().then(()=>navigation).then(module=>module.warmAllPages()).catch(()=>{})
+    if(typeof window.requestIdleCallback === "function") window.requestIdleCallback(background,{timeout:1500})
+    else window.setTimeout(background,300)
+  }
 }

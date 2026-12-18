@@ -3,8 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vocalog-theme')==='dark'?'dark':'light')}catch(e){}</script>
-  <style>html{background:#fff2f8;color-scheme:light}html[data-theme="dark"]{background:#211530;color-scheme:dark}select{-webkit-appearance:none;appearance:none}
+  <style>html{background:#fff3f8;color-scheme:light}html[data-theme="dark"]{background:#241b33;color-scheme:dark}select{-webkit-appearance:none;appearance:none}
 </style>
+  <script>
+  (()=>{let pending,timer;const pages=/^(index|producers|vocals|history|new|recommend|request|contact|song|producer|vocal)\.html$/;
+  const onClick=e=>{if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const a=e.target.closest?.("a[href]");if(!a)return;pending=undefined;if(a.hasAttribute("download")||(a.target&&a.target!=="_self"))return;const u=new URL(a.href,location.href),base=new URL("./",location.href);if(u.origin!==base.origin||u.hash||!u.pathname.startsWith(base.pathname))return;const name=u.pathname.slice(base.pathname.length);if(name&&!pages.test(name))return;e.preventDefault();pending=u.href};
+  const release=replay=>{clearTimeout(timer);document.removeEventListener("click",onClick,true);window.removeEventListener("vocalog:navigation-ready",ready);if(!pending)return;const href=pending;pending=undefined;if(!replay){location.assign(href);return}const link=document.createElement("a");link.href=href;document.body.append(link);link.click();link.remove()};
+  const ready=()=>release(true);document.addEventListener("click",onClick,true);window.addEventListener("vocalog:navigation-ready",ready,{once:true});timer=setTimeout(()=>release(false),8000)})();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ボカロP - VOCALOG</title>
 
@@ -16,11 +22,12 @@
   <link rel="modulepreload" href="./detail-render.js">
   <link rel="modulepreload" href="./detail-navigation.js">
   <link rel="modulepreload" href="./producer.js">
+  <link rel="modulepreload" href="./page-renderers.js">
+  <link rel="modulepreload" href="./page-templates.js">
   <script defer src="./theme.js"></script>
   
   <link rel="stylesheet" href="./styles.css?v=navigation-2" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
-  <script type="speculationrules">{"prefetch":[{"source":"document","where":{"selector_matches":".nav a"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
   <div id="header"></div>

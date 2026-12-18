@@ -1,44 +1,6 @@
-import { reading, searchWords, reportError, matchesSearch } from "./catalog.js"
-import { escapeHtml, norm, qs, loadJson, headerHtml, setPageReady } from "./app.js"
+import { headerHtml, qs, setPageReady } from "./app.js"
+import { reportError } from "./catalog.js"
+import { mountPage } from "./page-renderers.js"
 
-document.getElementById("header").innerHTML = headerHtml("vocals")
-
-const q = qs("q")
-const list = qs("list")
-const count = qs("count")
-
-let vocals = []
-const safe = (v)=> v==null ? "" : String(v)
-
-function render(items){
-  count.textContent = `${items.length} 件`
-  list.innerHTML = items.map(v=>`
-    <a class="card cardLink" href="./vocal.html?id=${encodeURIComponent(v.id)}">
-      <h2 class="title">
-        ${escapeHtml(v.name)}
-        ${reading(v.name, v.nameKana)}
-      </h2>
-      <p class="muted">${escapeHtml(v.voiceSystems.join("／"))}</p>
-    </a>
-  `).join("")
-}
-
-function filter(){
-  const word = norm(q.value.trim())
-  const items = vocals
-    .filter(v=>{
-      const target = norm([...searchWords(v), ...v.voiceSystems].join(" "))
-      return word ? matchesSearch(target, word) : true
-    })
-    .sort((a,b)=> safe(a.nameKana||a.name).localeCompare(safe(b.nameKana||b.name),"ja"))
-
-  render(items)
-}
-
-async function main(){
-  vocals = await loadJson("./data/vocals.json")
-  filter()
-}
-
-setPageReady(main().catch(reportError))
-q.addEventListener("input", filter)
+qs("header").innerHTML = headerHtml("vocals")
+setPageReady(mountPage("vocals", qs, location.search).catch(reportError))
