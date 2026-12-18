@@ -1,10 +1,8 @@
 import { readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { escapeHtml, headerHtml } from '../app.js'
-import { writePageTemplates } from './page-templates.mjs'
 const root = new URL('../', import.meta.url)
 const dest = resolve(process.argv[2] || '_site')
-await writePageTemplates(dest)
 const pages = {index:'songlist', producers:'producers', vocals:'vocals', history:'history', recommend:'recommend',new:'new'}
 class Control {
   constructor(value=''){ this.value=value; this.innerHTML=''; this.textContent='' }
