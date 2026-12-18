@@ -1666,5 +1666,22 @@
       "x": "https://x.com/8_Prince"
     },
     "publicationStatus": "published"
+  },
+  {
+    "id": "shannon",
+    "name": "シャノン",
+    "nameKana": "しゃのん",
+    "aliases": [],
+    "debuted": "2018",
+    "summary": "独特な世界観と幻想的なメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
   }
 ]
