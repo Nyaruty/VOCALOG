@@ -32,6 +32,7 @@ Object.assign(niconicoThumbnails,generated.thumbnails)
 const {prepareDetail,loadThumbnail,resetVideoPreviews,resumeVideoPreviews} = await import("../detail-render.js")
 for(const song of songs){
   const detail = await prepareDetail("song",song.id)
+  assert.doesNotMatch(detail.content,/videoPreviewStatus|読み込み中…/)
   if(song.links.youtube){
     const id = new URL(song.links.youtube).searchParams.get("v")
     assert.ok(detail.content.includes('src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg"'))
@@ -71,8 +72,7 @@ class Node{
   focus(){this.focused=true}
 }
 function makeHost(platform){
-  const button=new Node(), image=new Node(), status=new Node()
-  status.hidden=true
+  const button=new Node(), image=new Node()
   let attached
   const frameTemplate={cloneNode(){
     const frame=new Node()
@@ -86,10 +86,10 @@ function makeHost(platform){
   const template={content:{firstElementChild:frameTemplate}}
   const host={
     dataset:{platform},
-    querySelector(selector){return {".videoPreviewButton":button,".videoPreviewImage":image,".videoPreviewStatus":status,".videoPreviewTemplate":template}[selector]},
+    querySelector(selector){return {".videoPreviewButton":button,".videoPreviewImage":image,".videoPreviewTemplate":template}[selector]},
     append(frame){attached=frame}
   }
-  return {host,button,image,status,get attached(){return attached}}
+  return {host,button,image,get attached(){return attached}}
 }
 const links=[]
 globalThis.document={createElement:()=>new Node(),head:{append:node=>links.push(node)}}
@@ -104,7 +104,7 @@ for(const coarse of [false,true]){
   assert.doesNotMatch(youtube.attached.allow,/autoplay/)
   assert.equal(niconico.attached.src,"https://embed.nicovideo.jp/watch/sm9")
   for(const media of [youtube,niconico]){
-    assert.equal(media.status.hidden,false)
+    assert.equal(media.button.attrs["aria-busy"],"true")
     assert.equal(media.button.hidden,false)
     assert.equal(media.button.disabled,true)
     media.image.events.error()
@@ -114,7 +114,7 @@ for(const coarse of [false,true]){
     assert.equal(media.attached,frame)
     media.attached.events.load()
     assert.equal(media.button.hidden,true)
-    assert.equal(media.status.hidden,true)
+    assert.equal(media.button.attrs["aria-busy"],undefined)
     assert.equal(media.attached.messages.length,0)
   }
   resetVideoPreviews(content)
