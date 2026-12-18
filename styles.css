@@ -392,7 +392,7 @@ html::-webkit-scrollbar-thumb,
   cursor:pointer;
   z-index:1;
 }
-.videoPreviewButton[hidden], .videoPreviewStatus[hidden]{
+.videoPreviewButton[hidden]{
   display:none;
 }
 .videoPreviewButton:focus-visible{
@@ -455,22 +455,7 @@ html::-webkit-scrollbar-thumb,
   border-left:18px solid white;
   margin-left:4px;
 }
-.videoPreviewStatus{
-  position:absolute;
-  top:12px;
-  bottom:auto;
-  left:50%;
-  transform:translateX(-50%);
-  width:max-content;
-  padding:6px 10px;
-  border-radius:6px;
-  background:#000c;
-  color:#fff;
-  font-size:.85rem;
-  pointer-events:none;
-}
-[data-platform="youtube"] .videoPreviewBrand,
-[data-platform="youtube"] .videoPreviewStatus{
+[data-platform="youtube"] .videoPreviewBrand{
   background:#d50000;
 }
 .songMedia .videoPreview iframe{

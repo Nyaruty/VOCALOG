@@ -40,7 +40,6 @@ function videoPreview(platform,id,title,thumbnail){
         <img class="videoPreviewImage" src="${e(thumbnail)}" alt="" loading="eager" decoding="async" fetchpriority="high">
         <span class="videoPreviewPlay" aria-hidden="true"></span>
         <span class="videoPreviewBrand" aria-hidden="true">${brand}</span>
-        <span class="videoPreviewStatus" role="status" hidden>読み込み中…</span>
       </button>
       <template class="videoPreviewTemplate">${iframe}</template>
     </div>`
@@ -63,9 +62,8 @@ function setupVideoPreviews(content){
     if(videoControls.has(host)) continue
     const button = host.querySelector(".videoPreviewButton")
     const image = host.querySelector(".videoPreviewImage")
-    const status = host.querySelector(".videoPreviewStatus")
     const template = host.querySelector(".videoPreviewTemplate")
-    if(!button || !image || !status || !template?.content) continue
+    if(!button || !image || !template?.content) continue
 
     image.addEventListener("error",()=>{
       image.src = "./assets/song-placeholder.svg"
@@ -81,7 +79,6 @@ function setupVideoPreviews(content){
       button.disabled = false
       button.hidden = false
       button.removeAttribute("aria-busy")
-      status.hidden = true
     }
     const start = ()=>{
       if(frame) return
@@ -90,11 +87,9 @@ function setupVideoPreviews(content){
       frame = next
       button.disabled = true
       button.setAttribute("aria-busy","true")
-      status.hidden = false
       const reveal = ()=>{
         if(frame !== next) return
         clearTimeout(timeout)
-        status.hidden = true
         button.hidden = true
         button.removeAttribute("aria-busy")
       }
