@@ -38,9 +38,9 @@ function songDetail(s,{producers,vocals}) {
     <p>${e(s.summary)}</p>
     <div class="links">${links(s.links)}</div>
     <div class="tags">${[...new Set([...s.tags,...s.genres,...s.recommendTags])].map(t=>`<span class="tag">${e(t)}</span>`).join("")}</div>
-    <div class="songMedia">${youtube ? `<iframe src="https://www.youtube.com/embed/${youtube}" title="${e(s.title)} — YouTube" loading="lazy"
+    <div class="songMedia">${youtube ? `<iframe src="https://www.youtube.com/embed/${youtube}" title="${e(s.title)} — YouTube" loading="eager"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>` : ""}
-    ${niconico ? `<iframe src="https://embed.nicovideo.jp/watch/${niconico}" title="${e(s.title)} — ニコニコ" loading="lazy" allowfullscreen></iframe>` : ""}</div>
+    ${niconico ? `<iframe src="https://embed.nicovideo.jp/watch/${niconico}" title="${e(s.title)} — ニコニコ" loading="eager" allowfullscreen></iframe>` : ""}</div>
     <img class="songFallback" alt="" src="./assets/song-placeholder.svg"${hideFallback ? " hidden" : ""}>
     `
   }
