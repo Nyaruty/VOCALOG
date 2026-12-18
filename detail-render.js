@@ -23,53 +23,13 @@ function videoId(url, platform) {
   return parsed.hostname === "www.nicovideo.jp" ? id : null
 }
 
-function nativePlayer(platform,id,title){
-  return platform === "youtube"
-    ? `<iframe src="https://www.youtube.com/embed/${id}?autoplay=0&amp;playsinline=1" title="${e(title)} — YouTube" loading="eager" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
-    : `<iframe src="https://embed.nicovideo.jp/watch/${id}" title="${e(title)} — ニコニコ" loading="eager" allowfullscreen></iframe>`
-}
-
-const playerConnections = new Set()
-export function warmVideoPlayers(){
-  if(!document.head?.append) return
-  for(const origin of ["https://www.youtube.com","https://embed.nicovideo.jp"]){
-    if(playerConnections.has(origin)) continue
-    if(!document.head.querySelector?.(`link[rel="preconnect"][href="${origin}"]`)){
-      const element = document.createElement("link")
-      element.rel = "preconnect"
-      element.href = origin
-      document.head.append(element)
-    }
-    playerConnections.add(origin)
-  }
-}
-
-const pausedPlayerSources = new WeakMap()
-export function resetVideoPreviews(main){
-  for(const frame of main?.querySelectorAll?.(".songMedia iframe") || []){
-    const source = frame.getAttribute("src")
-    if(!source) continue
-    pausedPlayerSources.set(frame,source)
-    frame.removeAttribute("src")
-  }
-}
-
-export function resumeVideoPreviews(main){
-  for(const frame of main?.querySelectorAll?.(".songMedia iframe") || []){
-    const source = pausedPlayerSources.get(frame)
-    if(!source) continue
-    frame.setAttribute("src",source)
-    pausedPlayerSources.delete(frame)
-  }
-}
-
 function songDetail(s,{producers,vocals}) {
   const youtube = videoId(s.links.youtube,"youtube")
   const niconico = videoId(s.links.niconico,"niconico")
-  const hasPlayer = Boolean(youtube || niconico)
+  const hideFallback = Boolean(youtube || niconico) && !s.thumbnailUrl
   return {
     title:s.title,
-    thumbnail:hasPlayer ? undefined : s.thumbnailUrl,
+    thumbnail:s.thumbnailUrl,
     content:`
     <div class="songTitleLine"><h2 class="title songTitle"><span class="songTitleText">${e(s.title)}</span>
       ${reading(s.title, s.titleKana)}</h2></div>
@@ -78,9 +38,10 @@ function songDetail(s,{producers,vocals}) {
     <p>${e(s.summary)}</p>
     <div class="links">${links(s.links)}</div>
     <div class="tags">${[...new Set([...s.tags,...s.genres,...s.recommendTags])].map(t=>`<span class="tag">${e(t)}</span>`).join("")}</div>
-    <div class="songMedia">${youtube ? nativePlayer("youtube",youtube,s.title) : ""}
-    ${niconico ? nativePlayer("niconico",niconico,s.title) : ""}</div>
-    ${hasPlayer ? "" : '<img class="songFallback" alt="" src="./assets/song-placeholder.svg">'}
+    <div class="songMedia">${youtube ? `<iframe src="https://www.youtube.com/embed/${youtube}" title="${e(s.title)} — YouTube" loading="eager"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>` : ""}
+    ${niconico ? `<iframe src="https://embed.nicovideo.jp/watch/${niconico}" title="${e(s.title)} — ニコニコ" loading="eager" allowfullscreen></iframe>` : ""}</div>
+    <img class="songFallback" alt="" src="./assets/song-placeholder.svg"${hideFallback ? " hidden" : ""}>
     `
   }
 }
@@ -173,7 +134,7 @@ export async function prepareDetail(type,id){
 }
 
 export function loadThumbnail(content,detail){
-  if(!detail.thumbnail || !content) return
+  if(!detail.thumbnail) return
   const fallback = content.querySelector(".songFallback")
   if(!fallback) return
   const preview = new Image()
@@ -198,7 +159,6 @@ export function detailMain(detail){
 
 export async function renderInitialDetail(type){
   const route = routes[type]
-  if(type === "song") warmVideoPlayers()
   qs("header").innerHTML = headerHtml(route.active)
   try{
     const detail = await prepareDetail(type,getParam("id"))
