@@ -29,15 +29,15 @@ assert.equal(Object.keys(failed.thumbnails).length,0)
 assert.ok(failed.warnings.length>0)
 Object.assign(niconicoThumbnails,generated.thumbnails)
 
-const {prepareDetail,loadThumbnail,resetVideoPreviews} = await import("../detail-render.js")
+const {prepareDetail,loadThumbnail,resetVideoPreviews,resumeVideoPreviews} = await import("../detail-render.js")
 for(const song of songs){
   const detail = await prepareDetail("song",song.id)
   if(song.links.youtube){
     const id = new URL(song.links.youtube).searchParams.get("v")
     assert.ok(detail.content.includes('src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg"'))
     assert.ok(detail.content.includes('data-platform="youtube"'))
-    assert.ok(detail.content.includes('/embed/'+id+'?autoplay=1&amp;playsinline=1"'))
-    assert.match(detail.content,/allow="accelerometer; autoplay;/)
+    assert.ok(detail.content.includes('/embed/'+id+'?autoplay=0&amp;playsinline=1"'))
+    assert.doesNotMatch(detail.content,/allow="[^"]*autoplay/)
     assert.match(detail.content,/>YouTube<\/span>/)
   }else assert.doesNotMatch(detail.content,/data-platform="youtube"/)
   if(song.links.niconico){
@@ -76,7 +76,8 @@ function makeHost(platform){
   let attached
   const frameTemplate={cloneNode(){
     const frame=new Node()
-    frame.src=platform==="youtube"?"https://www.youtube.com/embed/91R2hdV_-aQ?autoplay=1":"https://embed.nicovideo.jp/watch/sm9"
+    frame.src=platform==="youtube"?"https://www.youtube.com/embed/91R2hdV_-aQ?autoplay=0":"https://embed.nicovideo.jp/watch/sm9"
+    frame.allow=platform==="youtube"?"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture":""
     frame.messages=[]
     frame.contentWindow={postMessage:(message,origin)=>frame.messages.push({message,origin})}
     frame.remove=()=>{if(attached===frame)attached=undefined}
@@ -90,65 +91,40 @@ function makeHost(platform){
   }
   return {host,button,image,status,get attached(){return attached}}
 }
-const youtube=makeHost("youtube"),niconico=makeHost("niconico")
-const content={querySelectorAll:()=>[youtube.host,niconico.host]}
 const links=[]
-const windowEvents=new Node()
-globalThis.window={
-  addEventListener:windowEvents.addEventListener.bind(windowEvents),
-  removeEventListener:windowEvents.removeEventListener.bind(windowEvents)
-}
 globalThis.document={createElement:()=>new Node(),head:{append:node=>links.push(node)}}
-loadThumbnail(content,{})
-assert.equal(links.length,0)
-for(const media of [youtube,niconico]){
-  assert.equal(media.attached,undefined)
-  media.image.events.error()
-  assert.equal(media.image.src,"./assets/song-placeholder.svg")
-  media.button.events.pointerenter()
-  media.button.events.focus()
-  media.button.events.click({detail:0})
-  assert.ok(media.attached)
-  assert.equal(media.button.disabled,true)
-  assert.equal(media.button.hidden,false)
-  assert.equal(media.status.hidden,false)
-  const first=media.attached
-  media.button.events.click({detail:1})
-  assert.equal(media.attached,first)
-  if(media===niconico){
-    const url=new URL(first.src)
-    const playerId=url.searchParams.get("playerId")
-    assert.equal(url.searchParams.get("jsapi"),"1")
-    assert.ok(first.allow.includes("autoplay"))
-    assert.equal(first.messages.length,0)
-    const ready={origin:"https://embed.nicovideo.jp",source:first.contentWindow,data:{eventName:"loadComplete",playerId}}
-    windowEvents.events.message({...ready,origin:"https://example.org"})
-    assert.equal(first.messages.length,0)
-    windowEvents.events.message({...ready,source:{}})
-    assert.equal(first.messages.length,0)
-    windowEvents.events.message({...ready,data:{...ready.data,playerId:"wrong"}})
-    assert.equal(first.messages.length,0)
-    windowEvents.events.message(ready)
-    assert.deepEqual(first.messages,[{message:{eventName:"play",sourceConnectorType:1,playerId},origin:"https://embed.nicovideo.jp"}])
-    windowEvents.events.message(ready)
-    assert.equal(first.messages.length,1)
+for(const coarse of [false,true]){
+  globalThis.window={matchMedia:()=>({matches:coarse}),navigator:{userAgent:coarse?"iPhone":"Desktop"}}
+  const youtube=makeHost("youtube"),niconico=makeHost("niconico")
+  const content={querySelectorAll:()=>[youtube.host,niconico.host]}
+  loadThumbnail(content,{})
+  assert.ok(youtube.attached)
+  assert.ok(niconico.attached)
+  assert.equal(new URL(youtube.attached.src).searchParams.get("autoplay"),"0")
+  assert.doesNotMatch(youtube.attached.allow,/autoplay/)
+  assert.equal(niconico.attached.src,"https://embed.nicovideo.jp/watch/sm9")
+  for(const media of [youtube,niconico]){
+    assert.equal(media.status.hidden,false)
+    assert.equal(media.button.hidden,false)
+    assert.equal(media.button.disabled,true)
+    media.image.events.error()
+    assert.equal(media.image.src,"./assets/song-placeholder.svg")
+    const frame=media.attached
+    media.button.events.click({detail:1})
+    assert.equal(media.attached,frame)
+    media.attached.events.load()
+    assert.equal(media.button.hidden,true)
+    assert.equal(media.status.hidden,true)
+    assert.equal(media.attached.messages.length,0)
   }
-  media.attached.events.load()
-  assert.equal(media.button.hidden,true)
-  assert.equal(media.attached.focused,true)
-  assert.equal(media.status.hidden,true)
+  resetVideoPreviews(content)
+  assert.equal(youtube.attached,undefined)
+  assert.equal(niconico.attached,undefined)
+  resumeVideoPreviews(content)
+  assert.ok(youtube.attached)
+  assert.ok(niconico.attached)
+  assert.equal(new URL(youtube.attached.src).searchParams.get("autoplay"),"0")
+  resetVideoPreviews(content)
 }
-assert.deepEqual(links.map(node=>node.href),["https://www.youtube.com","https://embed.nicovideo.jp"])
-resetVideoPreviews(content)
-for(const media of [youtube,niconico]){
-  assert.equal(media.attached,undefined)
-  assert.equal(media.button.hidden,false)
-  assert.equal(media.button.disabled,false)
-}
-niconico.button.events.click({detail:1})
-const cancelled=niconico.attached
-const cancelledId=new URL(cancelled.src).searchParams.get("playerId")
-resetVideoPreviews(content)
-windowEvents.events.message({origin:"https://embed.nicovideo.jp",source:cancelled.contentWindow,data:{eventName:"loadComplete",playerId:cancelledId}})
-assert.equal(cancelled.messages.length,0)
-console.log("Both thumbnail previews, click-to-autoplay, Niconico message validation, cancellation, reset and API-failure fallback passed.")
+assert.deepEqual(new Set(links.map(node=>node.href)),new Set(["https://www.youtube.com","https://embed.nicovideo.jp"]))
+console.log("Unified preloading and native playback on desktop and mobile, no autoplay, history restore, and thumbnail fallback passed.")
