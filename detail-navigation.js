@@ -1,5 +1,5 @@
 import { headerHtml, waitPageReady, loadJson } from "./app.js"
-import { prepareDetail, detailCatalog, detailMain, loadThumbnail } from "./detail-render.js"
+import { prepareDetail, detailCatalog, detailMain, loadThumbnail, resetVideoPreviews } from "./detail-render.js"
 import { mountPage } from "./page-renderers.js"
 import { pageTemplates } from "./page-templates.js"
 
@@ -66,7 +66,10 @@ function reportNavigationError(){
 function show(view){
   clearError()
   const main = document.querySelector("main")
-  if(main !== view.main) main.replaceWith(view.main)
+  if(main !== view.main){
+    resetVideoPreviews(main)
+    main.replaceWith(view.main)
+  }
   document.getElementById("header").innerHTML = headerHtml(view.active)
   document.title = view.title
   document.head.querySelector('meta[name="description"]')?.remove()
@@ -97,7 +100,10 @@ export function installDetailNavigation(){
   activeEntry = newEntry()
   history.replaceState({...history.state,[entryKey]:activeEntry},"",location.href)
   history.scrollRestoration = "manual"
-  window.addEventListener("pagehide",cancelDetailNavigation)
+  window.addEventListener("pagehide",()=>{
+    cancelDetailNavigation()
+    resetVideoPreviews(document.querySelector("main"))
+  })
   window.addEventListener("popstate",()=>{
     cancelDetailNavigation()
     snapshots.set(activeEntry,snapshot())

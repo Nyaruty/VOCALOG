@@ -1,5 +1,6 @@
 import { escapeHtml as e, qs, getParam, headerHtml } from "./app.js"
 import { link, loadCatalog, lookup, names, reading, related, reportError } from "./catalog.js"
+import { niconicoThumbnails } from "./niconico-thumbnails.js"
 
 const routes = {
   song:{active:"songs",back:"index.html",label:"曲",missing:"曲が見つかりませんでした"},
@@ -23,6 +24,94 @@ function videoId(url, platform) {
   return parsed.hostname === "www.nicovideo.jp" ? id : null
 }
 
+function nativeNiconico(id,title){
+  return `<iframe src="https://embed.nicovideo.jp/watch/${id}" title="${e(title)} — ニコニコ" loading="eager" allowfullscreen></iframe>`
+}
+
+function videoPreview(platform,id,title,thumbnail){
+  const isYoutube = platform === "youtube"
+  const brand = isYoutube ? "YouTube" : "ニコニコ動画"
+  const iframe = isYoutube
+    ? `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&amp;playsinline=1" title="${e(title)} — YouTube" loading="eager"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+    : nativeNiconico(id,title)
+  return `<div class="videoPreview" data-platform="${platform}">
+      <button class="videoPreviewButton" type="button" aria-label="${e(title)}を${brand}で再生">
+        <img class="videoPreviewImage" src="${e(thumbnail)}" alt="" loading="eager" decoding="async" fetchpriority="high">
+        <span class="videoPreviewPlay" aria-hidden="true"></span>
+        <span class="videoPreviewBrand" aria-hidden="true">${brand}</span>
+        <span class="videoPreviewStatus" role="status" hidden>読み込み中…</span>
+      </button>
+      <template class="videoPreviewTemplate">${iframe}</template>
+    </div>`
+}
+
+const videoControls = new WeakMap()
+const playerConnections = new Set()
+function warmVideoPlayer(platform){
+  const origin = platform === "youtube" ? "https://www.youtube.com" : "https://embed.nicovideo.jp"
+  if(playerConnections.has(origin)) return
+  const element = document.createElement("link")
+  element.rel = "preconnect"
+  element.href = origin
+  document.head.append(element)
+  playerConnections.add(origin)
+}
+
+function setupVideoPreviews(content){
+  for(const host of content?.querySelectorAll?.(".videoPreview") || []){
+    if(videoControls.has(host)) continue
+    const button = host.querySelector(".videoPreviewButton")
+    const image = host.querySelector(".videoPreviewImage")
+    const status = host.querySelector(".videoPreviewStatus")
+    const template = host.querySelector(".videoPreviewTemplate")
+    if(!button || !image || !status || !template?.content) continue
+
+    image.addEventListener("error",()=>{
+      image.src = "./assets/song-placeholder.svg"
+    },{once:true})
+
+    const warm = ()=>warmVideoPlayer(host.dataset.platform)
+    let frame, timeout
+    const reset = ()=>{
+      clearTimeout(timeout)
+      frame?.remove()
+      frame = undefined
+      button.disabled = false
+      button.hidden = false
+      button.removeAttribute("aria-busy")
+      status.hidden = true
+    }
+    videoControls.set(host,reset)
+    button.addEventListener("pointerenter",warm,{once:true})
+    button.addEventListener("focus",warm,{once:true})
+    button.addEventListener("click",event=>{
+      if(frame) return
+      warm()
+      const next = template.content.firstElementChild.cloneNode(true)
+      frame = next
+      button.disabled = true
+      button.setAttribute("aria-busy","true")
+      status.hidden = false
+      const reveal = ()=>{
+        if(frame !== next) return
+        clearTimeout(timeout)
+        status.hidden = true
+        button.hidden = true
+        button.removeAttribute("aria-busy")
+        if(event.detail === 0) next.focus({preventScroll:true})
+      }
+      next.addEventListener("load",reveal,{once:true})
+      timeout = setTimeout(reveal,10000)
+      host.append(next)
+    })
+  }
+}
+
+export function resetVideoPreviews(main){
+  for(const host of main?.querySelectorAll?.(".videoPreview") || []) videoControls.get(host)?.()
+}
+
 function songDetail(s,{producers,vocals}) {
   const youtube = videoId(s.links.youtube,"youtube")
   const niconico = videoId(s.links.niconico,"niconico")
@@ -38,9 +127,8 @@ function songDetail(s,{producers,vocals}) {
     <p>${e(s.summary)}</p>
     <div class="links">${links(s.links)}</div>
     <div class="tags">${[...new Set([...s.tags,...s.genres,...s.recommendTags])].map(t=>`<span class="tag">${e(t)}</span>`).join("")}</div>
-    <div class="songMedia">${youtube ? `<iframe src="https://www.youtube.com/embed/${youtube}" title="${e(s.title)} — YouTube" loading="eager"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>` : ""}
-    ${niconico ? `<iframe src="https://embed.nicovideo.jp/watch/${niconico}" title="${e(s.title)} — ニコニコ" loading="eager" allowfullscreen></iframe>` : ""}</div>
+    <div class="songMedia">${youtube ? videoPreview("youtube",youtube,s.title,"https://i.ytimg.com/vi/"+youtube+"/hqdefault.jpg") : ""}
+    ${niconico ? (niconicoThumbnails[niconico] ? videoPreview("niconico",niconico,s.title,niconicoThumbnails[niconico]) : nativeNiconico(niconico,s.title)) : ""}</div>
     <img class="songFallback" alt="" src="./assets/song-placeholder.svg"${hideFallback ? " hidden" : ""}>
     `
   }
@@ -134,7 +222,8 @@ export async function prepareDetail(type,id){
 }
 
 export function loadThumbnail(content,detail){
-  if(!detail.thumbnail) return
+  if(typeof window !== "undefined" && content?.querySelectorAll) setupVideoPreviews(content)
+  if(!detail.thumbnail || !content) return
   const fallback = content.querySelector(".songFallback")
   if(!fallback) return
   const preview = new Image()
