@@ -36,8 +36,8 @@ for(const song of songs){
     const id = new URL(song.links.youtube).searchParams.get("v")
     assert.ok(detail.content.includes('src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg"'))
     assert.ok(detail.content.includes('data-platform="youtube"'))
-    assert.ok(detail.content.includes('/embed/'+id+'?autoplay=0&amp;playsinline=1"'))
-    assert.doesNotMatch(detail.content,/allow="[^"]*autoplay/)
+    assert.ok(detail.content.includes('/embed/'+id+'?autoplay=1&amp;playsinline=1"'))
+    assert.match(detail.content,/allow="accelerometer; autoplay;/)
     assert.match(detail.content,/>YouTube<\/span>/)
   }else assert.doesNotMatch(detail.content,/data-platform="youtube"/)
   if(song.links.niconico){
@@ -55,7 +55,17 @@ assert.match((await prepareDetail("song",nicoSong.id)).content,/<iframe src="htt
 
 class Node{
   constructor(){this.events={};this.attrs={};this.hidden=false;this.disabled=false}
-  addEventListener(name,fn){this.events[name]=fn}
+  addEventListener(name,fn){
+    const callbacks=this.events[name]?.callbacks || []
+    callbacks.push(fn)
+    const dispatch=(event)=>{for(const cb of [...callbacks]) cb(event)}
+    dispatch.callbacks=callbacks
+    this.events[name]=dispatch
+  }
+  removeEventListener(name,fn){
+    const callbacks=this.events[name]?.callbacks
+    if(callbacks){const i=callbacks.indexOf(fn);if(i>=0)callbacks.splice(i,1)}
+  }
   setAttribute(name,value){this.attrs[name]=value}
   removeAttribute(name){delete this.attrs[name]}
   focus(){this.focused=true}
@@ -66,6 +76,9 @@ function makeHost(platform){
   let attached
   const frameTemplate={cloneNode(){
     const frame=new Node()
+    frame.src=platform==="youtube"?"https://www.youtube.com/embed/91R2hdV_-aQ?autoplay=1":"https://embed.nicovideo.jp/watch/sm9"
+    frame.messages=[]
+    frame.contentWindow={postMessage:(message,origin)=>frame.messages.push({message,origin})}
     frame.remove=()=>{if(attached===frame)attached=undefined}
     return frame
   }}
@@ -80,7 +93,11 @@ function makeHost(platform){
 const youtube=makeHost("youtube"),niconico=makeHost("niconico")
 const content={querySelectorAll:()=>[youtube.host,niconico.host]}
 const links=[]
-globalThis.window={}
+const windowEvents=new Node()
+globalThis.window={
+  addEventListener:windowEvents.addEventListener.bind(windowEvents),
+  removeEventListener:windowEvents.removeEventListener.bind(windowEvents)
+}
 globalThis.document={createElement:()=>new Node(),head:{append:node=>links.push(node)}}
 loadThumbnail(content,{})
 assert.equal(links.length,0)
@@ -98,6 +115,24 @@ for(const media of [youtube,niconico]){
   const first=media.attached
   media.button.events.click({detail:1})
   assert.equal(media.attached,first)
+  if(media===niconico){
+    const url=new URL(first.src)
+    const playerId=url.searchParams.get("playerId")
+    assert.equal(url.searchParams.get("jsapi"),"1")
+    assert.ok(first.allow.includes("autoplay"))
+    assert.equal(first.messages.length,0)
+    const ready={origin:"https://embed.nicovideo.jp",source:first.contentWindow,data:{eventName:"loadComplete",playerId}}
+    windowEvents.events.message({...ready,origin:"https://example.org"})
+    assert.equal(first.messages.length,0)
+    windowEvents.events.message({...ready,source:{}})
+    assert.equal(first.messages.length,0)
+    windowEvents.events.message({...ready,data:{...ready.data,playerId:"wrong"}})
+    assert.equal(first.messages.length,0)
+    windowEvents.events.message(ready)
+    assert.deepEqual(first.messages,[{message:{eventName:"play",sourceConnectorType:1,playerId},origin:"https://embed.nicovideo.jp"}])
+    windowEvents.events.message(ready)
+    assert.equal(first.messages.length,1)
+  }
   media.attached.events.load()
   assert.equal(media.button.hidden,true)
   assert.equal(media.attached.focused,true)
@@ -110,4 +145,10 @@ for(const media of [youtube,niconico]){
   assert.equal(media.button.hidden,false)
   assert.equal(media.button.disabled,false)
 }
-console.log("Both thumbnail previews, platform labels, independent play, reset and API-failure fallback passed.")
+niconico.button.events.click({detail:1})
+const cancelled=niconico.attached
+const cancelledId=new URL(cancelled.src).searchParams.get("playerId")
+resetVideoPreviews(content)
+windowEvents.events.message({origin:"https://embed.nicovideo.jp",source:cancelled.contentWindow,data:{eventName:"loadComplete",playerId:cancelledId}})
+assert.equal(cancelled.messages.length,0)
+console.log("Both thumbnail previews, click-to-autoplay, Niconico message validation, cancellation, reset and API-failure fallback passed.")
