@@ -133,7 +133,6 @@ export async function openPage(url,type){
   const token = ++revision
   clearError()
   try{
-    // The existing page remains attached until both renderers have completed.
     const [view] = await Promise.all([preparePage(url,type),waitPageReady()])
     if(token !== revision) return
     snapshots.set(activeEntry,snapshot())

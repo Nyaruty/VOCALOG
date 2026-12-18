@@ -139,8 +139,7 @@ body{
 }
 
 .input,
-select,
-textarea{
+select{
   width:100%;
   padding:12px 12px;
   border:1px solid var(--border);
@@ -148,11 +147,6 @@ textarea{
   color:var(--text);
   border-radius:10px;
   font-size:16px;
-}
-
-textarea{
-  min-height:120px;
-  resize:vertical;
 }
 
 .grid,
@@ -321,17 +315,7 @@ select::-ms-expand{
   display:none;
 }
 
-html {
-  overflow-y: scroll;
-}
-
 html{
-  --scroll-thumb:var(--accent);
-  --scroll-track:var(--tint);
-}
-
-html[data-theme="dark"]{
-  --scroll-thumb:var(--accent);
   --scroll-track:var(--tint);
 }
 
@@ -369,10 +353,8 @@ html::-webkit-scrollbar-thumb,
 .songMedia iframe { display:block; width:100%; aspect-ratio:16/9; height:auto; margin-top:12px; }
 
 .songFallback { width:100%; height:auto; margin-top:12px; }
-.row { flex-wrap:wrap; }
-.producerControls { display:grid; grid-template-columns:1fr; gap:14px; }
+.producerControls { display:grid; gap:14px; }
 .producerControl { display:flex; flex-direction:column; gap:8px; min-width:0; }
-.producerControl label { color:var(--muted); font-size:14px; font-weight:700; }
 .producerControl select, .producerControl .input { width:100%; min-height:46px; }
 .producerControls,
 .historyControls,
@@ -441,7 +423,7 @@ html::-webkit-scrollbar-thumb,
   }
 }
 
-:where(a,button,input,select,textarea):focus-visible{
+:where(a,button,input,select):focus-visible{
   outline:2px solid var(--accent);
   outline-offset:3px;
 }
@@ -499,7 +481,6 @@ html::-webkit-scrollbar-thumb,
 
 .input:focus,
 input:focus,
-textarea:focus,
 select:focus,
 select:active,
 select.vocalogSelectOpen{
@@ -527,14 +508,12 @@ select.vocalogSelectOpen{
 @media (hover:none) and (pointer:coarse){
   .input,
   input,
-  select,
-  textarea{
+  select{
     -webkit-tap-highlight-color:transparent;
   }
   .input:is(:active,:focus,:focus-visible),
   input:is(:active,:focus,:focus-visible),
-  select:is(:active,:focus,:focus-visible),
-  textarea:is(:active,:focus,:focus-visible){
+  select:is(:active,:focus,:focus-visible){
     outline:none;
     border-color:var(--accent);
     box-shadow:inset 0 0 0 1px var(--accent);
@@ -542,12 +521,10 @@ select.vocalogSelectOpen{
 }
 
 .input,
-input,
-textarea{
+input{
   caret-color:#000000;
 }
 [data-theme="dark"] .input,
-[data-theme="dark"] input,
-[data-theme="dark"] textarea{
+[data-theme="dark"] input{
   caret-color:#ffffff;
 }
