@@ -469,6 +469,10 @@ html::-webkit-scrollbar-thumb,
   font-size:.85rem;
   pointer-events:none;
 }
+[data-platform="youtube"] .videoPreviewBrand,
+[data-platform="youtube"] .videoPreviewStatus{
+  background:#d50000;
+}
 .songMedia .videoPreview iframe{
   position:absolute;
   inset:0;
