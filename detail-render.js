@@ -32,8 +32,8 @@ function videoPreview(platform,id,title,thumbnail){
   const isYoutube = platform === "youtube"
   const brand = isYoutube ? "YouTube" : "ニコニコ"
   const iframe = isYoutube
-    ? `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&amp;playsinline=1" title="${e(title)} — YouTube" loading="eager"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+    ? `<iframe src="https://www.youtube.com/embed/${id}?autoplay=0&amp;playsinline=1" title="${e(title)} — YouTube" loading="eager"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
     : nativeNiconico(id,title)
   return `<div class="videoPreview" data-platform="${platform}">
       <button class="videoPreviewButton" type="button" aria-label="${e(title)}を${brand}で再生">
@@ -58,43 +58,6 @@ function warmVideoPlayer(platform){
   playerConnections.add(origin)
 }
 
-let nextNiconicoPlayer = 0
-function enableNiconicoAutoplay(frame){
-  const origin = "https://embed.nicovideo.jp"
-  const playerId = "vocalog-"+(++nextNiconicoPlayer)
-  const url = new URL(frame.src)
-  url.searchParams.set("jsapi","1")
-  url.searchParams.set("playerId",playerId)
-  frame.src = url.href
-  frame.allow = "autoplay; encrypted-media; fullscreen"
-
-  let done = false, fallback, deadline
-  const cleanup = ()=>{
-    done = true
-    clearTimeout(fallback)
-    clearTimeout(deadline)
-    window.removeEventListener("message",onMessage)
-    frame.removeEventListener("load",onLoad)
-  }
-  const play = ()=>{
-    if(done) return
-    const target = frame.contentWindow
-    cleanup()
-    target?.postMessage({eventName:"play",sourceConnectorType:1,playerId},origin)
-  }
-  const onMessage = event=>{
-    if(event.origin !== origin || event.source !== frame.contentWindow) return
-    if(event.data?.eventName === "loadComplete" && String(event.data.playerId) === playerId) play()
-  }
-  const onLoad = ()=>{
-    if(!done) fallback = setTimeout(play,1000)
-  }
-  window.addEventListener("message",onMessage)
-  frame.addEventListener("load",onLoad,{once:true})
-  deadline = setTimeout(cleanup,15000)
-  return cleanup
-}
-
 function setupVideoPreviews(content){
   for(const host of content?.querySelectorAll?.(".videoPreview") || []){
     if(videoControls.has(host)) continue
@@ -108,12 +71,11 @@ function setupVideoPreviews(content){
       image.src = "./assets/song-placeholder.svg"
     },{once:true})
 
-    const warm = ()=>warmVideoPlayer(host.dataset.platform)
-    let frame, timeout, cancelAutoplay
+    const platform = host.dataset.platform
+    const warm = ()=>warmVideoPlayer(platform)
+    let frame, timeout
     const reset = ()=>{
       clearTimeout(timeout)
-      cancelAutoplay?.()
-      cancelAutoplay = undefined
       frame?.remove()
       frame = undefined
       button.disabled = false
@@ -121,15 +83,11 @@ function setupVideoPreviews(content){
       button.removeAttribute("aria-busy")
       status.hidden = true
     }
-    videoControls.set(host,reset)
-    button.addEventListener("pointerenter",warm,{once:true})
-    button.addEventListener("focus",warm,{once:true})
-    button.addEventListener("click",event=>{
+    const start = ()=>{
       if(frame) return
       warm()
       const next = template.content.firstElementChild.cloneNode(true)
       frame = next
-      if(host.dataset.platform === "niconico") cancelAutoplay = enableNiconicoAutoplay(next)
       button.disabled = true
       button.setAttribute("aria-busy","true")
       status.hidden = false
@@ -139,17 +97,26 @@ function setupVideoPreviews(content){
         status.hidden = true
         button.hidden = true
         button.removeAttribute("aria-busy")
-        if(event.detail === 0) next.focus({preventScroll:true})
       }
       next.addEventListener("load",reveal,{once:true})
       timeout = setTimeout(reveal,10000)
       host.append(next)
-    })
+    }
+    const resume = start
+    videoControls.set(host,{reset,resume})
+    button.addEventListener("pointerenter",warm,{once:true})
+    button.addEventListener("focus",warm,{once:true})
+    button.addEventListener("click",start)
+    resume()
   }
 }
 
 export function resetVideoPreviews(main){
-  for(const host of main?.querySelectorAll?.(".videoPreview") || []) videoControls.get(host)?.()
+  for(const host of main?.querySelectorAll?.(".videoPreview") || []) videoControls.get(host)?.reset()
+}
+
+export function resumeVideoPreviews(main){
+  for(const host of main?.querySelectorAll?.(".videoPreview") || []) videoControls.get(host)?.resume()
 }
 
 function songDetail(s,{producers,vocals}) {
