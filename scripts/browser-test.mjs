@@ -141,7 +141,7 @@ try {
     assert.equal(await run('document.querySelector(".videoPreview iframe") === null'),true)
     assert.equal(await run('document.querySelector(".videoPreviewImage").src.includes("i.ytimg.com/vi/")'),true)
     await run('document.querySelector(".videoPreviewButton").click()')
-    assert.equal(await run('document.querySelector(".videoPreview iframe").src.includes("autoplay=1")'),true)
+    assert.equal(await run('document.querySelector(".videoPreview iframe").src.includes("autoplay=0")'),true)
     assert.equal(await run('!document.querySelector("main").textContent.includes("Remake ver.") && document.querySelector("main").textContent.includes("歌詞")'),true)
     await open('song.html?id=melt','document.querySelector(".videoPreviewButton, iframe")')
     assert.equal(await run('!document.querySelector(".dateLabel").textContent.includes("4:16")'),true)
