@@ -480,23 +480,13 @@ html::-webkit-scrollbar-thumb,
 }
 
 .input:focus,
-input:focus{
+input:focus,
+select:focus,
+select:active,
+select.vocalogSelectOpen{
   outline:none;
   border-color:var(--accent);
   box-shadow:inset 0 0 0 1px var(--accent);
-}
-
-.selectWrap select:is(:active,:focus,:focus-visible,.vocalogSelectOpen){
-  outline:none;
-  box-shadow:none;
-  border:2px solid var(--accent);
-  padding:11px 43px 11px 11px;
-}
-
-@media (max-width:899px){
-  .selectWrap select:is(:active,:focus,:focus-visible,.vocalogSelectOpen){
-    padding-right:35px;
-  }
 }
 
 #themeToggle:is(:active,:focus):not(:focus-visible){
@@ -522,7 +512,8 @@ input:focus{
     -webkit-tap-highlight-color:transparent;
   }
   .input:is(:active,:focus,:focus-visible),
-  input:is(:active,:focus,:focus-visible){
+  input:is(:active,:focus,:focus-visible),
+  select:is(:active,:focus,:focus-visible){
     outline:none;
     border-color:var(--accent);
     box-shadow:inset 0 0 0 1px var(--accent);
@@ -536,72 +527,4 @@ input{
 [data-theme="dark"] .input,
 [data-theme="dark"] input{
   caret-color:#ffffff;
-}
-
-
-@media (hover:none) and (pointer:coarse){
-  .selectWrap{
-    border-radius:10px;
-    overflow:hidden;
-    -webkit-clip-path:inset(0 round 10px);
-    clip-path:inset(0 round 10px);
-    -webkit-tap-highlight-color:transparent;
-  }
-  .selectWrap select{
-    -webkit-clip-path:inset(0 round 10px);
-    clip-path:inset(0 round 10px);
-    -webkit-tap-highlight-color:transparent;
-    outline:none;
-    box-shadow:none;
-  }
-}
-
-.vocalogSelectFace{
-  display:none;
-}
-
-@media (hover:none) and (pointer:coarse){
-  .vocalogMobileSelect select{
-    position:relative;
-    z-index:1;
-    opacity:0;
-  }
-  .vocalogMobileSelect .vocalogSelectFace{
-    position:absolute;
-    z-index:2;
-    inset:0;
-    display:flex;
-    align-items:center;
-    padding:12px 44px 12px 12px;
-    border:1px solid var(--border);
-    border-radius:10px;
-    background:var(--card);
-    color:var(--text);
-    pointer-events:none;
-    -webkit-tap-highlight-color:transparent;
-  }
-  .vocalogSelectFace > span{
-    display:block;
-    width:100%;
-    min-width:0;
-    white-space:nowrap;
-    overflow:hidden;
-    text-overflow:ellipsis;
-  }
-  .vocalogMobileSelect::after{
-    z-index:3;
-  }
-  .vocalogMobileSelect:is(:active,:focus-within) .vocalogSelectFace{
-    border:2px solid var(--accent);
-    padding:11px 43px 11px 11px;
-  }
-}
-
-@media (max-width:899px) and (hover:none) and (pointer:coarse){
-  .vocalogMobileSelect .vocalogSelectFace{
-    padding-right:36px;
-  }
-  .vocalogMobileSelect:is(:active,:focus-within) .vocalogSelectFace{
-    padding-right:35px;
-  }
 }
