@@ -281,7 +281,6 @@ iframe{
   position:relative;
   flex:1;
   min-width:160px;
-  -webkit-tap-highlight-color:transparent;
 }
 
 .selectWrap select{
@@ -291,9 +290,6 @@ iframe{
   appearance:none;
   -webkit-appearance:none;
   -moz-appearance:none;
-  -webkit-tap-highlight-color:transparent;
-  outline:none;
-  box-shadow:none;
   background:var(--card);
   background-image:none !important;
   color:var(--text);
@@ -484,23 +480,13 @@ html::-webkit-scrollbar-thumb,
 }
 
 .input:focus,
-input:focus{
+input:focus,
+select:focus,
+select:active,
+select.vocalogSelectOpen{
   outline:none;
   border-color:var(--accent);
   box-shadow:inset 0 0 0 1px var(--accent);
-}
-
-.selectWrap select:is(:active,:focus,.vocalogSelectOpen){
-  outline:none;
-  box-shadow:none;
-  border:2px solid var(--accent);
-  padding:11px 43px 11px 11px;
-}
-
-@media (max-width:899px){
-  .selectWrap select:is(:active,:focus,.vocalogSelectOpen){
-    padding-right:35px;
-  }
 }
 
 #themeToggle:is(:active,:focus):not(:focus-visible){
@@ -526,7 +512,8 @@ input:focus{
     -webkit-tap-highlight-color:transparent;
   }
   .input:is(:active,:focus,:focus-visible),
-  input:is(:active,:focus,:focus-visible){
+  input:is(:active,:focus,:focus-visible),
+  select:is(:active,:focus,:focus-visible){
     outline:none;
     border-color:var(--accent);
     box-shadow:inset 0 0 0 1px var(--accent);
@@ -540,4 +527,34 @@ input{
 [data-theme="dark"] .input,
 [data-theme="dark"] input{
   caret-color:#ffffff;
+}
+
+
+@media (hover:none) and (pointer:coarse){
+  .selectWrap{
+    border-radius:10px;
+    overflow:hidden;
+    -webkit-clip-path:inset(0 round 10px);
+    clip-path:inset(0 round 10px);
+    -webkit-tap-highlight-color:transparent;
+  }
+  .selectWrap select{
+    -webkit-clip-path:inset(0 round 10px);
+    clip-path:inset(0 round 10px);
+    -webkit-tap-highlight-color:transparent;
+    outline:none;
+    box-shadow:none;
+  }
+  .selectWrap select:is(:active,:focus,:focus-visible){
+    outline:none;
+    box-shadow:none;
+    border:2px solid var(--accent);
+    padding:11px 43px 11px 11px;
+  }
+}
+
+@media (max-width:899px) and (hover:none) and (pointer:coarse){
+  .selectWrap select:is(:active,:focus,:focus-visible){
+    padding-right:35px;
+  }
 }
