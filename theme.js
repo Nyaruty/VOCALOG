@@ -121,3 +121,47 @@ if (typeof window.matchMedia === "function") {
   window.addEventListener("resize", () => closeOptions(true))
   window.addEventListener("scroll", e => { if (menu && !menu.contains(e.target)) closeOptions() }, true)
 }
+
+if (typeof window.matchMedia === "function" && typeof MutationObserver === "function") {
+  const touch = window.matchMedia("(hover:none) and (pointer:coarse)")
+  const faces = new WeakMap()
+  function updateSelect(select) {
+    let label = faces.get(select)
+    if (!label) {
+      const wrap = select.closest(".selectWrap")
+      if (!wrap || select.multiple || select.size > 1) return
+      const face = document.createElement("span")
+      face.className = "vocalogSelectFace"
+      face.setAttribute("aria-hidden", "true")
+      const font = getComputedStyle(select)
+      for (const name of ["fontFamily", "fontSize", "fontWeight", "fontStyle", "lineHeight"]) {
+        face.style[name] = font[name]
+      }
+      label = document.createElement("span")
+      face.append(label)
+      wrap.append(face)
+      faces.set(select, label)
+      wrap.classList.add("vocalogMobileSelect")
+    }
+    const value = select.selectedOptions[0]?.label || ""
+    if (label.textContent !== value) label.textContent = value
+  }
+  function syncSelects() {
+    if (touch.matches) document.querySelectorAll(".selectWrap select").forEach(updateSelect)
+  }
+  function onSelectChange(event) {
+    if (touch.matches && event.target.matches?.(".selectWrap select")) updateSelect(event.target)
+  }
+  document.addEventListener("input", onSelectChange)
+  document.addEventListener("change", onSelectChange)
+  const observer = new MutationObserver(syncSelects)
+  function updateMode() {
+    observer.disconnect()
+    if (!touch.matches) return
+    syncSelects()
+    observer.observe(document.body, {childList:true, subtree:true, characterData:true, attributes:true, attributeFilter:["selected","label"]})
+  }
+  if (touch.addEventListener) touch.addEventListener("change", updateMode)
+  else touch.addListener(updateMode)
+  updateMode()
+}

@@ -558,3 +558,52 @@ input{
     padding-right:35px;
   }
 }
+
+.vocalogSelectFace{
+  display:none;
+}
+
+@media (hover:none) and (pointer:coarse){
+  .vocalogMobileSelect select{
+    position:relative;
+    z-index:1;
+    opacity:0;
+  }
+  .vocalogMobileSelect .vocalogSelectFace{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    padding:12px 44px 12px 12px;
+    border:1px solid var(--border);
+    border-radius:10px;
+    background:var(--card);
+    color:var(--text);
+    pointer-events:none;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .vocalogSelectFace > span{
+    display:block;
+    width:100%;
+    min-width:0;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .vocalogMobileSelect::after{
+    z-index:2;
+  }
+  .vocalogMobileSelect:is(:active,:focus-within) .vocalogSelectFace{
+    border:2px solid var(--accent);
+    padding:11px 43px 11px 11px;
+  }
+}
+
+@media (max-width:899px) and (hover:none) and (pointer:coarse){
+  .vocalogMobileSelect .vocalogSelectFace{
+    padding-right:36px;
+  }
+  .vocalogMobileSelect:is(:active,:focus-within) .vocalogSelectFace{
+    padding-right:35px;
+  }
+}
