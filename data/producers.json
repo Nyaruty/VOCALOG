@@ -2550,5 +2550,175 @@
       "x": ""
     },
     "publicationStatus": "published"
+  },
+  {
+    "id": "dateken",
+    "name": "DATEKEN",
+    "nameKana": "だてけん",
+    "aliases": [],
+    "debuted": "2009",
+    "summary": "ジャズやR&Bを取り入れた洗練されたサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "monacafactory",
+    "name": "monaca:factory",
+    "nameKana": "もなかふぁくとりー",
+    "aliases": ["10日P"],
+    "debuted": "2008",
+    "summary": "幻想的な電子音と独特な浮遊感のあるメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "hayashikei",
+    "name": "ハヤシケイ",
+    "nameKana": "はやしけい",
+    "aliases": ["KEI", "絵師じゃないKEI"],
+    "debuted": "2008",
+    "summary": "爽やかなギターサウンドと心に響く歌詞が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "murabitop",
+    "name": "村人P",
+    "nameKana": "むらびとぴー",
+    "aliases": ["ラムネ"],
+    "debuted": "2011",
+    "summary": "軽快なギターサウンドと爽やかで切ないメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "ym",
+    "name": "YM",
+    "nameKana": "わいえむ",
+    "aliases": [],
+    "debuted": "2009",
+    "summary": "独特なギターサウンドと中毒性のあるメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "lastnote",
+    "name": "Last Note.",
+    "nameKana": "らすとのーと",
+    "aliases": [],
+    "debuted": "2010",
+    "summary": "疾走感のあるロックサウンドとキャッチーなメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "polyphonicbranch",
+    "name": "PolyphonicBranch",
+    "nameKana": "ぽりふぉにっくぶらんち",
+    "aliases": ["ぽりふぉ"],
+    "debuted": "2009",
+    "summary": "疾走感のあるロックサウンドとドラマチックなメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "fuwarip",
+    "name": "ふわりP",
+    "nameKana": "ふわりぴー",
+    "aliases": [],
+    "debuted": "2010",
+    "summary": "温かみのあるサウンドと優しく親しみやすいメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "satsukigatenkomori",
+    "name": "さつき が てんこもり",
+    "nameKana": "さつきがてんこもり",
+    "aliases": [],
+    "debuted": "2010",
+    "summary": "軽快な電子音とコミカルで中毒性のあるメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "atols",
+    "name": "ATOLS",
+    "nameKana": "あとるす",
+    "aliases": [],
+    "debuted": "2010",
+    "summary": "実験的な電子音と独創的で幻想的な世界観が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
   }
 ]
