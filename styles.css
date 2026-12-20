@@ -479,11 +479,12 @@ html::-webkit-scrollbar-thumb,
   color:#000000;
 }
 
-.input:focus,
-input:focus{
+.input:is(:active,:focus,:focus-visible),
+input:is(:active,:focus,:focus-visible){
   outline:none;
-  border-color:var(--accent);
-  box-shadow:inset 0 0 0 1px var(--accent);
+  box-shadow:none;
+  border:2px solid var(--accent);
+  padding:11px;
 }
 
 .selectWrap select:is(:focus,:active,:focus-visible,.vocalogSelectOpen){
@@ -520,12 +521,6 @@ input:focus{
   input,
   select{
     -webkit-tap-highlight-color:transparent;
-  }
-  .input:is(:active,:focus,:focus-visible),
-  input:is(:active,:focus,:focus-visible){
-    outline:none;
-    border-color:var(--accent);
-    box-shadow:inset 0 0 0 1px var(--accent);
   }
 }
 
