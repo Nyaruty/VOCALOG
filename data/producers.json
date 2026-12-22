@@ -4084,7 +4084,7 @@
   {
     "id": "jusfzhoucun",
     "name": "JUSF周存",
-    "nameKana": "",
+    "nameKana": null,
     "aliases": ["周存"],
     "debuted": "2012",
     "summary": "中国語音源を生かした歌声の重なりと物語性が特徴のボカロP",
@@ -4101,7 +4101,7 @@
   {
     "id": "wuguisui",
     "name": "乌龟Sui",
-    "nameKana": "",
+    "nameKana": null,
     "aliases": [],
     "debuted": "2013",
     "summary": "中国の伝統音楽を取り入れた華やかなメロディが特徴のボカロP",

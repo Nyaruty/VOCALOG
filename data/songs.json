@@ -7413,7 +7413,7 @@
   {
     "id": "guangdexinggong",
     "title": "光的行宫",
-    "titleKana": "",
+    "titleKana": null,
     "producerIds": ["jusfzhoucun"],
     "vocalIds": [],
     "released": "2026-07-19",
