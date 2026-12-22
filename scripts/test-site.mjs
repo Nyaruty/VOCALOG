@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict'
 import {readFile, readdir, access} from 'node:fs/promises'
 import {execFileSync} from 'node:child_process'
-import {matchesSearch, romanizeKana} from '../catalog.js'
+import {matchesSearch, romanizeKana, songTitleMarkup} from '../catalog.js'
 import {catalogExpectations} from './test-catalog-expectations.mjs'
 
 const root = new URL('../',import.meta.url)
@@ -52,6 +52,26 @@ for(const file of files.filter(f=>f.endsWith('.html'))){
 }
 for(const file of files.filter(f=>f.endsWith('.js'))) execFileSync(process.execPath,['--check',new URL(file,root).pathname.replace(/^\/(\w:)/,'$1')])
 const data=JSON.parse(await read('data/songs.json'))
+// All song titles share the same font, including newly added Chinese titles.
+assert.equal(songTitleMarkup({id:'future-chinese-title',title:'汉語・繁體字'}),'<span class="songTitleText">汉語・繁體字</span>')
+assert.equal(songTitleMarkup({id:'future-japanese-title',title:'新しい曲'}),'<span class="songTitleText">新しい曲</span>')
+const titleCss=await read('styles.css')
+assert.match(titleCss,/\.songTitleText\{\s*font-family:"VOCALOG Song Title"/)
+const songTitleFontFaces=[...titleCss.matchAll(/url\("(\.\/assets\/song-title-font\/[^"]+\.woff2)"\) format\("woff2"\);[^}]+unicode-range:([^;]+);/g)]
+assert.ok(songTitleFontFaces.length>1)
+const titleRanges=[]
+for(const [,path,ranges] of songTitleFontFaces){
+  await access(new URL(path,root))
+  for(const range of ranges.split(',')){
+    const [start,end=start]=range.replace(/^U\+/,'').split('-').map(value=>parseInt(value,16))
+    assert.ok(Number.isFinite(start)&&Number.isFinite(end)&&start<=end)
+    titleRanges.push([start,end])
+  }
+}
+for(const character of '光的行宫日本語简体中文繁體龍龙汉'){
+  const cp=character.codePointAt(0)
+  assert.ok(titleRanges.some(([start,end])=>cp>=start&&cp<=end),character)
+}
 const published=data.filter(s=>(s.publicationStatus ?? 'published')==='published')
 const expected=published.length
 const catalog=await catalogExpectations(read)
