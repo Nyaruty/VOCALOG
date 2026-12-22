@@ -52,11 +52,14 @@ for(const file of files.filter(f=>f.endsWith('.html'))){
 }
 for(const file of files.filter(f=>f.endsWith('.js'))) execFileSync(process.execPath,['--check',new URL(file,root).pathname.replace(/^\/(\w:)/,'$1')])
 const data=JSON.parse(await read('data/songs.json'))
-// All song titles share the same font, including newly added Chinese titles.
-assert.equal(songTitleMarkup({id:'future-chinese-title',title:'汉語・繁體字'}),'<span class="songTitleText">汉語・繁體字</span>')
+// Standard song titles inherit the site font; uncommon Han uses one CJK face.
+assert.equal(songTitleMarkup({id:'future-chinese-title',title:'汉語・繁體字'}),'<span class="songTitleText songTitleCjkFallback">汉語・繁體字</span>')
 assert.equal(songTitleMarkup({id:'future-japanese-title',title:'新しい曲'}),'<span class="songTitleText">新しい曲</span>')
 const titleCss=await read('styles.css')
-assert.match(titleCss,/\.songTitleText\{\s*font-family:"VOCALOG Song Title"/)
+assert.equal(songTitleMarkup({id:'any-new-song',title:'光的行宫'}),'<span class="songTitleText songTitleCjkFallback">光的行宫</span>')
+assert.match(titleCss,/\.songTitleText\{\s*font-family:inherit;/)
+assert.match(titleCss,/\.songTitleText\.songTitleCjkFallback\{\s*font-family:"VOCALOG Song Title"/)
+assert.match(titleCss,/\.songTitleLine \.songTitleText\{\s*font-weight:inherit;/)
 const songTitleFontFaces=[...titleCss.matchAll(/url\("(\.\/assets\/song-title-font\/[^"]+\.woff2)"\) format\("woff2"\);[^}]+unicode-range:([^;]+);/g)]
 assert.ok(songTitleFontFaces.length>1)
 const titleRanges=[]
