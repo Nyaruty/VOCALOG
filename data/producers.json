@@ -20,7 +20,9 @@
     "id": "kurousap",
     "name": "黒うさP",
     "nameKana": "くろうさぴー",
-    "aliases": ["WhiteFlame"],
+    "aliases": [
+      "WhiteFlame"
+    ],
     "debuted": "2008",
     "summary": "和風のメロディと疾走感のあるロックサウンドが特徴のボカロP",
     "links": {
@@ -54,7 +56,9 @@
     "id": "kz",
     "name": "kz",
     "nameKana": "けーぜっと",
-    "aliases": ["livetune"],
+    "aliases": [
+      "livetune"
+    ],
     "debuted": "2007",
     "summary": "透明感のあるエレクトロサウンドと洗練されたメロディが特徴のボカロP",
     "links": {
@@ -71,7 +75,9 @@
     "id": "ryo",
     "name": "ryo",
     "nameKana": "りょう",
-    "aliases": ["supercell"],
+    "aliases": [
+      "supercell"
+    ],
     "debuted": "2007",
     "summary": "透明感のあるエレクトロサウンドと洗練されたメロディが特徴のボカロP",
     "links": {
@@ -105,7 +111,9 @@
     "id": "hachi",
     "name": "ハチ",
     "nameKana": "はち",
-    "aliases": ["米津玄師"],
+    "aliases": [
+      "米津玄師"
+    ],
     "debuted": "2009",
     "summary": "独特な世界観とダークで中毒性のあるメロディが特徴のボカロP",
     "links": {
@@ -137,7 +145,9 @@
   },
   {
     "id": "164",
-    "legacyIds": ["p164"],
+    "legacyIds": [
+      "p164"
+    ],
     "name": "164",
     "nameKana": "いちろくよん",
     "aliases": [],
@@ -157,7 +167,9 @@
     "id": "kemu",
     "name": "kemu",
     "nameKana": "けむ",
-    "aliases": ["kemu voxx"],
+    "aliases": [
+      "kemu voxx"
+    ],
     "debuted": "2011",
     "summary": "高速ロックサウンドとドラマ性の強い展開が特徴のボカロP",
     "links": {
@@ -174,7 +186,9 @@
     "id": "jin",
     "name": "じん",
     "nameKana": "じん",
-    "aliases": ["自然の敵P"],
+    "aliases": [
+      "自然の敵P"
+    ],
     "debuted": "2011",
     "summary": "物語性の強い楽曲と疾走感あるロックサウンドが特徴のボカロP",
     "links": {
@@ -208,7 +222,9 @@
     "id": "balloon",
     "name": "バルーン",
     "nameKana": "ばるーん",
-    "aliases": ["須田景凪"],
+    "aliases": [
+      "須田景凪"
+    ],
     "debuted": "2013",
     "summary": "ダークで洗練されたサウンドと比喩的で印象的な歌詞が特徴のボカロP",
     "links": {
@@ -344,7 +360,9 @@
     "id": "pinocchiop",
     "name": "ピノキオピー",
     "nameKana": "ぴのきおぴー",
-    "aliases": ["PinocchioP"],
+    "aliases": [
+      "PinocchioP"
+    ],
     "debuted": "2009",
     "summary": "独特な世界観と風刺的で哲学的な歌詞が特徴のボカロP",
     "links": {
@@ -361,7 +379,9 @@
     "id": "iroha",
     "name": "iroha",
     "nameKana": "いろは",
-    "aliases": ["sasaki"],
+    "aliases": [
+      "sasaki"
+    ],
     "debuted": "2008",
     "summary": "重厚なロックサウンドと力強いギターアレンジが特徴のボカロP",
     "links": {
@@ -393,7 +413,9 @@
   },
   {
     "id": "40mp",
-    "legacyIds": ["p40mP"],
+    "legacyIds": [
+      "p40mP"
+    ],
     "name": "40mP",
     "nameKana": "よんじゅうめーとるぴー",
     "aliases": [],
@@ -413,7 +435,9 @@
     "id": "chouchoup",
     "name": "蝶々P",
     "nameKana": "ちょうちょうぴー",
-    "aliases": ["papiyon"],
+    "aliases": [
+      "papiyon"
+    ],
     "debuted": "2009",
     "summary": "叙情的で美しいメロディと繊細で切ない歌詞が特徴のボカロP",
     "links": {
@@ -498,7 +522,9 @@
     "id": "nanou",
     "name": "ナノウ",
     "nameKana": "なのう",
-    "aliases": ["ほえほえP"],
+    "aliases": [
+      "ほえほえP"
+    ],
     "debuted": "2008",
     "summary": "切なさを帯びたメロディと叙情的な歌詞が特徴のボカロP",
     "links": {
@@ -549,7 +575,9 @@
     "id": "koyori",
     "name": "koyori",
     "nameKana": "こより",
-    "aliases": ["電ポルP"],
+    "aliases": [
+      "電ポルP"
+    ],
     "debuted": "2009",
     "summary": "繊細で内省的な歌詞と透明感のあるロックサウンドが特徴のボカロP",
     "links": {
@@ -583,7 +611,9 @@
     "id": "mothy",
     "name": "mothy",
     "nameKana": "もっちー",
-    "aliases": ["悪ノP"],
+    "aliases": [
+      "悪ノP"
+    ],
     "debuted": "2008",
     "summary": "壮大な物語構成とクラシカルなサウンドが特徴のボカロP",
     "links": {
@@ -617,7 +647,9 @@
     "id": "minato",
     "name": "minato",
     "nameKana": "みなと",
-    "aliases": ["流星P"],
+    "aliases": [
+      "流星P"
+    ],
     "debuted": "2008",
     "summary": "叙情的で壮大なバラードと切なさを帯びたメロディが特徴のボカロP",
     "links": {
@@ -651,7 +683,9 @@
     "id": "tpocket",
     "name": "T-POCKET",
     "nameKana": "てぃーぽけっと",
-    "aliases": ["とみー"],
+    "aliases": [
+      "とみー"
+    ],
     "debuted": "2009",
     "summary": "ポップで親しみやすいメロディと可愛らしい世界観が特徴のボカロP",
     "links": {
@@ -702,7 +736,9 @@
     "id": "nbuna",
     "name": "n-buna",
     "nameKana": "なぶな",
-    "aliases": ["ヨルシカ"],
+    "aliases": [
+      "ヨルシカ"
+    ],
     "debuted": "2012",
     "summary": "叙情的で文学性の高い歌詞と透明感のあるサウンドが特徴のボカロP",
     "links": {
@@ -804,7 +840,9 @@
     "id": "nuyuri",
     "name": "ぬゆり",
     "nameKana": "ぬゆり",
-    "aliases": ["Lanndo"],
+    "aliases": [
+      "Lanndo"
+    ],
     "debuted": "2013",
     "summary": "洗練されたエレクトロサウンドと独特な言葉選びが特徴のボカロP",
     "links": {
@@ -823,7 +861,7 @@
     "nameKana": "いぶ",
     "aliases": [],
     "debuted": "2009",
-    "summary": "歌い手出身のシンガーソングライター",
+    "summary": "力強いギターと独自の世界観が特徴のボカロP",
     "links": {
       "youtube": "https://www.youtube.com/@ooo0eve0ooo",
       "niconico": "https://www.nicovideo.jp/user/10103681",
@@ -838,7 +876,9 @@
     "id": "tokotoko",
     "name": "TOKOTOKO",
     "nameKana": "とことこ",
-    "aliases": ["西沢さんP"],
+    "aliases": [
+      "西沢さんP"
+    ],
     "debuted": "2010",
     "summary": "爽やかでポップなロックサウンドと等身大の恋愛感情を描く歌詞が特徴のボカロP",
     "links": {
@@ -855,7 +895,9 @@
     "id": "easypop",
     "name": "EasyPop",
     "nameKana": "いーじーぽっぷ",
-    "aliases": ["BETTI"],
+    "aliases": [
+      "BETTI"
+    ],
     "debuted": "2009",
     "summary": "ダンサブルでキャッチーなエレクトロポップが特徴のボカロP",
     "links": {
@@ -872,7 +914,9 @@
     "id": "jesusp",
     "name": "じーざすP",
     "nameKana": "じーざすぴー",
-    "aliases": ["ワンダフル☆オポチュニティ！"],
+    "aliases": [
+      "ワンダフル☆オポチュニティ！"
+    ],
     "debuted": "2010",
     "summary": "エネルギッシュでコミカルな楽曲が特徴のボカロP",
     "links": {
@@ -923,7 +967,9 @@
     "id": "19ssoundfactory",
     "name": "19’s Sound Factory",
     "nameKana": "じゅうきゅうずさうんどふぁくとりー",
-    "aliases": ["19 -iku-"],
+    "aliases": [
+      "19 -iku-"
+    ],
     "debuted": "2008",
     "summary": "爽やかで温かみのあるポップサウンドと等身大の感情を描く歌詞が特徴のボカロP",
     "links": {
@@ -1059,7 +1105,9 @@
     "id": "wadatakeaki",
     "name": "和田たけあき",
     "nameKana": "わだたけあき",
-    "aliases": ["くらげP"],
+    "aliases": [
+      "くらげP"
+    ],
     "debuted": "2010",
     "summary": "キャッチーでユーモアのあるロックサウンドとテンポの良い言葉遊びが特徴のボカロP",
     "links": {
@@ -1076,7 +1124,10 @@
     "id": "hitoshizukuyama",
     "name": "ひとしずく×やま△",
     "nameKana": "ひとしずくかけるやまさんかっけー",
-    "aliases": ["ひとしずくP", "やま△"],
+    "aliases": [
+      "ひとしずくP",
+      "やま△"
+    ],
     "debuted": "2008",
     "summary": "物語性の強い壮大な楽曲と緻密な世界観構築が特徴の音楽ユニット",
     "links": {
@@ -1280,7 +1331,9 @@
     "id": "harryp",
     "name": "HarryP",
     "nameKana": "はりーぴー",
-    "aliases": ["はりー"],
+    "aliases": [
+      "はりー"
+    ],
     "debuted": "2013",
     "summary": "温かみのあるメロディと前向きで優しいメッセージ性のある歌詞が特徴のボカロP",
     "links": {
@@ -1365,7 +1418,7 @@
     "id": "osterproject",
     "name": "OSTER project",
     "nameKana": "おすたーぷろじぇくと",
-    "aliases": ["ふわりP"],
+    "aliases": [],
     "debuted": "2007",
     "summary": "華やかでジャズやポップスを取り入れた明るいサウンドが特徴のボカロP",
     "links": {
@@ -1382,7 +1435,9 @@
     "id": "toraboruta",
     "name": "トラボルタ",
     "nameKana": "とらぼるた",
-    "aliases": ["トラボルタP"],
+    "aliases": [
+      "トラボルタP"
+    ],
     "debuted": "2008",
     "summary": "切なさを帯びたメロディと温かみのあるポップサウンドが特徴のボカロP",
     "links": {
@@ -1399,7 +1454,9 @@
     "id": "signalp",
     "name": "シグナルP",
     "nameKana": "しぐなるぴー",
-    "aliases": ["Dios"],
+    "aliases": [
+      "Dios"
+    ],
     "debuted": "2007",
     "summary": "キャッチーで明るいポップサウンドと爽やかなメロディが特徴のボカロP",
     "links": {
@@ -1552,7 +1609,9 @@
     "id": "anythingbecomemoe",
     "name": "AnythingBecomeMoe",
     "nameKana": "えにしんぐびかむもえ",
-    "aliases": ["ABM"],
+    "aliases": [
+      "ABM"
+    ],
     "debuted": "2025",
     "summary": "重低音の効いたエレクトロサウンドと中毒性のあるリズムが特徴のボカロP",
     "links": {
@@ -1569,7 +1628,9 @@
     "id": "jonyakitory",
     "name": "jon-YAKITORY",
     "nameKana": "じょんやきとり",
-    "aliases": ["jon"],
+    "aliases": [
+      "jon"
+    ],
     "debuted": "2013",
     "summary": "独特なリズムと中毒性のあるメロディが特徴のボカロP",
     "links": {
@@ -1586,7 +1647,9 @@
     "id": "giga",
     "name": "Giga",
     "nameKana": "ぎが",
-    "aliases": ["ギガP"],
+    "aliases": [
+      "ギガP"
+    ],
     "debuted": "2010",
     "summary": "重厚な電子音と洗練されたダンスビートが特徴のボカロP",
     "links": {
@@ -1603,7 +1666,9 @@
     "id": "lamazep",
     "name": "ラマーズP",
     "nameKana": "らまーずぴー",
-    "aliases": ["ゴジマジP"],
+    "aliases": [
+      "ゴジマジP"
+    ],
     "debuted": "2008",
     "summary": "かわいらしいメロディと中毒性のあるリズムが特徴のボカロP",
     "links": {
@@ -1620,7 +1685,10 @@
     "id": "carloshakamada",
     "name": "カルロス袴田",
     "nameKana": "かるろすはかまだ",
-    "aliases": ["ダイナミック自演ズ", "サイゼP"],
+    "aliases": [
+      "ダイナミック自演ズ",
+      "サイゼP"
+    ],
     "debuted": "2015",
     "summary": "疾走感のあるロックサウンドとコミカルなメロディが特徴のボカロP",
     "links": {
@@ -1637,7 +1705,9 @@
     "id": "crusher",
     "name": "Crusher",
     "nameKana": "くらっしゃー",
-    "aliases": ["Crusher-P"],
+    "aliases": [
+      "Crusher-P"
+    ],
     "debuted": "2010",
     "summary": "重厚な電子音と英語の歌詞を用いた楽曲が特徴のボカロP",
     "links": {
@@ -1654,7 +1724,9 @@
     "id": "hachiojip",
     "name": "八王子P",
     "nameKana": "はちおうじぴー",
-    "aliases": ["8#Prince"],
+    "aliases": [
+      "8#Prince"
+    ],
     "debuted": "2009",
     "summary": "華やかな電子音と軽快なダンスビートが特徴のボカロP",
     "links": {
@@ -1739,7 +1811,9 @@
     "id": "shiinamota",
     "name": "椎名もた",
     "nameKana": "しいなもた",
-    "aliases": ["ぽわぽわP"],
+    "aliases": [
+      "ぽわぽわP"
+    ],
     "debuted": "2009",
     "summary": "繊細な電子音と切なく独創的なメロディが特徴のボカロP",
     "links": {
@@ -1790,7 +1864,9 @@
     "id": "haraguchisasuke",
     "name": "原口沙輔",
     "nameKana": "はらぐちさすけ",
-    "aliases": ["SASUKE"],
+    "aliases": [
+      "SASUKE"
+    ],
     "debuted": "2023",
     "summary": "実験的な電子音と独創的なリズムが特徴のボカロP",
     "links": {
@@ -1824,7 +1900,9 @@
     "id": "yukopi",
     "name": "ゆこぴ",
     "nameKana": "ゆこぴ",
-    "aliases": ["Yukopi"],
+    "aliases": [
+      "Yukopi"
+    ],
     "debuted": "2019",
     "summary": "コミカルな歌詞と親しみやすいメロディが特徴のボカロP",
     "links": {
@@ -1858,7 +1936,10 @@
     "id": "nanahoshikangengakudan",
     "name": "ナナホシ管弦楽団",
     "nameKana": "ななほしかんげんがくだん",
-    "aliases": ["不純異性交遊P", "岩見陸"],
+    "aliases": [
+      "不純異性交遊P",
+      "岩見陸"
+    ],
     "debuted": "2011",
     "summary": "疾走感のあるギターサウンドとキャッチーなメロディが特徴のボカロP",
     "links": {
@@ -2113,7 +2194,9 @@
     "id": "policepiccadilly",
     "name": "ポリスピカデリー",
     "nameKana": "ぽりすぴかでりー",
-    "aliases": ["Police Piccadilly"],
+    "aliases": [
+      "Police Piccadilly"
+    ],
     "debuted": "2015",
     "summary": "洗練された電子音と透明感のあるメロディが特徴のボカロP",
     "links": {
@@ -2130,7 +2213,9 @@
     "id": "utsup",
     "name": "鬱P",
     "nameKana": "うつぴー",
-    "aliases": ["Utsu-P"],
+    "aliases": [
+      "Utsu-P"
+    ],
     "debuted": "2008",
     "summary": "重厚なメタルサウンドと激しいギターリフが特徴のボカロP",
     "links": {
@@ -2147,7 +2232,9 @@
     "id": "kitanitatsuya",
     "name": "キタニタツヤ",
     "nameKana": "きたにたつや",
-    "aliases": ["こんにちは谷田さん"],
+    "aliases": [
+      "こんにちは谷田さん"
+    ],
     "debuted": "2014",
     "summary": "疾走感のあるロックサウンドと独創的なメロディが特徴のボカロP",
     "links": {
@@ -2164,7 +2251,10 @@
     "id": "sasanomaly",
     "name": "ササノマリイ",
     "nameKana": "ささのまりい",
-    "aliases": ["ねこぼーろ", "sasanomaly"],
+    "aliases": [
+      "ねこぼーろ",
+      "sasanomaly"
+    ],
     "debuted": "2009",
     "summary": "繊細な電子音と浮遊感のあるメロディが特徴のボカロP",
     "links": {
@@ -2181,7 +2271,9 @@
     "id": "honeyworks",
     "name": "HoneyWorks",
     "nameKana": "はにーわーくす",
-    "aliases": ["ハニワ"],
+    "aliases": [
+      "ハニワ"
+    ],
     "debuted": "2010",
     "summary": "青春や恋愛を描いた歌詞とキャッチーなメロディが特徴のボカロPユニット",
     "links": {
@@ -2198,7 +2290,9 @@
     "id": "mafumafu",
     "name": "まふまふ",
     "nameKana": "まふまふ",
-    "aliases": ["Mafumafu"],
+    "aliases": [
+      "Mafumafu"
+    ],
     "debuted": "2012",
     "summary": "疾走感のあるサウンドと感情豊かなメロディが特徴のボカロP",
     "links": {
@@ -2215,7 +2309,9 @@
     "id": "marasy",
     "name": "まらしぃ",
     "nameKana": "まらしぃ",
-    "aliases": ["marasy"],
+    "aliases": [
+      "marasy"
+    ],
     "debuted": "2010",
     "summary": "繊細なピアノの音色と華やかなメロディが特徴のボカロP",
     "links": {
@@ -2266,7 +2362,9 @@
     "id": "yugica",
     "name": "ユギカ",
     "nameKana": "ゆぎか",
-    "aliases": ["Yugica"],
+    "aliases": [
+      "Yugica"
+    ],
     "debuted": "2021",
     "summary": "重厚な電子音とダークで中毒性のあるメロディが特徴のボカロP",
     "links": {
@@ -2334,7 +2432,9 @@
     "id": "komedawara",
     "name": "こめだわら",
     "nameKana": "こめだわら",
-    "aliases": ["猫アレルギー"],
+    "aliases": [
+      "猫アレルギー"
+    ],
     "debuted": "2017",
     "summary": "軽快なギターサウンドと切なく親しみやすいメロディが特徴のボカロP",
     "links": {
@@ -2368,7 +2468,9 @@
     "id": "arukuhito",
     "name": "歩く人",
     "nameKana": "あるくひと",
-    "aliases": [],
+    "aliases": [
+      "Pedestrian"
+    ],
     "debuted": "2016",
     "summary": "柔らかな電子音と浮遊感のあるメロディが特徴のボカロP",
     "links": {
@@ -2419,7 +2521,9 @@
     "id": "haruno",
     "name": "春野",
     "nameKana": "はるの",
-    "aliases": ["haruno"],
+    "aliases": [
+      "haruno"
+    ],
     "debuted": "2017",
     "summary": "柔らかな電子音と浮遊感のあるメロディが特徴のボカロP",
     "links": {
@@ -2453,7 +2557,9 @@
     "id": "emontes",
     "name": "emon(Tes.)",
     "nameKana": "えもん",
-    "aliases": ["emon"],
+    "aliases": [
+      "emon"
+    ],
     "debuted": "2010",
     "summary": "華やかな電子音と軽快でポップなメロディが特徴のボカロP",
     "links": {
@@ -2470,7 +2576,9 @@
     "id": "heavenz",
     "name": "Heavenz",
     "nameKana": "へぶんず",
-    "aliases": ["ヘブンズP"],
+    "aliases": [
+      "ヘブンズP"
+    ],
     "debuted": "2009",
     "summary": "繊細なサウンドと感情豊かで切ないメロディが特徴のボカロP",
     "links": {
@@ -2487,7 +2595,9 @@
     "id": "camellia",
     "name": "かめりあ",
     "nameKana": "かめりあ",
-    "aliases": ["Camellia"],
+    "aliases": [
+      "Camellia"
+    ],
     "debuted": "2010",
     "summary": "多彩な電子音と高速で複雑なリズムが特徴のボカロP",
     "links": {
@@ -2521,7 +2631,9 @@
     "id": "mezamep",
     "name": "めざめP",
     "nameKana": "めざめぴー",
-    "aliases": ["つなまる"],
+    "aliases": [
+      "つなまる"
+    ],
     "debuted": "2010",
     "summary": "繊細なサウンドと切なく幻想的なメロディが特徴のボカロP",
     "links": {
@@ -2538,7 +2650,9 @@
     "id": "yukkedoluce",
     "name": "yukkedoluce",
     "nameKana": "ゆっけどるちぇ",
-    "aliases": ["黒髪ストロングP"],
+    "aliases": [
+      "黒髪ストロングP"
+    ],
     "debuted": "2010",
     "summary": "温かみのあるサウンドと物語性豊かな歌詞が特徴のボカロP",
     "links": {
@@ -2572,7 +2686,9 @@
     "id": "monacafactory",
     "name": "monaca:factory",
     "nameKana": "もなかふぁくとりー",
-    "aliases": ["10日P"],
+    "aliases": [
+      "10日P"
+    ],
     "debuted": "2008",
     "summary": "幻想的な電子音と独特な浮遊感のあるメロディが特徴のボカロP",
     "links": {
@@ -2589,7 +2705,10 @@
     "id": "hayashikei",
     "name": "ハヤシケイ",
     "nameKana": "はやしけい",
-    "aliases": ["KEI", "絵師じゃないKEI"],
+    "aliases": [
+      "KEI",
+      "絵師じゃないKEI"
+    ],
     "debuted": "2008",
     "summary": "爽やかなギターサウンドと心に響く歌詞が特徴のボカロP",
     "links": {
@@ -2606,7 +2725,9 @@
     "id": "murabitop",
     "name": "村人P",
     "nameKana": "むらびとぴー",
-    "aliases": ["ラムネ"],
+    "aliases": [
+      "ラムネ"
+    ],
     "debuted": "2011",
     "summary": "軽快なギターサウンドと爽やかで切ないメロディが特徴のボカロP",
     "links": {
@@ -2657,7 +2778,9 @@
     "id": "polyphonicbranch",
     "name": "PolyphonicBranch",
     "nameKana": "ぽりふぉにっくぶらんち",
-    "aliases": ["ぽりふぉ"],
+    "aliases": [
+      "ぽりふぉ"
+    ],
     "debuted": "2009",
     "summary": "疾走感のあるロックサウンドとドラマチックなメロディが特徴のボカロP",
     "links": {
@@ -2711,6 +2834,1672 @@
     "aliases": [],
     "debuted": "2010",
     "summary": "実験的な電子音と独創的で幻想的な世界観が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kimuta",
+    "name": "きむた",
+    "nameKana": "きむた",
+    "aliases": [],
+    "debuted": "",
+    "summary": "軽快な電子音とコミカルなメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "burirup",
+    "name": "ぶりるP",
+    "nameKana": "ぶりるぴー",
+    "aliases": [
+      "ぶりる"
+    ],
+    "debuted": "",
+    "summary": "疾走感のあるギターと勢いのある歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "anp",
+    "name": "あんP",
+    "nameKana": "あんぴー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "恋愛を描いたポップな歌詞と軽やかな旋律が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "usushioshisuu",
+    "name": "薄塩指数",
+    "nameKana": "うすしおしすう",
+    "aliases": [],
+    "debuted": "",
+    "summary": "ギターを中心としたロックと率直な歌詞が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "slavevvr",
+    "name": "SLAVE.V-V-R",
+    "nameKana": "すれいぶぶいぶいあーる",
+    "aliases": [],
+    "debuted": "",
+    "summary": "多彩なロックサウンドと個性的な曲展開が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "aowifi",
+    "name": "アオワイファイ",
+    "nameKana": "あおわいふぁい",
+    "aliases": [],
+    "debuted": "",
+    "summary": "軽快なリズムと親しみやすいメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "medomia",
+    "name": "メドミア",
+    "nameKana": "めどみあ",
+    "aliases": [],
+    "debuted": "",
+    "summary": "歯切れのよいギターと軽快な掛け合いが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "takenokosyounen",
+    "name": "タケノコ少年",
+    "nameKana": "たけのこしょうねん",
+    "aliases": [],
+    "debuted": "",
+    "summary": "目まぐるしい曲展開とキャッチーなメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "yukinoito",
+    "name": "雪乃イト",
+    "nameKana": "ゆきのいと",
+    "aliases": [],
+    "debuted": "",
+    "summary": "繊細な楽器の重なりと爽やかなバンドサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "chiitana",
+    "name": "ちいたな",
+    "nameKana": "ちいたな",
+    "aliases": [],
+    "debuted": "",
+    "summary": "力強いギターサウンドと印象的な歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "aokigou",
+    "name": "葵木ゴウ",
+    "nameKana": "あおきごう",
+    "aliases": [
+      "午後ティー"
+    ],
+    "debuted": "",
+    "summary": "感情豊かなギターサウンドと心情を描く歌詞が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "yuukisan",
+    "name": "有機酸",
+    "nameKana": "ゆうきさん",
+    "aliases": [
+      "神山羊"
+    ],
+    "debuted": "",
+    "summary": "都会的なリズムと切なく洗練されたメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "senawataru",
+    "name": "瀬名航",
+    "nameKana": "せなわたる",
+    "aliases": [],
+    "debuted": "",
+    "summary": "日常を描く歌詞と柔らかい電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kirishima",
+    "name": "霧島",
+    "nameKana": "きりしま",
+    "aliases": [],
+    "debuted": "",
+    "summary": "UTAUを生かした表情豊かな歌声とメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "samagura",
+    "name": "さまぐら",
+    "nameKana": "さまぐら",
+    "aliases": [],
+    "debuted": "",
+    "summary": "情緒のある旋律とバンドサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "bcno",
+    "name": "BCNO",
+    "nameKana": "びーしーえぬおー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "緻密に重なるギターと陰影のあるメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "toukasa",
+    "name": "とうかさ",
+    "nameKana": "とうかさ",
+    "aliases": [],
+    "debuted": "",
+    "summary": "繊細な旋律と情感のある歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "hanerusakana",
+    "name": "はねるさかな",
+    "nameKana": "はねるさかな",
+    "aliases": [],
+    "debuted": "",
+    "summary": "軽快なリズムと個性的なメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "dopamine",
+    "name": "ど〜ぱみん",
+    "nameKana": "どーぱみん",
+    "aliases": [
+      "ど～ぱみん"
+    ],
+    "debuted": "",
+    "summary": "スウィングするビートと多彩な電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "manika",
+    "name": "manika",
+    "nameKana": "まにか",
+    "aliases": [],
+    "debuted": "",
+    "summary": "印象的な旋律と歌声合成を生かした楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "appy",
+    "name": "appy",
+    "nameKana": "あっぴー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "個性的な言葉選びとギターサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "red",
+    "name": "RED",
+    "nameKana": "れっど",
+    "aliases": [],
+    "debuted": "",
+    "summary": "知声などの歌声を生かした力強いサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "fushi",
+    "name": "Fushi",
+    "nameKana": "ふし",
+    "aliases": [],
+    "debuted": "",
+    "summary": "勢いのあるギターとキャッチーなメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "rukaku",
+    "name": "rukaku",
+    "nameKana": "るかく",
+    "aliases": [],
+    "debuted": "",
+    "summary": "都会的なビートと洗練された電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "a4",
+    "name": "A4。",
+    "nameKana": "えーふぉー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "躍動感のあるリズムと独創的なサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "sabio",
+    "name": "sabio",
+    "nameKana": "さびお",
+    "aliases": [],
+    "debuted": "2024",
+    "summary": "細かいドラムビートと軽快な電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "miru",
+    "name": "miru",
+    "nameKana": "みる",
+    "aliases": [],
+    "debuted": "",
+    "summary": "心情を描く歌詞と感情豊かなメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "ichita",
+    "name": "いちた",
+    "nameKana": "いちた",
+    "aliases": [],
+    "debuted": "",
+    "summary": "重音テトなどの歌声を生かした楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kururingo",
+    "name": "くるりんご",
+    "nameKana": "くるりんご",
+    "aliases": [
+      "丸井幸清"
+    ],
+    "debuted": "",
+    "summary": "物語性のある歌詞と個性的なロックサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "satapanp",
+    "name": "さたぱんP",
+    "nameKana": "さたぱんぴー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "高速の電子音とユーモラスな言葉遊びが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "nbaji",
+    "name": "ンバヂ",
+    "nameKana": "んばぢ",
+    "aliases": [],
+    "debuted": "",
+    "summary": "身近な題材を生かしたユーモアと親しみやすい旋律が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "masarada",
+    "name": "マサラダ",
+    "nameKana": "まさらだ",
+    "aliases": [],
+    "debuted": "",
+    "summary": "ユニークな世界観と弾むリズムが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "yomitanakane",
+    "name": "読谷あかね",
+    "nameKana": "よみたんあかね",
+    "aliases": [],
+    "debuted": "2023",
+    "summary": "繊細なメロディと疾走感のある電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "picco",
+    "name": "picco",
+    "nameKana": "ぴっこ",
+    "aliases": [],
+    "debuted": "",
+    "summary": "きらびやかな電子音とかわいらしいダンスビートが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "irucaice",
+    "name": "いるかアイス",
+    "nameKana": "いるかあいす",
+    "aliases": [
+      "irucaice"
+    ],
+    "debuted": "",
+    "summary": "明るくきらめく電子音と高速のダンスビートが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "twinfield",
+    "name": "Twinfield",
+    "nameKana": "ついんふぃーるど",
+    "aliases": [],
+    "debuted": "",
+    "summary": "洗練されたシンセと緻密なダンスビートが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "cleantears",
+    "name": "Clean Tears",
+    "nameKana": "くりーんてぃあーず",
+    "aliases": [],
+    "debuted": "",
+    "summary": "トランスやハウスを取り入れた透明感のある電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "capchii",
+    "name": "Capchii",
+    "nameKana": "かぷちー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "高速で変化するリズムと華やかな電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kira",
+    "name": "KIRA",
+    "nameKana": "きら",
+    "aliases": [],
+    "debuted": "",
+    "summary": "英語の歌声を生かした力強いエレクトロポップが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "circusp",
+    "name": "CircusP",
+    "nameKana": "さーかすぴー",
+    "aliases": [
+      "Circus-P"
+    ],
+    "debuted": "",
+    "summary": "英語の歌声とキャッチーな電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "ghost",
+    "name": "GHOST",
+    "nameKana": "ごーすと",
+    "aliases": [
+      "GHOST and Pals"
+    ],
+    "debuted": "",
+    "summary": "独特な物語性と不穏な電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "sawtowne",
+    "name": "SAWTOWNE",
+    "nameKana": "そーたうん",
+    "aliases": [],
+    "debuted": "",
+    "summary": "明るく華やかな電子音とキャッチーな英語の歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "jamiepaige",
+    "name": "Jamie Paige",
+    "nameKana": "じぇいみーぺいじ",
+    "aliases": [],
+    "debuted": "",
+    "summary": "感情豊かな旋律と温かい電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "flavorfoley",
+    "name": "FLAVOR FOLEY",
+    "nameKana": "ふれーばーふぉーりー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "多彩な電子音と英語の歌声を生かした楽曲が特徴のボカロPユニット",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "tak",
+    "name": "TAK",
+    "nameKana": "たく",
+    "aliases": [],
+    "debuted": "",
+    "summary": "きめ細かな電子音とリズミカルなダンスサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "vanelily",
+    "name": "Vane Lily",
+    "nameKana": "ゔぇいんりりー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "英語の歌声と情感のある旋律が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "nostraightanswer",
+    "name": "nostraightanswer",
+    "nameKana": "のーすとれーとあんさー",
+    "aliases": [
+      "Lupin"
+    ],
+    "debuted": "",
+    "summary": "高揚感のある電子音と英語の歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "monochromenace",
+    "name": "MonochroMenace",
+    "nameKana": "ものくろめなす",
+    "aliases": [],
+    "debuted": "",
+    "summary": "陰影のある電子音と感情豊かな英語の歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "creepp",
+    "name": "Creep-P",
+    "nameKana": "くりーぷぴー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "ホラーの要素を取り入れた独特な電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "cepheid",
+    "name": "Cepheid",
+    "nameKana": "せふぇいど",
+    "aliases": [],
+    "debuted": "",
+    "summary": "重厚なメタルサウンドとメロディアスなギターが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "ferry",
+    "name": "Ferry",
+    "nameKana": "ふぇりー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "物語性の強い世界観と多彩な歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "steampianist",
+    "name": "Steampianist",
+    "nameKana": "すちーむぴあにすと",
+    "aliases": [],
+    "debuted": "",
+    "summary": "劇的な曲展開と独特な物語性が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "dasu",
+    "name": "Dasu",
+    "nameKana": "だす",
+    "aliases": [],
+    "debuted": "",
+    "summary": "フィリピン語の歌声と激しい電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "momocashew",
+    "name": "momocashew",
+    "nameKana": "ももかしゅー",
+    "aliases": [
+      "Cassie Wei"
+    ],
+    "debuted": "",
+    "summary": "幻想的な物語性と繊細なメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "empathp",
+    "name": "EmpathP",
+    "nameKana": "えんぱすぴー",
+    "aliases": [
+      "Aki Glancy"
+    ],
+    "debuted": "",
+    "summary": "優しいピアノと多彩な歌声合成音源が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "riproducer",
+    "name": "RIProducer",
+    "nameKana": "あーるあいぷろでゅーさー",
+    "aliases": [
+      "R.I.P",
+      "Really Introverted Producer"
+    ],
+    "debuted": "",
+    "summary": "個性的な世界観と印象的な電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "anhduy",
+    "name": "Anh Duy",
+    "nameKana": "あんずい",
+    "aliases": [],
+    "debuted": "",
+    "summary": "英語の歌声とポップな旋律が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "ippotsk",
+    "name": "ippo.tsk",
+    "nameKana": "いっぽてぃーえすけー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "ギターサウンドと表情豊かな英語の歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "meltberry",
+    "name": "Meltberry",
+    "nameKana": "めるとべりー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "メロディアスな電子音と英語の歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "mystsaphyr",
+    "name": "MystSaphyr",
+    "nameKana": "みすとさふぁいあ",
+    "aliases": [],
+    "debuted": "",
+    "summary": "UTAUを生かした幻想的な電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "mjqp",
+    "name": "MJQ-P",
+    "nameKana": "えむじぇいきゅーぴー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "歌声合成を生かした多彩なメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "flangermoose",
+    "name": "Flanger Moose",
+    "nameKana": "ふらんじゃーむーす",
+    "aliases": [],
+    "debuted": "",
+    "summary": "軽快なビートと洗練されたダンスサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "donotcrossp",
+    "name": "DoNotCross-P",
+    "nameKana": "どぅーのっとくろすぴー",
+    "aliases": [
+      "DoNotCrossP",
+      "ChieP",
+      "Chansey"
+    ],
+    "debuted": "",
+    "summary": "UTAUを用いたオリジナル楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "maubox",
+    "name": "Maubox",
+    "nameKana": "まうぼっくす",
+    "aliases": [],
+    "debuted": "",
+    "summary": "スペイン語の歌声とメロディアスなサウンドが特徴のボカロPユニット",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "oddeeo",
+    "name": "ODDEEO",
+    "nameKana": "おでぃお",
+    "aliases": [
+      "Unit.0"
+    ],
+    "debuted": "",
+    "summary": "レトロな電子音と洗練されたダンスビートが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "beatshobon",
+    "name": "beat_shobon",
+    "nameKana": "びーとしょぼん",
+    "aliases": [],
+    "debuted": "",
+    "summary": "機械的な歌声と躍動感のある電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "anamanaguchi",
+    "name": "Anamanaguchi",
+    "nameKana": "あなまなぐち",
+    "aliases": [],
+    "debuted": "",
+    "summary": "ゲーム音楽風の電子音と明るく華やかなサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "mckirobynsp",
+    "name": "Mcki Robyns-P",
+    "nameKana": "まっきーろびんずぴー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "物語を描く歌詞と英語の歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kat",
+    "name": "KAT",
+    "nameKana": "きゃっと",
+    "aliases": [
+      "VocaloKAT",
+      "Katachi P"
+    ],
+    "debuted": "",
+    "summary": "幻想的な電子音と英語の歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "akup",
+    "name": "Aku P",
+    "nameKana": "あくぴー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "加工した歌声とリズミカルな電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "porterrobinson",
+    "name": "Porter Robinson",
+    "nameKana": "ぽーたーろびんそん",
+    "aliases": [],
+    "debuted": "",
+    "summary": "感情豊かなメロディと幻想的な電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "soul",
+    "name": "S.O.U.L.",
+    "nameKana": "そうる",
+    "aliases": [],
+    "debuted": "",
+    "summary": "英語の歌声合成を用いたオリジナル楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "dystop",
+    "name": "DystoP",
+    "nameKana": "でぃすとぴー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "複数の歌声合成音源を生かした表現が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "luluyam",
+    "name": "LuLuYam",
+    "nameKana": "るるやむ",
+    "aliases": [],
+    "debuted": "",
+    "summary": "力強い電子音と個性的な歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "ilem",
+    "name": "ilem",
+    "nameKana": "いれむ",
+    "aliases": [],
+    "debuted": "",
+    "summary": "中国語の歌声と親しみやすい電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "cop",
+    "name": "COP",
+    "nameKana": "こっぷ",
+    "aliases": [],
+    "debuted": "",
+    "summary": "中国語の歌声と情感豊かなメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "vocapeach",
+    "name": "VocaPeach",
+    "nameKana": "ぼかぴーち",
+    "aliases": [
+      "Mrs.Peach"
+    ],
+    "debuted": "",
+    "summary": "多彩な歌声合成音源とポップなメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "zeno",
+    "name": "Zeno",
+    "nameKana": "ぜの",
+    "aliases": [],
+    "debuted": "",
+    "summary": "感情的な旋律と力強いロックサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "yzyx",
+    "name": "YZYX",
+    "nameKana": "わいぜっとわいえっくす",
+    "aliases": [],
+    "debuted": "",
+    "summary": "チップチューン風の電子音と躍動感のあるビートが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "alextripsands",
+    "name": "AlexTrip Sands",
+    "nameKana": "あれっくすとりっぷさんず",
+    "aliases": [],
+    "debuted": "",
+    "summary": "ラテン音楽のリズムとスペイン語の歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "jusfzhoucun",
+    "name": "JUSF周存",
+    "nameKana": "",
+    "aliases": [
+      "周存"
+    ],
+    "debuted": "2012",
+    "summary": "中国語音源を生かした歌声の重なりと物語性が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "wuguisui",
+    "name": "乌龟Sui",
+    "nameKana": "",
+    "aliases": [],
+    "debuted": "",
+    "summary": "中国の伝統音楽を取り入れた華やかなメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "rishiep",
+    "name": "Rishie-P",
+    "nameKana": "りしーぴー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "トランスのビートと透明感のある英語の歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "sedosounder",
+    "name": "SEDO Sounder",
+    "nameKana": "せどさうんだー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "洗練されたサウンドと繊細な歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "3r2",
+    "name": "3R2",
+    "nameKana": "すりーあーるつー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "高速のダンスビートときらびやかな電子音が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "wintermintp",
+    "name": "WintermintP",
+    "nameKana": "うぃんたーみんとぴー",
+    "aliases": [
+      "One Minute Winter"
+    ],
+    "debuted": "",
+    "summary": "英語の歌声とロックサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adys",
+    "name": "AdyS",
+    "nameKana": "あでぃす",
+    "aliases": [
+      "ADYXSHA"
+    ],
+    "debuted": "2011",
+    "summary": "歌声合成を用いたオリジナル曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "louiezong",
+    "name": "Louie Zong",
+    "nameKana": "るーいーぞん",
+    "aliases": [],
+    "debuted": "",
+    "summary": "温かな旋律と多彩な音楽表現が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "jayn",
+    "name": "Jayn (LittleJayneyCakes)",
+    "nameKana": "じぇいん",
+    "aliases": [
+      "LittleJayneyCakes"
+    ],
+    "debuted": "",
+    "summary": "英語の歌声を生かした親しみやすいメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "cillia",
+    "name": "cillia",
+    "nameKana": "しりあ",
+    "aliases": [],
+    "debuted": "",
+    "summary": "歌声合成音源の細やかな調声と表情豊かな歌声が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "vaultkid",
+    "name": "Vault Kid",
+    "nameKana": "ゔぉるときっど",
+    "aliases": [],
+    "debuted": "",
+    "summary": "華やかな電子音と弾むダンスビートが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "pigeonp",
+    "name": "PigeonP",
+    "nameKana": "ぴじょんぴー",
+    "aliases": [],
+    "debuted": "",
+    "summary": "ゲーム音楽風の電子音と個性的なメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "guitarheropianozero",
+    "name": "GuitarHeroPianoZero",
+    "nameKana": "ぎたーひーろーぴあのぜろ",
+    "aliases": [
+      "GHPZ"
+    ],
+    "debuted": "",
+    "summary": "英語の歌声と繊細なダンスサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "utayamato",
+    "name": "Uta Yamato",
+    "nameKana": "うたやまと",
+    "aliases": [
+      "Cecile",
+      "CecilP"
+    ],
+    "debuted": "",
+    "summary": "英語の歌声合成を用いた楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "deathohagi",
+    "name": "デスおはぎ",
+    "nameKana": "ですおはぎ",
+    "aliases": [
+      "松任谷P"
+    ],
+    "debuted": "",
+    "summary": "重音テトの歌声を生かした和風ロックが特徴のボカロP",
     "links": {
       "youtube": "",
       "niconico": "",
