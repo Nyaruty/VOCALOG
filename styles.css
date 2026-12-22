@@ -353,6 +353,7 @@ html::-webkit-scrollbar-thumb,
 .songMedia iframe { display:block; width:100%; aspect-ratio:16/9; height:auto; margin-top:12px; }
 
 .songFallback { width:100%; height:auto; margin-top:12px; }
+[data-theme="dark"] .songFallback[src="./assets/song-placeholder.svg"] { filter:invert(1); }
 .producerControls { display:grid; gap:14px; }
 .producerControl { display:flex; flex-direction:column; gap:8px; min-width:0; }
 .producerControl select, .producerControl .input { width:100%; min-height:46px; }
