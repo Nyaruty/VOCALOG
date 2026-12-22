@@ -7,10 +7,12 @@ import { tmpdir } from 'node:os'
 import { dirname, extname, join, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { once } from 'node:events'
+import { catalogExpectations } from './test-catalog-expectations.mjs'
 
 const chromePath = process.env.VOCALOG_CHROME
 if (!chromePath) throw Error('Set VOCALOG_CHROME to the Chrome executable path.')
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+const catalog = await catalogExpectations(path => readFile(join(root,path),'utf8'))
 const temporary = await mkdtemp(join(tmpdir(),'vocalog-test-'))
 const types = {'.html':'text/html','.js':'text/javascript','.json':'application/json','.css':'text/css','.svg':'image/svg+xml'}
 const missing = []
@@ -87,48 +89,63 @@ try {
   }
   const set=(id,value,event='change')=>run(`document.getElementById(${JSON.stringify(id)}).value=${JSON.stringify(value)};
     document.getElementById(${JSON.stringify(id)}).dispatchEvent(new Event(${JSON.stringify(event)}))`)
+  const listIds = () => run('[...document.querySelectorAll("#list a.cardLink")].map(a=>new URL(a.href).searchParams.get("id"))')
+  const expectSongSearch = async (query, targetId, filters={}) => {
+    const ids = await listIds()
+    const wanted = catalog.songIds(query,filters)
+    assert.deepEqual([...ids].sort(),[...wanted].sort(),query)
+    assert.equal(await run('document.getElementById("count").textContent'),wanted.length+' 曲')
+    if(targetId) {
+      const target = catalog.songs.find(song=>song.id===targetId)
+      assert.equal(ids.includes(targetId),Boolean(target && wanted.includes(targetId)),query)
+      if(target && Object.keys(filters).length===0) assert.ok(ids.includes(targetId),query)
+    }
+  }
+  const expectProducerSearch = async (query,targetId) => {
+    const ids=await listIds()
+    const wanted=catalog.producerIds(query)
+    assert.deepEqual([...ids].sort(),[...wanted].sort(),query)
+    assert.equal(await run('document.getElementById("count").textContent'),wanted.length+' 人')
+    if(catalog.producers.some(row=>row.id===targetId)) assert.ok(ids.includes(targetId),query)
+  }
   for(const [width,height] of [[1366,900],[320,740],[390,844],[430,932]]){
     await cdp('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<500})
     await open('index.html','document.querySelector("#list .card")')
     assert.equal(await run('document.querySelector("#q").placeholder === "曲名／ボカロP／ボカロで検索"'),true)
     const total=await run('document.querySelectorAll("#list .card").length')
-    assert.ok(total>=17)
+    assert.equal(total,catalog.songs.length)
     assert.equal(await run('document.documentElement.scrollWidth <= innerWidth'),true)
     for (const keyword of ['VOCALOID','バラード','かっこいい']) {
       await set('q',keyword,'input')
       assert.equal(await run('document.querySelectorAll("#list a").length'),0)
     }
     await set('q','','input')
-    const firstNew=await run('document.querySelector("#list a").href')
-    await set('sort','old')
-    assert.notEqual(await run('document.querySelector("#list a").href'),firstNew)
-    await set('sort','kana')
-    assert.equal(await run('[...document.querySelectorAll("#list .reading")].map(x=>x.textContent).every((x,i,a)=>i===0||a[i-1].localeCompare(x,"ja")<=0)'),true)
+    for(const mode of ['new','old','kana']){
+      await set('sort',mode)
+      assert.deepEqual(await listIds(),catalog.songOrder(mode),mode)
+    }
     await set('q','しゃるる','input')
-    assert.equal(await run('document.querySelectorAll("#list a").length'),1)
-    assert.equal(await run('document.querySelector("#list a").href.endsWith("id=charles")'),true)
-    assert.equal(await run('document.querySelector("#list .reading") === null'),true)
+    await expectSongSearch('しゃるる','charles')
+    assert.equal(await run(`document.querySelector('#list a[href$="id=charles"] .reading') === null`),true)
     await set('q','','input')
     for (const keyword of ['melt','meruto','meluto']) {
       await set('q',keyword,'input')
-      assert.equal(await run('document.querySelectorAll("#list a").length'),1)
-      assert.equal(await run('document.querySelector("#list a").href.endsWith("id=melt")'),true)
+      await expectSongSearch(keyword,'melt')
     }
     await set('q','','input')
     for (const keyword of ['shoujo rei','syouzyorei','shōjo rei','shoojo-rei']) {
       await set('q',keyword,'input')
-      assert.equal(await run('document.querySelectorAll("#list a").length'),1)
-      assert.equal(await run('document.querySelector("#list a").href.endsWith("id=syouzyorei")'),true)
+      await expectSongSearch(keyword,'syouzyorei')
     }
     await set('q','','input')
     await set('q','ＲＯＫＩ','input')
-    assert.equal(await run('document.querySelectorAll("#list a").length'),1)
+    await expectSongSearch('ＲＯＫＩ','roki')
     await set('genre','ロック')
-    assert.equal(await run('document.querySelectorAll("#list a").length'),1)
+    await expectSongSearch('ＲＯＫＩ','roki',{genre:'ロック'})
     await set('feature','かっこいい')
-    assert.equal(await run('document.querySelectorAll("#list a").length'),1)
+    await expectSongSearch('ＲＯＫＩ','roki',{genre:'ロック',feature:'かっこいい'})
     await set('tag','可不')
-    assert.equal(await run('document.querySelectorAll("#list a").length'),0)
+    await expectSongSearch('ＲＯＫＩ','roki',{genre:'ロック',feature:'かっこいい',tag:'可不'})
     await run('document.querySelector("#themeToggle").click()')
     assert.equal(await run('localStorage.getItem("vocalog-theme") === document.documentElement.dataset.theme'),true)
     const savedTheme=await run('document.documentElement.dataset.theme')
@@ -166,16 +183,14 @@ try {
     assert.equal(await run('Math.abs(document.querySelector("#sort").getBoundingClientRect().top - document.querySelector("#q").getBoundingClientRect().top) < 2'),true)
     for (const keyword of ['ichirokuyon','itiroku yon']) {
       await set('q',keyword,'input')
-      assert.equal(await run('document.querySelectorAll("#list a").length'),1)
-      assert.equal(await run('document.querySelector("#list a").href.endsWith("id=164")'),true)
+      await expectProducerSearch(keyword,'164')
     }
     await set('q','yonzyu metoru pi','input')
-    assert.equal(await run('document.querySelectorAll("#list a").length'),1)
-    assert.equal(await run('document.querySelector("#list a").href.endsWith("id=40mp")'),true)
+    await expectProducerSearch('yonzyu metoru pi','40mp')
     await set('q','','input')
-    for (const [mode,id] of [['new','anythingbecomemoe'],['old','osterproject']]) {
+    for (const mode of ['new','old','kana']) {
       await set('sort',mode)
-      assert.equal(await run('document.querySelector("#list a").href.endsWith("id='+id+'")'),true)
+      assert.deepEqual(await listIds(),catalog.producerOrder(mode),mode)
     }
     await open('producer.html?id=mizunoatsu','document.querySelector("#songs a")')
     assert.equal(await run('document.querySelector("#content").textContent.includes("2019")'),true)

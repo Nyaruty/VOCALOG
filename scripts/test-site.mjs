@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import {readFile, readdir, access} from 'node:fs/promises'
 import {execFileSync} from 'node:child_process'
 import {matchesSearch, romanizeKana} from '../catalog.js'
+import {catalogExpectations} from './test-catalog-expectations.mjs'
 
 const root = new URL('../',import.meta.url)
 const read = path => readFile(new URL(path,root),'utf8')
@@ -53,6 +54,26 @@ for(const file of files.filter(f=>f.endsWith('.js'))) execFileSync(process.execP
 const data=JSON.parse(await read('data/songs.json'))
 const published=data.filter(s=>(s.publicationStatus ?? 'published')==='published')
 const expected=published.length
+const catalog=await catalogExpectations(read)
+const listIds=type=>[...element('list').html.matchAll(new RegExp(type+'\\.html\\?id=([^"&]+)','g'))].map(match=>decodeURIComponent(match[1]))
+function checkSongSearch(query, targetId, filters={}){
+  const ids=listIds('song')
+  const wanted=catalog.songIds(query,filters)
+  assert.deepEqual([...ids].sort(),[...wanted].sort(),query)
+  assert.equal(element('count').textContent,wanted.length+' 曲',query)
+  if(targetId) {
+    const target=catalog.songs.find(song=>song.id===targetId)
+    assert.equal(ids.includes(targetId),Boolean(target && wanted.includes(targetId)),query)
+    if(target && Object.keys(filters).length===0) assert.ok(wanted.includes(targetId),query)
+  }
+}
+function checkProducerSearch(query,targetId){
+  const ids=listIds('producer')
+  const wanted=catalog.producerIds(query)
+  assert.deepEqual([...ids].sort(),[...wanted].sort(),query)
+  assert.equal(element('count').textContent,wanted.length+' 人',query)
+  if(catalog.producers.some(row=>row.id===targetId)) assert.ok(ids.includes(targetId),query)
+}
 assert.ok(matchesSearch('バラード', 'ﾊﾞﾗｰﾄﾞ'))
 assert.ok(!matchesSearch('ハラード', 'バラード'))
 const variantRules = [
@@ -92,6 +113,7 @@ for (const keyword of ['はつねみく','ハツネミク','hatunemiku','hatsune
 }
 element('q').fire('input','')
 assert.equal(element('count').textContent,expected+' 曲')
+checkSongSearch('')
 const filterValues = id => element(id).options.map(option => option.value)
 const filterConfig = JSON.parse(await read('data/config.json'))
 assert.deepEqual(filterValues('tag'),filterConfig.tags)
@@ -109,37 +131,32 @@ for(const keyword of ['VOCALOID','バラード','かっこいい']){
   assert.equal(element('count').textContent,'0 曲')
 }
 element('q').fire('input','')
-const first=()=>element('list').html.match(/song\.html\?id=([^"]+)/)[1]
-const newest=first()
-element('sort').fire('change','old')
-assert.notEqual(first(),newest)
-element('sort').fire('change','kana')
-assert.equal(first(),[...published].sort((a,b)=>a.titleKana.localeCompare(b.titleKana,'ja')||a.title.localeCompare(b.title,'ja'))[0].id)
+for(const mode of ['new','old','kana']){
+  element('sort').fire('change',mode)
+  assert.deepEqual(listIds('song'),catalog.songOrder(mode),mode)
+}
 element('q').fire('input','しゃるる')
-assert.equal(element('count').textContent,'1 曲')
-assert.match(element('list').html,/song\.html\?id=charles/)
+checkSongSearch('しゃるる','charles')
 assert.doesNotMatch(element('list').html,/class="reading"/)
 element('q').fire('input','')
 for(const keyword of ['melt','meruto','meluto']){
   element('q').fire('input',keyword)
-  assert.equal(element('count').textContent,'1 曲')
-  assert.match(element('list').html,/song\.html\?id=melt/)
+  checkSongSearch(keyword,'melt')
 }
 element('q').fire('input','')
 for(const keyword of ['shoujo rei','syouzyorei','shōjo rei','shoojo-rei']){
   element('q').fire('input',keyword)
-  assert.equal(element('count').textContent,'1 曲')
-  assert.match(element('list').html,/song\.html\?id=syouzyorei/)
+  checkSongSearch(keyword,'syouzyorei')
 }
 element('q').fire('input','')
 element('q').fire('input','ＲＯＫＩ')
-assert.equal(element('count').textContent,'1 曲')
+checkSongSearch('ＲＯＫＩ','roki')
 element('genre').fire('change','ロック')
+checkSongSearch('ＲＯＫＩ','roki',{genre:'ロック'})
 element('feature').fire('change','かっこいい')
-assert.equal(first(),'roki')
+checkSongSearch('ＲＯＫＩ','roki',{genre:'ロック',feature:'かっこいい'})
 element('tag').fire('change','可不')
-assert.equal(element('count').textContent,'0 曲')
-assert.equal(element('list').html,'')
+checkSongSearch('ＲＯＫＩ','roki',{genre:'ロック',feature:'かっこいい',tag:'可不'})
 const recommendedCount=published.filter(song=>song.recommended).length
 await page('recommend')
 assert.match(element('recTag').html,/中毒性/)
@@ -183,17 +200,15 @@ element('q').fire('input','繊細で透明感のあるメロディ')
 assert.doesNotMatch(element('list').html,/producer\.html\?id=mizunoatsu/)
 for(const keyword of ['ichirokuyon','itiroku yon']){
   element('q').fire('input',keyword)
-  assert.equal(element('count').textContent,'1 人')
-  assert.match(element('list').html,/producer\.html\?id=164/)
+  checkProducerSearch(keyword,'164')
 }
 element('q').fire('input','yonzyu metoru pi')
-assert.equal(element('count').textContent,'1 人')
-assert.match(element('list').html,/producer\.html\?id=40mp/)
+checkProducerSearch('yonzyu metoru pi','40mp')
 element('q').fire('input','')
-element('sort').fire('change','new')
-assert.match(element('list').html,/^\s*<a[^>]*id=anythingbecomemoe/)
-element('sort').fire('change','old')
-assert.match(element('list').html,/^\s*<a[^>]*id=osterproject/)
+for(const mode of ['new','old','kana']){
+  element('sort').fire('change',mode)
+  assert.deepEqual(listIds('producer'),catalog.producerOrder(mode),mode)
+}
 await page('producer','?id=mizunoatsu')
 assert.match(element('content').html,/2019/)
 assert.match(element('songs').html,/ikiru/)
