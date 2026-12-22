@@ -200,6 +200,7 @@ select{
 
 .songTitleText.songTitleCjkFallback{
   font-family:"VOCALOG Song Title", "Noto Sans CJK JP", "Noto Sans JP", system-ui, -apple-system, sans-serif;
+  font-size:0.94em;
 }
 
 .muted{
