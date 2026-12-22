@@ -112,10 +112,14 @@ export function reportError(error) {
   console.error(error)
 }
 
+export function songTitleMarkup(song) {
+  return `<span class="songTitleText">${e(song.title || "無題")}</span>`
+}
+
 export function songCard(song, producers, vocals) {
   const credits = [names(related(song.producerIds, producers)), names(related(song.vocalIds, vocals))]
   return `<a class="card cardLink" href="./song.html?id=${encodeURIComponent(song.id)}">
-    <h2 class="title">${e(song.title)} ${reading(song.title, song.titleKana)}</h2>
+    <h2 class="title">${songTitleMarkup(song)} ${reading(song.title, song.titleKana)}</h2>
     <p class="muted">${e(credits.join("／"))}</p>
     <p class="muted dateLabel">公開：${e(song.released)}</p>
     <p class="muted">${e(song.summary)}</p>

@@ -1,5 +1,5 @@
 import { escapeHtml as e, qs, getParam, headerHtml } from "./app.js"
-import { link, loadCatalog, lookup, names, reading, related, reportError } from "./catalog.js"
+import { link, loadCatalog, lookup, names, reading, related, reportError, songTitleMarkup } from "./catalog.js"
 
 const routes = {
   song:{active:"songs",back:"index.html",label:"曲",missing:"曲が見つかりませんでした"},
@@ -31,7 +31,7 @@ function songDetail(s,{producers,vocals}) {
     title:s.title,
     thumbnail:s.thumbnailUrl,
     content:`
-    <div class="songTitleLine"><h2 class="title songTitle"><span class="songTitleText">${e(s.title)}</span>
+    <div class="songTitleLine"><h2 class="title songTitle">${songTitleMarkup(s)}
       ${reading(s.title, s.titleKana)}</h2></div>
     <p class="muted">${creditLinks(related(s.producerIds,producers),"producer")}／${creditLinks(related(s.vocalIds,vocals),"vocal")}</p>
     <p class="muted dateLabel">公開：${e(s.released)}</p>
@@ -54,7 +54,7 @@ function representativeSongs(allSongs,credits) {
     note:reps.length ? "" : "未設定のため、最新曲を表示中",
     songs:items.map(s=>`
       <a class="card cardLink repCard" href="./song.html?id=${encodeURIComponent(s.id)}">
-        <h3 class="title">${e(s.title || "無題")}</h3>
+        <h3 class="title">${songTitleMarkup(s)}</h3>
         <p class="muted">${e(credits(s))}</p>
         ${s.released ? `<p class="muted dateLabel">公開：${e(s.released)}</p>` : ""}
         ${s.summary ? `<p class="muted">${e(s.summary)}</p>` : ""}
