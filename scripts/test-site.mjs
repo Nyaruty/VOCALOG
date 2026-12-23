@@ -197,11 +197,18 @@ assert.match(element('archive').html,/new\.html\?month=/)
 await page('history')
 const historyData=JSON.parse(await read('data/history.json'))
 assert.ok(historyData[0].date < historyData.at(-1).date)
-assert.match(element('list').html,/^\s*<div class="card">\s*<h2 class="title">2022年 -/)
-assert.match(element('list').html,/<p class="muted">5月20日、/)
-assert.doesNotMatch(element('list').html,/<h2 class="title">2022年5月20日/)
-element('year').fire('change','2022')
-assert.match(element('list').html,/2022/)
+// Derive the latest history year from published data so newly added events
+// do not break otherwise valid catalog builds.
+const publishedHistory=historyData.filter(item=>(item.publicationStatus ?? 'published')==='published')
+const latestHistory=[...publishedHistory].sort((a,b)=>b.date.localeCompare(a.date))[0]
+assert.ok(latestHistory)
+const [latestYear,latestMonth,latestDay]=latestHistory.date.split('-')
+assert.match(element('list').html,new RegExp('^\\s*<div class="card">\\s*<h2 class="title">'+latestYear+'年 -'))
+assert.match(element('list').html,new RegExp('<p class="muted">0?'+Number(latestMonth)+'月0?'+Number(latestDay)+'日、'))
+assert.doesNotMatch(element('list').html,/<h2 class="title">\d{4}年\d{1,2}月\d{1,2}日/)
+element('year').fire('change',latestYear)
+assert.match(element('list').html,new RegExp('<h2 class="title">'+latestYear+'年 -'))
+assert.ok([...element('list').html.matchAll(/<h2 class="title">(\d{4})年 -/g)].every(m=>m[1]===latestYear))
 element('year').fire('change','')
 for (const query of ['はつねみく','ハツネミク','hatunemiku','hatsunemiku','せんぼんざくら','ユーチューブ']) {
   element('q').fire('input',query)
