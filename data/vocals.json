@@ -153,7 +153,7 @@
     "id": "zundamon",
     "name": "ずんだもん",
     "nameKana": "ずんだもん",
-    "voiceSystems": ["UTAU","VOICEVOX", "NEUTRINO", "CeVIO AI", "VoiSona"],
+    "voiceSystems": ["UTAU", "VOICEVOX", "NEUTRINO", "CeVIO AI", "VoiSona"],
     "voiceProvider": "伊藤ゆいな",
     "released": "2021-06-17",
     "developer": "SSS合同会社",
@@ -251,6 +251,555 @@
     "links": {
       "official": "https://vocalomakets.com/gallery-yukari",
       "wikipedia": "https://ja.wikipedia.org/wiki/結月ゆかり"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "adachirei",
+    "name": "足立レイ",
+    "nameKana": "あだちれい",
+    "voiceSystems": ["UTAU", "A.I.VOICE"],
+    "voiceProvider": "人間の音声を使用しない合成音声",
+    "released": "2018-06-18",
+    "developer": "みさいる",
+    "summary": "無機質で独特な歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://piapro.jp/characters/adachirei",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "anri",
+    "name": "ANRI",
+    "nameKana": "あんり",
+    "voiceSystems": ["Synthesizer V AI", "Synthesizer V 2 AI"],
+    "voiceProvider": "kurapichu",
+    "released": "2021-12-11",
+    "developer": "AUDIOLOGIE／Dreamtonics",
+    "summary": "柔らかく表情豊かな英語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.ah-soft.com/synth-v/audiologie",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "avanna",
+    "name": "AVANNA",
+    "nameKana": "あゔぁんな",
+    "voiceSystems": ["VOCALOID3"],
+    "voiceProvider": "Rachel Dey",
+    "released": "2012-12-22",
+    "developer": "Zero-G",
+    "summary": "穏やかで柔らかな英語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://zero-g.co.uk/products/avanna-vocaloid-3",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "yanhe",
+    "name": "言和",
+    "nameKana": "いぇんほー",
+    "voiceSystems": ["VOCALOID3", "VOCALOID5", "ACE Studio"],
+    "voiceProvider": "劉セイラ",
+    "released": "2013-07-11",
+    "developer": "上海禾念",
+    "summary": "中性的で爽やかな中国語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.vocaloid.com/products/show/v5l_yanhe",
+      "wikipedia": null
+    },
+    "publicationStatus": "published",
+    "aliases": ["YANHE"]
+  },
+  {
+    "id": "ui",
+    "name": "雨衣",
+    "nameKana": "うい",
+    "voiceSystems": ["VoiSona"],
+    "voiceProvider": "しぐれうい",
+    "released": "2025-05-30",
+    "developer": "アンコロール",
+    "summary": "透明感のあるかわいらしい歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.ui-roid.com/about",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "utaneuta",
+    "name": "唄音ウタ",
+    "nameKana": "うたねうた",
+    "voiceSystems": ["UTAU"],
+    "voiceProvider": "AquesTalk（女声1）",
+    "released": "2008-03-06",
+    "developer": "飴屋／菖蒲",
+    "summary": "機械的で素朴な歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://utaneuta.utau-synth.com/about.html",
+      "wikipedia": null
+    },
+    "publicationStatus": "published",
+    "aliases": ["デフォ子"]
+  },
+  {
+    "id": "miki",
+    "name": "SF-A2 開発コード miki",
+    "nameKana": "えすえふえーつーかいはつこーどみき",
+    "voiceSystems": ["VOCALOID2", "VOCALOID4", "Synthesizer V 2 AI"],
+    "voiceProvider": "フルカワミキ",
+    "released": "2009-12-04",
+    "developer": "AH-Software",
+    "summary": "独特のアクセントと柔らかな歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.ah-soft.com/miki",
+      "wikipedia": "https://en.wikipedia.org/wiki/SF-A2_Miki"
+    },
+    "publicationStatus": "published",
+    "aliases": ["miki"]
+  },
+  {
+    "id": "eleanorforte",
+    "name": "Eleanor Forte",
+    "nameKana": "えれのあふぉるて",
+    "voiceSystems": ["Synthesizer V", "Synthesizer V AI"],
+    "voiceProvider": "非公開",
+    "released": "2018-08-18",
+    "developer": "VOLOR",
+    "summary": "透明感のある英語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.dreamtonics.com.cn/lineup/eleanor-forte",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "one",
+    "name": "ONE",
+    "nameKana": "おね",
+    "voiceSystems": ["CeVIO Creative Studio", "CeVIO AI"],
+    "voiceProvider": null,
+    "released": "2015-05-22",
+    "developer": "1st PLACE",
+    "summary": "ハスキーで伸びやかな歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://one-aria.com/software",
+      "wikipedia": null
+    },
+    "publicationStatus": "published",
+    "aliases": ["OИE"]
+  },
+  {
+    "id": "oliver",
+    "name": "Oliver",
+    "nameKana": "おりばー",
+    "voiceSystems": ["VOCALOID3"],
+    "voiceProvider": "非公開",
+    "released": "2011-12-21",
+    "developer": "VocaTone／PowerFX",
+    "summary": "柔らかく澄んだ英語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": null,
+      "wikipedia": "https://zh.wikipedia.org/wiki/Oliver_(软件)"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kyo",
+    "name": "KYO",
+    "nameKana": "きょう",
+    "voiceSystems": ["VOCALOID3", "VOCALOID6 AI"],
+    "voiceProvider": "宮崎湧（なのっくす。）",
+    "released": "2013-06-20",
+    "developer": "ヤマハ",
+    "summary": "力強く張りのある歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.yamaha.com/ja/news_release/2024/24121601",
+      "wikipedia": null
+    },
+    "publicationStatus": "published",
+    "aliases": ["ZOLA PROJECT KYO"]
+  },
+  {
+    "id": "gekiyaku",
+    "name": "ゲキヤク",
+    "nameKana": "げきやく",
+    "voiceSystems": ["UTAU", "VOCALOID6 AI"],
+    "voiceProvider": "くるくる数字",
+    "released": null,
+    "developer": "くるくる数字／ヤマハ",
+    "summary": "芯のある力強い歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.vocaloid.com/products/show/v6vb_gekiyakuv",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "cybersongman",
+    "name": "CYBER SONGMAN",
+    "nameKana": "さいばーそんぐまん",
+    "voiceSystems": ["VOCALOID4", "VOCALOID5"],
+    "voiceProvider": "非公開",
+    "released": "2016-10-31",
+    "developer": "ヤマハ",
+    "summary": "明瞭で落ち着いたアメリカ英語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.vocaloid.com/articles/cybersongman",
+      "wikipedia": "https://zh.wikipedia.org/wiki/CYBER_SONGMAN"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "cyberdiva",
+    "name": "CYBER DIVA",
+    "nameKana": "さいばーでぃーば",
+    "voiceSystems": ["VOCALOID4", "VOCALOID5"],
+    "voiceProvider": "Jenny Shima",
+    "released": "2015-02-04",
+    "developer": "ヤマハ",
+    "summary": "明瞭なアメリカ英語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://archive.yamaha.com/ja/news_release/2015/15012302.html",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cyber_Diva"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "sakanececil",
+    "name": "逆音セシル",
+    "nameKana": "さかねせしる",
+    "voiceSystems": ["UTAU"],
+    "voiceProvider": "霧島",
+    "released": "2016-07-05",
+    "developer": "霧島",
+    "summary": "艶やかで力強い歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://sakane-cecil.jimdofree.com",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "jun",
+    "name": "JUN",
+    "nameKana": "じゅん",
+    "voiceSystems": ["Synthesizer V AI", "Synthesizer V 2 AI"],
+    "voiceProvider": null,
+    "released": "2023-04-20",
+    "developer": "AUDIOLOGIE／Dreamtonics",
+    "summary": "力強く伸びやかな英語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://audiologie.us/products/synthesizer-v-ai-jun-voice-database-english-digital-download",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "sonika",
+    "name": "SONiKA",
+    "nameKana": "そにか",
+    "voiceSystems": ["VOCALOID2"],
+    "voiceProvider": "非公開",
+    "released": "2009-07-15",
+    "developer": "Zero-G",
+    "summary": "明るく軽快な英語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://ec.crypton.co.jp/product/detail/32360",
+      "wikipedia": "https://zh.wikipedia.org/wiki/SONiKA"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "daina",
+    "name": "DAINA",
+    "nameKana": "だいな",
+    "voiceSystems": ["VOCALOID4"],
+    "voiceProvider": "Aki Glancy（EmpathP）",
+    "released": "2015-11-20",
+    "developer": "Zero-G",
+    "summary": "ハスキーで表情豊かな英語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://zero-g.co.uk/collections/vocaloid/products/daina-vocaloid-4",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "chisei",
+    "name": "知声",
+    "nameKana": "ちせい",
+    "voiceSystems": ["VoiSona"],
+    "voiceProvider": "非公開",
+    "released": "2022-02-24",
+    "developer": "テクノスピーチ",
+    "summary": "中性的で透明感のある歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://voisona.com/song/artist",
+      "wikipedia": null
+    },
+    "publicationStatus": "published",
+    "aliases": ["Chis-A"]
+  },
+  {
+    "id": "dex",
+    "name": "DEX",
+    "nameKana": "でっくす",
+    "voiceSystems": ["VOCALOID4"],
+    "voiceProvider": "Sam Blakeslee（nostraightanswer）",
+    "released": "2015-11-20",
+    "developer": "Zero-G",
+    "summary": "表情豊かで芯のある英語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://zero-g.co.uk/products/dex-vocaloid-4",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "nekomurairoha",
+    "name": "猫村いろは",
+    "nameKana": "ねこむらいろは",
+    "voiceSystems": ["VOCALOID2", "VOCALOID4", "Synthesizer V 2 AI"],
+    "voiceProvider": "佳館杏ノ助",
+    "released": "2010-10-22",
+    "developer": "AH-Software",
+    "summary": "力強く表情豊かな歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.ah-soft.com/synth-v/iroha2",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nekomura_Iroha"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "hiyamakiyoteru",
+    "name": "氷山キヨテル",
+    "nameKana": "ひやまきよてる",
+    "voiceSystems": ["VOCALOID2", "VOCALOID4", "Synthesizer V 2 AI"],
+    "voiceProvider": "比山貴咏史",
+    "released": "2009-12-04",
+    "developer": "AH-Software",
+    "summary": "伸びやかで落ち着いた歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.ah-soft.com/kiyoteru",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hiyama_Kiyoteru"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "fukase",
+    "name": "Fukase",
+    "nameKana": "ふかせ",
+    "voiceSystems": ["VOCALOID4"],
+    "voiceProvider": "Fukase",
+    "released": "2016-01-28",
+    "developer": "ヤマハ",
+    "summary": "透明感のある伸びやかな歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://jp.yamaha.com/products/music_production/vocaloid/v4_v_fukase/index.html",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "bruno",
+    "name": "Bruno",
+    "nameKana": "ぶるーの",
+    "voiceSystems": ["VOCALOID3"],
+    "voiceProvider": "非公開",
+    "released": "2011-12-23",
+    "developer": "Voctro Labs",
+    "summary": "深みのあるスペイン語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.voctrolabs.com",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "popy",
+    "name": "POPY",
+    "nameKana": "ぽぴー",
+    "voiceSystems": ["CeVIO AI", "Synthesizer V AI", "Synthesizer V 2 AI"],
+    "voiceProvider": "愛美",
+    "released": "2022-12-21",
+    "developer": "ブシロード",
+    "summary": "明るくはつらつとした歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://yumenokessho.bang-dream.com/products/popy",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "maika",
+    "name": "MAIKA",
+    "nameKana": "まいか",
+    "voiceSystems": ["VOCALOID3"],
+    "voiceProvider": "非公開",
+    "released": "2013-12-18",
+    "developer": "Voctro Labs",
+    "summary": "幅広い音域と表情豊かなスペイン語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.voctrolabs.com",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "mayu",
+    "name": "MAYU",
+    "nameKana": "まゆ",
+    "voiceSystems": ["VOCALOID3"],
+    "voiceProvider": "森永真由美",
+    "released": "2012-12-05",
+    "developer": "EXIT TUNES",
+    "summary": "はっきりとした発音とかわいい歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.vocaloid.com/products/show/v3l_mayu",
+      "wikipedia": "https://zh.wikipedia.org/wiki/MAYU"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "meikamikoto",
+    "name": "鳴花ミコト",
+    "nameKana": "めいかみこと",
+    "voiceSystems": ["VOCALOID5"],
+    "voiceProvider": "小岩井ことり",
+    "released": "2019-03-30",
+    "developer": "ガイノイド",
+    "summary": "クールで力強い中性的な歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.gynoid.jp/items/view/18",
+      "wikipedia": "https://zh.wikipedia.org/wiki/鸣花Hime、Mikoto"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "momonemomo",
+    "name": "桃音モモ",
+    "nameKana": "ももねもも",
+    "voiceSystems": ["UTAU"],
+    "voiceProvider": "藤本萌々子",
+    "released": "2008-05-22",
+    "developer": "藤本萌々子",
+    "summary": "優しく柔らかな歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://w.atwiki.jp/momonemomo/pages/52.html",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "mochen",
+    "name": "默辰",
+    "nameKana": "もーちぇん",
+    "voiceSystems": ["Synthesizer V AI", "Synthesizer V 2 AI"],
+    "voiceProvider": "非公開",
+    "released": "2022-04-09",
+    "developer": "Dreamtonics",
+    "summary": "落ち着いた低音の中国語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://store.dreamtonics.com/product/mo-chen-2-voice-database",
+      "wikipedia": null
+    },
+    "publicationStatus": "published",
+    "aliases": ["Mo Chen"]
+  },
+  {
+    "id": "yuma",
+    "name": "Yuma",
+    "nameKana": "ゆうま",
+    "voiceSystems": ["Synthesizer V AI", "Synthesizer V 2 AI"],
+    "voiceProvider": "非公開",
+    "released": "2022-10-07",
+    "developer": "Dreamtonics",
+    "summary": "中性的で伸びやかな歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://dreamtonics.com/ja/natalie-and-yuma",
+      "wikipedia": null
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "yuezhengling",
+    "name": "乐正绫",
+    "nameKana": "ゆえじょんりん",
+    "voiceSystems": ["VOCALOID3", "VOCALOID5", "ACE Studio"],
+    "voiceProvider": "祈Inory",
+    "released": "2015-07-01",
+    "developer": "上海禾念",
+    "summary": "明るく力強い中国語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.vocaloid.com/products/show/v5l_yuezhengling",
+      "wikipedia": "https://zh.wikipedia.org/wiki/乐正绫"
+    },
+    "publicationStatus": "published",
+    "aliases": ["Yuezheng Ling", "楽正綾"]
+  },
+  {
+    "id": "yohioloid",
+    "name": "YOHIOloid",
+    "nameKana": "よひおろいど",
+    "voiceSystems": ["VOCALOID3"],
+    "voiceProvider": "YOHIO",
+    "released": "2013-09-10",
+    "developer": "VocaTone／PowerFX",
+    "summary": "力強く表情豊かな日本語と英語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Yohioloid"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "lily",
+    "name": "Lily",
+    "nameKana": "りりぃ",
+    "voiceSystems": ["VOCALOID2", "VOCALOID3"],
+    "voiceProvider": "yuri",
+    "released": "2010-08-25",
+    "developer": "インターネット",
+    "summary": "力強く伸びやかな歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://ssw.co.jp/products/vocal/lily/info",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lily_(software)"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "luotianyi",
+    "name": "洛天依",
+    "nameKana": "るぉてんい",
+    "voiceSystems": ["VOCALOID3", "VOCALOID4", "VOCALOID5", "ACE Studio"],
+    "voiceProvider": "山新／鹿乃",
+    "released": "2012-07-12",
+    "developer": "上海禾念",
+    "summary": "優しく透明感のある中国語の歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://www.luotianyi.jp",
+      "wikipedia": "https://zh.wikipedia.org/wiki/洛天依"
+    },
+    "publicationStatus": "published",
+    "aliases": ["Luo Tianyi", "ルォ・テンイ"]
+  },
+  {
+    "id": "rose",
+    "name": "ROSE",
+    "nameKana": "ろーず",
+    "voiceSystems": ["CeVIO AI", "Synthesizer V AI", "Synthesizer V 2 AI"],
+    "voiceProvider": "相羽あいな",
+    "released": "2022-12-21",
+    "developer": "ブシロード",
+    "summary": "力強く伸びのある歌声が特徴のバーチャル・シンガー",
+    "links": {
+      "official": "https://yumenokessho.bang-dream.com/products/rose",
+      "wikipedia": null
     },
     "publicationStatus": "published"
   }
