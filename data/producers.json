@@ -4335,5 +4335,2266 @@
       "x": ""
     },
     "publicationStatus": "published"
+  },
+  {
+    "id": "senasuke",
+    "name": "せなすけ",
+    "nameKana": "せなすけ",
+    "aliases": [],
+    "debuted": "2025",
+    "summary": "親しみやすいメロディと自作のアニメーションが特徴のボカロP",
+    "links": {
+      "youtube": "https://www.youtube.com/@Senasuke-song",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": "https://x.com/senasuke_tubu"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "solidbeats",
+    "name": "そりっどびーつ",
+    "nameKana": "そりっどびーつ",
+    "aliases": ["あいげん", "Amathcat", "SolidBeats"],
+    "debuted": "2011",
+    "summary": "軽快なリズムと親しみやすいメロディが特徴のボカロP",
+    "links": {
+      "youtube": "https://www.youtube.com/channel/UCrPtoNrBo6ETklpXRA3RSow",
+      "niconico": "https://www.nicovideo.jp/user/26970967",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": "https://x.com/SolidBeatsDTM"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "tohma",
+    "name": "トーマ",
+    "nameKana": "とーま",
+    "aliases": [],
+    "debuted": "2010",
+    "summary": "独特な世界観と多彩な旋律を組み合わせたロックが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/5683296",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": "https://x.com/tohma_okina"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "oddsynthgirl",
+    "name": "うちのボカロは様子がおかしい",
+    "nameKana": "うちのぼかろはようすがおかしい",
+    "aliases": ["石川うちの", "うちの"],
+    "debuted": "2026",
+    "summary": "物語性のある独特な世界観と耳に残るメロディが特徴のボカロP",
+    "links": {
+      "youtube": "https://www.youtube.com/channel/UCgFMZfZa0ek3zNpkvlt_nSw",
+      "niconico": "https://www.nicovideo.jp/user/144563747",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": "https://x.com/OddSynthGirl"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "mer",
+    "name": "メル",
+    "nameKana": "める",
+    "aliases": ["イズモリョウスケ", "Ryosuke Izumo"],
+    "debuted": "2014",
+    "summary": "軽快なポップサウンドと繊細なメロディが特徴のボカロP",
+    "links": {
+      "youtube": "https://www.youtube.com/@ryosukeizumo2494",
+      "niconico": "https://www.nicovideo.jp/user/40904618",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": "https://x.com/________mer"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "yomii",
+    "name": "よみぃ",
+    "nameKana": "よみぃ",
+    "aliases": ["暖@よみぃ", "Yomii"],
+    "debuted": "2014",
+    "summary": "技巧的なピアノと音楽ゲームらしい疾走感のある曲作りが特徴のボカロP",
+    "links": {
+      "youtube": "https://www.youtube.com/user/WoooRen1006",
+      "niconico": "https://www.nicovideo.jp/user/31788800",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": "https://x.com/431tv"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "guchiri",
+    "name": "ぐちり",
+    "nameKana": "ぐちり",
+    "aliases": [],
+    "debuted": "2018",
+    "summary": "flowerを用いたロックサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "souta",
+    "name": "想太",
+    "nameKana": "そうた",
+    "aliases": [],
+    "debuted": "2012",
+    "summary": "歌愛ユキを用いた素朴なメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "umetora",
+    "name": "梅とら",
+    "nameKana": "うめとら",
+    "aliases": [],
+    "debuted": "2011",
+    "summary": "複数の歌声を組み合わせたダンスミュージックが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/12440440",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "crystalp",
+    "name": "クリスタルP",
+    "nameKana": "くりすたるぴー",
+    "aliases": ["HzEdge"],
+    "debuted": "2007",
+    "summary": "鏡音レンの調声とデュエット楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "shishishiji",
+    "name": "獅子志司",
+    "nameKana": "しししじ",
+    "aliases": [],
+    "debuted": "2018",
+    "summary": "歯切れのよいリズムとロックサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/72432239",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "onumapaseri",
+    "name": "大沼パセリ",
+    "nameKana": "おおぬまぱせり",
+    "aliases": [],
+    "debuted": "2017",
+    "summary": "flowerや可不を用いた楽曲とセルフカバーを手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "yasuo",
+    "name": "ヤスオP",
+    "nameKana": "やすおぴー",
+    "aliases": ["ヤスオ"],
+    "debuted": "2007",
+    "summary": "初期のボカロシーンを彩るポップスを手がけたボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "yasuhiro",
+    "name": "YASUHIRO（康寛）",
+    "nameKana": "やすひろ",
+    "aliases": [],
+    "debuted": "2013",
+    "summary": "楽器の音色を生かした華やかな楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/9078534",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "misumi",
+    "name": "Misumi",
+    "nameKana": "みすみ",
+    "aliases": [],
+    "debuted": "2015",
+    "summary": "電子音を生かした独自の楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/45395036",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "picon",
+    "name": "ピコン",
+    "nameKana": "ぴこん",
+    "aliases": [],
+    "debuted": "2013",
+    "summary": "繊細な歌声と独特のリズムが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "nakyamurya",
+    "name": "なきゃむりゃ",
+    "nameKana": "なきゃむりゃ",
+    "aliases": [],
+    "debuted": "2010",
+    "summary": "変拍子を取り入れたロック楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kanon69",
+    "name": "奏音69",
+    "nameKana": "かのんろっく",
+    "aliases": [],
+    "debuted": "2009",
+    "summary": "巡音ルカを用いた華やかな楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "frog96",
+    "name": "フロクロ",
+    "nameKana": "ふろくろ",
+    "aliases": [],
+    "debuted": "2020",
+    "summary": "音声や言葉を加工した独創的な楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "utatap",
+    "name": "うたたP",
+    "nameKana": "うたたぴー",
+    "aliases": ["UtataP"],
+    "debuted": "2007",
+    "summary": "トランスを中心に電子音楽を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "nk",
+    "name": "n.k",
+    "nameKana": "えぬけー",
+    "aliases": [],
+    "debuted": "2014",
+    "summary": "初音ミクを使用したロックやポップスを手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/24918994",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kobayashionyx",
+    "name": "小林オニキス",
+    "nameKana": "こばやしおにきす",
+    "aliases": [],
+    "debuted": "2007",
+    "summary": "楽曲制作と映像制作を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": "https://x.com/kobayashi_onyx"
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kai",
+    "name": "Kai",
+    "nameKana": "かい",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "初音ミクを使った電子音とメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "amala",
+    "name": "雨良",
+    "nameKana": "あまら",
+    "aliases": ["Amala"],
+    "debuted": "2019",
+    "summary": "初音ミクや重音テトを用いた楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "shut",
+    "name": "shu-t",
+    "nameKana": "しゅーてぃー",
+    "aliases": ["shu-tP"],
+    "debuted": "2007",
+    "summary": "MEIKOの歌声を用いた電子音楽が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "shigotoshitep",
+    "name": "仕事してP",
+    "nameKana": "しごとしてぴー",
+    "aliases": ["hinayukki"],
+    "debuted": "2008",
+    "summary": "KAITOとMEIKOを中心に和風の楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "karasuyasabou",
+    "name": "カラスヤサボウ",
+    "nameKana": "からすやさぼう",
+    "aliases": ["烏屋茶房"],
+    "debuted": "2010",
+    "summary": "ギターを生かしたロックサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "tokyomanaka",
+    "name": "東京真中",
+    "nameKana": "とうきょうまなか",
+    "aliases": [],
+    "debuted": "2024",
+    "summary": "重音テトを用いた電子音楽が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "takamatt",
+    "name": "takamatt",
+    "nameKana": "たかまっと",
+    "aliases": [],
+    "debuted": "2009",
+    "summary": "ダンスミュージックや和風の楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "nyanyannya",
+    "name": "nyanyannya",
+    "nameKana": "にゃにゃんにゃ",
+    "aliases": ["大天才P"],
+    "debuted": "2011",
+    "summary": "多彩な歌声を使った劇場的な楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "eight",
+    "name": "Eight",
+    "nameKana": "えいと",
+    "aliases": [],
+    "debuted": "2011",
+    "summary": "ロックサウンドを中心に楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "daniwellp",
+    "name": "daniwellP",
+    "nameKana": "だにうぇるぴー",
+    "aliases": ["daniwell"],
+    "debuted": "2007",
+    "summary": "繰り返しの多い電子音楽と映像制作が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "yuukiss",
+    "name": "yuukiss",
+    "nameKana": "ゆうきす",
+    "aliases": [],
+    "debuted": "2007",
+    "summary": "歌声合成音源の調声と電子音楽を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "malo",
+    "name": "malo",
+    "nameKana": "まろ",
+    "aliases": [],
+    "debuted": "2007",
+    "summary": "初音ミクを用いた初期の楽曲を手がけたボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "shinp",
+    "name": "シンP",
+    "nameKana": "しんぴー",
+    "aliases": [],
+    "debuted": "2007",
+    "summary": "KAITOやMEIKOなど複数の音源を用いた楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "kuriyamayuri",
+    "name": "栗山夕璃",
+    "nameKana": "くりやまゆうり",
+    "aliases": ["蜂屋ななし"],
+    "debuted": "2014",
+    "summary": "蜂屋ななし名義でも活動してきたボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "ryoharuka",
+    "name": "遼遼",
+    "nameKana": "はるかりょう",
+    "aliases": ["ルワン"],
+    "debuted": "2015",
+    "summary": "ルワン名義でも知られバンドサウンドを手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "seventhlinks",
+    "name": "SEVENTHLINKS",
+    "nameKana": "せぶんすりんくす",
+    "aliases": [],
+    "debuted": "2016",
+    "summary": "ギターやベースとピアノを組み合わせて制作するボカロPユニット",
+    "links": {
+      "youtube": "https://www.youtube.com/channel/UC4NcaT-fSUNcC-p0iGa5CqA",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "otetsu",
+    "name": "otetsu",
+    "nameKana": "おてつ",
+    "aliases": [],
+    "debuted": "2008",
+    "summary": "巡音ルカやGUMIを使用したロック楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "ika",
+    "name": "ika",
+    "nameKana": "いか",
+    "aliases": ["ika_mo", "鶴田加茂"],
+    "debuted": "2007",
+    "summary": "初音ミクの初期を代表する楽曲を手がけたボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "yuzy",
+    "name": "ユジー",
+    "nameKana": "ゆじー",
+    "aliases": [],
+    "debuted": "2013",
+    "summary": "初音ミクを用いた繊細なメロディが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/8080989",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "asa",
+    "name": "亜沙",
+    "nameKana": "あさ",
+    "aliases": [],
+    "debuted": "2008",
+    "summary": "ベーシストとしても活動し重音テトを用いた楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "23exe",
+    "name": "23.exe",
+    "nameKana": "にさんどっとえぐぜ",
+    "aliases": [],
+    "debuted": "2014",
+    "summary": "初音ミクを用いたビートの印象的な楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "fujiwo",
+    "name": "ふじを",
+    "nameKana": "ふじを",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "初音ミクNTを使用した楽曲でデビューしたボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "peg",
+    "name": "Peg",
+    "nameKana": "ぺぐ",
+    "aliases": ["ヤマモトガク"],
+    "debuted": "2018",
+    "summary": "鏡音リンや可不などを用いた楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "sekikomigohan",
+    "name": "せきこみごはん",
+    "nameKana": "せきこみごはん",
+    "aliases": [],
+    "debuted": "2020",
+    "summary": "壮大な楽器の響きを生かした楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "namiguru",
+    "name": "なみぐる",
+    "nameKana": "なみぐる",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "ずんだもんなど多彩な音源を用いた楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "beatmario",
+    "name": "ビートまりお",
+    "nameKana": "びーとまりお",
+    "aliases": ["beatMARIO"],
+    "debuted": null,
+    "summary": "東方Projectの楽曲アレンジや歌声合成音源を用いた楽曲を手がける音楽家",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "maron",
+    "name": "まろん",
+    "nameKana": "まろん",
+    "aliases": [],
+    "debuted": null,
+    "summary": "東方Projectの楽曲アレンジやゲーム向け楽曲を手がける音楽家",
+    "links": {
+      "youtube": "https://www.youtube.com/channel/UCv4jXk6kJZabwwaaVS5vh-Q",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "published"
+  },
+  {
+    "id": "maxiukyo",
+    "name": "マキシウキョウ",
+    "nameKana": "まきしうきょう",
+    "aliases": [],
+    "debuted": "2024",
+    "summary": "重音テトやMEIKOを使った楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "hylen",
+    "name": "Hylen",
+    "nameKana": null,
+    "aliases": [],
+    "debuted": null,
+    "summary": "クラブミュージックや電子音楽を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "synthion",
+    "name": "Synthion",
+    "nameKana": null,
+    "aliases": [],
+    "debuted": null,
+    "summary": "電子音楽を中心に楽曲を手がける音楽プロデューサー",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "nanameuep",
+    "name": "斜め上P",
+    "nameKana": "ななめうえぴー",
+    "aliases": [],
+    "debuted": null,
+    "summary": "MEIKOや鏡音リン・レンの調声に定評のあるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "matsubi",
+    "name": "沫尾",
+    "nameKana": "まつび",
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "KAITOの歌声を生かした楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/117743935",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "bighead",
+    "name": "BIGHEAD",
+    "nameKana": "びっぐへっど",
+    "aliases": [],
+    "debuted": "2013",
+    "summary": "初音ミクによる英語楽曲や電子音楽を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "ako",
+    "name": "あ子",
+    "nameKana": "あこ",
+    "aliases": [],
+    "debuted": "2018",
+    "summary": "KAITOをはじめ歌声合成音源を使った楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/21039227",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "ezfg",
+    "name": "EZFG",
+    "nameKana": "いーじーえふじー",
+    "aliases": [],
+    "debuted": "2011",
+    "summary": "電子音と語感を生かした楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "isonosuke",
+    "name": "isonosuke",
+    "nameKana": "いそのすけ",
+    "aliases": ["いそのすけ", "のすけ"],
+    "debuted": "2010",
+    "summary": "UTAUから活動を始め多彩な歌声合成音源を用いるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "noz",
+    "name": "Noz.",
+    "nameKana": "のず",
+    "aliases": [],
+    "debuted": null,
+    "summary": "鏡音リン・レンや初音ミクを使用した楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "3106",
+    "name": "3106。",
+    "nameKana": "さとる",
+    "aliases": ["篁惺"],
+    "debuted": null,
+    "summary": "KAITOを中心とした楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "reng",
+    "name": "Re:nG",
+    "nameKana": "れんぐ",
+    "aliases": ["カウンターP"],
+    "debuted": null,
+    "summary": "ロックからポップスまで幅広い楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "colate",
+    "name": "colate",
+    "nameKana": null,
+    "aliases": [],
+    "debuted": "2011",
+    "summary": "初音ミクを使ったダンスミュージックを手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "yairi",
+    "name": "やいり",
+    "nameKana": "やいり",
+    "aliases": [],
+    "debuted": "2011",
+    "summary": "初音ミクを使用したロック楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "ukaroku",
+    "name": "卯花ロク",
+    "nameKana": "うかろく",
+    "aliases": [],
+    "debuted": "2020",
+    "summary": "初音ミクを使用した心情を描く楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "muryokup",
+    "name": "無力P",
+    "nameKana": "むりょくぴー",
+    "aliases": ["Powerless"],
+    "debuted": null,
+    "summary": "巡音ルカを使用した力強いロックが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "livep",
+    "name": "ライブP",
+    "nameKana": "らいぶぴー",
+    "aliases": [],
+    "debuted": "2009",
+    "summary": "鏡音リンの歌声を生かした楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "hiratayoshihisa",
+    "name": "平田義久",
+    "nameKana": "ひらたよしひさ",
+    "aliases": [],
+    "debuted": null,
+    "summary": "複数のボカロとUTAUを用いたデュエットも手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/55670441",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "sheenomirin",
+    "name": "椎乃味醂",
+    "nameKana": "しいのみりん",
+    "aliases": ["sheeno mirin"],
+    "debuted": null,
+    "summary": "電子音とポエトリーリーディングを取り入れた楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "sodenoarawa",
+    "name": "袖野あらわ",
+    "nameKana": "そでのあらわ",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "初音ミクを用いた楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "maikip",
+    "name": "マイキP",
+    "nameKana": "まいきぴー",
+    "aliases": [],
+    "debuted": "2020",
+    "summary": "ドラムやギターなどの演奏も手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "teddyloid",
+    "name": "TeddyLoid",
+    "nameKana": "てでぃろいど",
+    "aliases": [],
+    "debuted": null,
+    "summary": "EDMの制作やリミックスで活動する音楽プロデューサー",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "ishifuro",
+    "name": "石風呂",
+    "nameKana": "いしふろ",
+    "aliases": [],
+    "debuted": "2010",
+    "summary": "ギターを中心としたバンドサウンドが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "sakuzyo",
+    "name": "Sakuzyo",
+    "nameKana": "さくじょ",
+    "aliases": ["削除"],
+    "debuted": null,
+    "summary": "音楽ゲームへの楽曲提供と電子音楽を手がける音楽家",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "mellowcle",
+    "name": "めろくる",
+    "nameKana": "めろくる",
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "多彩な歌声合成音源を用いて楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "steaka",
+    "name": "STEAKA",
+    "nameKana": "すてあか",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "テクノ系の電子音と独特なリズムが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "kuroma",
+    "name": "黒魔",
+    "nameKana": "くろま",
+    "aliases": ["じたばたP", "Chroma"],
+    "debuted": null,
+    "summary": "歌声合成楽曲や音楽ゲームの楽曲を手がける音楽家",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "abaraya",
+    "name": "あばらや",
+    "nameKana": "あばらや",
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "初音ミクや可不など多彩な歌声合成音源を用いるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "xi",
+    "name": "xi",
+    "nameKana": "さい",
+    "aliases": [],
+    "debuted": null,
+    "summary": "音楽ゲームへの楽曲提供や電子音楽を手がける音楽家",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": "https://x.com/com_giko_31"
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "haruichiban",
+    "name": "晴いちばん",
+    "nameKana": "はるいちばん",
+    "aliases": [],
+    "debuted": "2019",
+    "summary": "初音ミクや音街ウナなどを用いた楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "miyamoribungaku",
+    "name": "宮守文学",
+    "nameKana": "みやもりぶんがく",
+    "aliases": [],
+    "debuted": "2016",
+    "summary": "エレクトロスウィングやラップを取り入れた楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "shino",
+    "name": "シノ",
+    "nameKana": "しの",
+    "aliases": [],
+    "debuted": null,
+    "summary": "初音ミクを中心に楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "negishowerp",
+    "name": "ネギシャワーP",
+    "nameKana": "ねぎしゃわーぴー",
+    "aliases": ["加賀"],
+    "debuted": null,
+    "summary": "ピアノを生かした初音ミクの楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "ozon",
+    "name": "オゾン",
+    "nameKana": "おぞん",
+    "aliases": ["OZON"],
+    "debuted": "2017",
+    "summary": "作編曲からミックスや動画制作まで手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "sukoyakadaiseidou",
+    "name": "すこやか大聖堂",
+    "nameKana": "すこやかだいせいどう",
+    "aliases": [],
+    "debuted": "2020",
+    "summary": "KAITOなど複数のVOCALOIDを用いた楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "shaito",
+    "name": "しゃいと",
+    "nameKana": "しゃいと",
+    "aliases": [],
+    "debuted": "2014",
+    "summary": "IAや初音ミクなど幅広い歌声合成音源を使用するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "ponchi",
+    "name": "Ponchi♪",
+    "nameKana": "ぽんち",
+    "aliases": [],
+    "debuted": "2015",
+    "summary": "初音ミクを中心に音楽ゲーム向け楽曲も手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "nogumi",
+    "name": "nogumi",
+    "nameKana": "のぐみ",
+    "aliases": [],
+    "debuted": "2019",
+    "summary": "初音ミクを用いたポップスを手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "akanowai",
+    "name": "赤乃わい",
+    "nameKana": "あかのわい",
+    "aliases": ["ヨナカ"],
+    "debuted": null,
+    "summary": "ヨナカ名義でも活動し初音ミクや巡音ルカを使用するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "satougenzairyou",
+    "name": "佐藤原材料",
+    "nameKana": "さとうげんざいりょう",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "初音ミクや双葉湊音の歌声を用いるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/28699757",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "cyankino",
+    "name": "シアン・キノ",
+    "nameKana": "しあんきの",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "ロック楽曲を制作するボカロP",
+    "links": {
+      "youtube": "https://www.youtube.com/@cyan_kino",
+      "niconico": "https://www.nicovideo.jp/user/120404095",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": "https://x.com/cyan_kino"
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "adeliae",
+    "name": "Adeliae",
+    "nameKana": null,
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "ロックや電子音楽など幅広い楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "rulmry",
+    "name": "Rulmry.",
+    "nameKana": null,
+    "aliases": [],
+    "debuted": "2014",
+    "summary": "初音ミクやGUMIなどを使用した楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "mwk",
+    "name": "Mwk",
+    "nameKana": "みわく",
+    "aliases": [],
+    "debuted": "2015",
+    "summary": "電子音楽を中心に初音ミクや巡音ルカを使用するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "ienu",
+    "name": "いえぬ",
+    "nameKana": "いえぬ",
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "楽曲制作とイラストや映像制作を自ら手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "takoyakikzy",
+    "name": "TakoyakiKZY",
+    "nameKana": "たこやきかずや",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "初音ミクや重音テトなどを用いたロック楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "tabiji",
+    "name": "旅路",
+    "nameKana": "たびじ",
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "flowerや可不などを用いて楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "shu",
+    "name": "Shu",
+    "nameKana": "しゅう",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "EDMやヒップホップを取り入れた楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "ashu",
+    "name": "阿修",
+    "nameKana": "あしゅ",
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "初音ミクや鏡音リン・レンなどを使用するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "matsushitaleo",
+    "name": "マツシタレオ",
+    "nameKana": "まつしたれお",
+    "aliases": [],
+    "debuted": "2023",
+    "summary": "初音ミクや可不などを使用したポップスを手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "yoshidayoshiyuki",
+    "name": "吉田ヨシユキ",
+    "nameKana": "よしだよしゆき",
+    "aliases": ["Evelend"],
+    "debuted": "2016",
+    "summary": "ギタリストとしても活動し複数の音源を用いるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "murata",
+    "name": "ムラタシユウ",
+    "nameKana": "むらたしゆう",
+    "aliases": [],
+    "debuted": "2017",
+    "summary": "ボカロやUTAUを使用したロック楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/70152889",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "yamagishikouji",
+    "name": "ヤマギシコージ",
+    "nameKana": "やまぎしこーじ",
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "初音ミクを中心に楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "fujiwarahagane",
+    "name": "藤原ハガネ",
+    "nameKana": "ふじわらはがね",
+    "aliases": [],
+    "debuted": "2020",
+    "summary": "多彩な歌声合成音源を用いた電子音楽を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "dddice",
+    "name": "打打だいず",
+    "nameKana": "だだだいず",
+    "aliases": ["D-D-Dice"],
+    "debuted": "2022",
+    "summary": "音楽ゲームに向けた展開の豊かな楽曲を制作する音楽家",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "yuichinagao",
+    "name": "yuichi NAGAO",
+    "nameKana": "ゆういちながお",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "ピアノ曲や電子音楽を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "inoutsuhasa",
+    "name": "いのうつはSA",
+    "nameKana": "いのうつはさ",
+    "aliases": [],
+    "debuted": null,
+    "summary": "初音ミクや音街ウナなどを使用した楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "zangi",
+    "name": "ざんぎ",
+    "nameKana": "ざんぎ",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "初音ミクやflowerを使った電子音楽を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "fuyuu",
+    "name": "フユウ",
+    "nameKana": "ふゆう",
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "ギターやピアノの演奏も手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "alieys",
+    "name": "Aliey:S",
+    "nameKana": null,
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "ボカロやCeVIOなど多彩な音源を使用するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "toiki",
+    "name": "吐息.",
+    "nameKana": "といき",
+    "aliases": [],
+    "debuted": "2020",
+    "summary": "歌声合成音源を使った楽曲とアーティストへの楽曲提供を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "nachipi",
+    "name": "なちぴ",
+    "nameKana": "なちぴ",
+    "aliases": [],
+    "debuted": null,
+    "summary": "爽やかなEDMを手がけるボカロP",
+    "links": {
+      "youtube": "https://www.youtube.com/channel/UCWctsEw-mGPJbfxb7DJAw2Q",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "tonbi",
+    "name": "Tonbi",
+    "nameKana": "とんび",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "鏡音リン・レンやMEIKOを使った楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "mekimekijizou",
+    "name": "メキメキ地蔵",
+    "nameKana": "めきめきじぞう",
+    "aliases": [],
+    "debuted": "2020",
+    "summary": "巡音ルカや初音ミクなどを用いた楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "makarori",
+    "name": "まかろり",
+    "nameKana": "まかろり",
+    "aliases": [],
+    "debuted": "2024",
+    "summary": "初音ミクや知声などを用いた楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "krkuura",
+    "name": "kr-KuuRa",
+    "nameKana": null,
+    "aliases": [],
+    "debuted": "2024",
+    "summary": "きらめく電子音を生かした初音ミクの楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "kisenon",
+    "name": "木瀬のん",
+    "nameKana": "きせのん",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "ピアノを得意とし複数の歌声合成音源を使用するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "imie",
+    "name": "imie",
+    "nameKana": null,
+    "aliases": [],
+    "debuted": "2018",
+    "summary": "初音ミクを中心に楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "pantarhei",
+    "name": "パンタレイ",
+    "nameKana": "ぱんたれい",
+    "aliases": [],
+    "debuted": null,
+    "summary": "初音ミクや重音テトを使った楽曲を発表するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/142887677",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "mokuro",
+    "name": "もくろ",
+    "nameKana": "もくろ",
+    "aliases": [],
+    "debuted": null,
+    "summary": "初音ミクを使った楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "mitsuakuma",
+    "name": "みつあくま",
+    "nameKana": "みつあくま",
+    "aliases": ["mitsu", "みつてんし", "M.I.O"],
+    "debuted": "2010",
+    "summary": "編曲やアーティストへの楽曲提供も手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "gcmstyle",
+    "name": "アンメルツP",
+    "nameKana": "あんめるつぴー",
+    "aliases": ["gcmstyle"],
+    "debuted": null,
+    "summary": "複数のVOCALOIDを使用した楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "aira",
+    "name": "Aira",
+    "nameKana": "あいら",
+    "aliases": [],
+    "debuted": "2021",
+    "summary": "初音ミクやIAなどを用いた楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "musanuriyu",
+    "name": "むさぬりゆ",
+    "nameKana": "むさぬりゆ",
+    "aliases": [],
+    "debuted": "2023",
+    "summary": "音楽ゲームのインスト楽曲と初音ミクを用いた楽曲を手がける音楽家",
+    "links": {
+      "youtube": "",
+      "niconico": "https://www.nicovideo.jp/user/129414746",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "kirishimentai",
+    "name": "霧四面体",
+    "nameKana": "きりしめんたい",
+    "aliases": ["北西れみ"],
+    "debuted": "2010",
+    "summary": "UTAUやVOCALOIDを用いた楽曲を発表するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "minaminominami",
+    "name": "南ノ南",
+    "nameKana": "みなみのみなみ",
+    "aliases": [],
+    "debuted": "2019",
+    "summary": "可不や星界の歌声を使った掛け合いが特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "unicha",
+    "name": "海茶",
+    "nameKana": "うみちゃ",
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "琴葉姉妹やずんだもんなどを使った楽曲が特徴のボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": "https://x.com/ocean_tea_cafe"
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "dagashio",
+    "name": "駄菓子O型",
+    "nameKana": "だがしおーがた",
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "めろうや初音ミクなどを使いピアノ演奏も手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "hiragi",
+    "name": "ひらぎ",
+    "nameKana": "ひらぎ",
+    "aliases": [],
+    "debuted": "2023",
+    "summary": "初音ミクや裏命などを用いた楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "yamamoto",
+    "name": "山本",
+    "nameKana": "やまもと",
+    "aliases": [],
+    "debuted": "2023",
+    "summary": "重音テトやずんだもんなどを使用した楽曲を制作するボカロP",
+    "links": {
+      "youtube": "https://www.youtube.com/channel/UCBQTp652NJxu3VFo5cxu8BQ",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "doorknob",
+    "name": "ドアのノブ",
+    "nameKana": "どあののぶ",
+    "aliases": [],
+    "debuted": "2025",
+    "summary": "初音ミクを使用した楽曲を制作するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "shikisai",
+    "name": "shikisai",
+    "nameKana": "しきさい",
+    "aliases": [],
+    "debuted": "2022",
+    "summary": "初音ミクやflowerなど多彩な音源を使った楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "inno",
+    "name": "inno",
+    "nameKana": null,
+    "aliases": [],
+    "debuted": null,
+    "summary": "鏡音リンや鏡音レンを使った楽曲を手がけるボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
+  },
+  {
+    "id": "majimayuro",
+    "name": "真島ゆろ",
+    "nameKana": "まじまゆろ",
+    "aliases": [],
+    "debuted": null,
+    "summary": "曲名統一祭の主催者としても活動するボカロP",
+    "links": {
+      "youtube": "",
+      "niconico": "",
+      "spotify": "",
+      "appleMusic": "",
+      "youtubeMusic": "",
+      "x": ""
+    },
+    "publicationStatus": "unverified"
   }
 ]
