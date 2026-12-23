@@ -24,14 +24,6 @@
     "publicationStatus": "published"
   },
   {
-    "id": "meltniconico",
-    "title": "ryo「メルト」ニコニコ公開",
-    "summary": "2007年12月07日、ニコニコにて「メルト（feat. 初音ミク）」公開",
-    "links": ["https://www.nicovideo.jp/watch/sm1715919"],
-    "date": "2007-12-07",
-    "publicationStatus": "published"
-  },
-  {
     "id": "kagaminerinkagaminelen",
     "title": "鏡音リン・レン 発売",
     "summary": "2007年12月27日、クリプトン・フューチャー・メディアより「鏡音リン・レン」が発売。VOCALOID2エンジンを採用",
@@ -136,14 +128,6 @@
     "publicationStatus": "published"
   },
   {
-    "id": "senbonzakuraniconico",
-    "title": "黒うさP「千本桜」ニコニコ公開",
-    "summary": "2011年9月17日、ニコニコにて「千本桜（feat. 初音ミク）」公開",
-    "links": ["https://www.nicovideo.jp/watch/sm15630734"],
-    "date": "2011-09-17",
-    "publicationStatus": "published"
-  },
-  {
     "id": "oliver",
     "title": "Oliver 発売",
     "summary": "2011年12月21日、PowerFXより英語歌声音源「Oliver」が発売。VOCALOID3エンジンを採用",
@@ -173,14 +157,6 @@
     "summary": "2012年1月27日、1st PLACEより「IA -ARIA ON THE PLANETES-」が発売。VOCALOID3エンジンを採用",
     "links": ["https://ia-aria.com"],
     "date": "2012-01-27",
-    "publicationStatus": "published"
-  },
-  {
-    "id": "tellyourworldyoutube",
-    "title": "kz「Tell Your World」YouTube公開",
-    "summary": "2012年3月12日、YouTubeにて「Tell Your World（feat. 初音ミク）」公開",
-    "links": ["https://www.youtube.com/watch?v=PqJNc9KVIZE"],
-    "date": "2012-03-12",
     "publicationStatus": "published"
   },
   {
@@ -245,14 +221,6 @@
     "summary": "2014年5月9日、ガイノイドより「v flower」が発売。VOCALOID3エンジンを採用",
     "links": ["https://www.gynoid.co.jp"],
     "date": "2014-05-09",
-    "publicationStatus": "published"
-  },
-  {
-    "id": "senbonzakurayoutube",
-    "title": "黒うさP「千本桜」YouTube公開",
-    "summary": "2014年12月2日、YouTubeにて「千本桜（feat. 初音ミク）」公開",
-    "links": ["https://www.youtube.com/watch?v=shs0rAiwsGQ"],
-    "date": "2014-12-02",
     "publicationStatus": "published"
   },
   {
@@ -328,38 +296,6 @@
     "publicationStatus": "published"
   },
   {
-    "id": "hibanayoutube",
-    "title": "DECO*27「ヒバナ」YouTube公開",
-    "summary": "2017年8月4日、YouTubeにて「ヒバナ（feat. 初音ミク）」公開",
-    "links": ["https://www.youtube.com/watch?v=hxSg2Ioz3LM"],
-    "date": "2017-08-04",
-    "publicationStatus": "published"
-  },
-  {
-    "id": "hibananiconico",
-    "title": "DECO*27「ヒバナ」ニコニコ公開",
-    "summary": "2017年8月4日、ニコニコにて「ヒバナ（feat. 初音ミク）」公開",
-    "links": ["https://www.nicovideo.jp/watch/sm31685272"],
-    "date": "2017-08-04",
-    "publicationStatus": "published"
-  },
-  {
-    "id": "rokiyoutube",
-    "title": "みきとP「ロキ」YouTube公開",
-    "summary": "2021年7月22日、YouTubeにて「ロキ（feat. 鏡音リン・鏡音レン）」公開",
-    "links": ["https://www.youtube.com/watch?v=Xg-qfsKN2_E"],
-    "date": "2018-02-27",
-    "publicationStatus": "published"
-  },
-  {
-    "id": "rokiniconico",
-    "title": "みきとP「ロキ」ニコニコ公開",
-    "summary": "2021年7月22日、ニコニコにて「ロキ（feat. 鏡音リン・鏡音レン）」公開",
-    "links": ["https://www.nicovideo.jp/watch/sm32798041"],
-    "date": "2018-02-27",
-    "publicationStatus": "published"
-  },
-  {
     "id": "adachirei",
     "title": "足立レイ 公開",
     "summary": "2018年6月18日、みさいるにより「足立レイ」が公開。人工的に合成した声を使用するUTAU用音源",
@@ -389,22 +325,6 @@
     "summary": "2021年7月7日、音楽的同位体プロジェクトより「可不（KAFU）」が発売。CeVIO AIエンジンを採用",
     "links": ["https://kaf-u.kamitsubaki.jp"],
     "date": "2021-07-07",
-    "publicationStatus": "published"
-  },
-  {
-    "id": "ikiruyoutube",
-    "title": "水野あつ「生きる」YouTube公開",
-    "summary": "2021年7月22日、YouTubeにて「生きる（feat. 可不）」公開",
-    "links": ["https://www.youtube.com/watch?v=91R2hdV_-aQ"],
-    "date": "2021-07-22",
-    "publicationStatus": "published"
-  },
-  {
-    "id": "ikiruniconico",
-    "title": "水野あつ「生きる」ニコニコ公開",
-    "summary": "2021年7月22日、ニコニコにて「生きる（feat. 可不）」公開",
-    "links": ["https://www.nicovideo.jp/watch/sm39067316"],
-    "date": "2021-07-22",
     "publicationStatus": "published"
   },
   {
@@ -493,6 +413,86 @@
     "summary": "2025年5月30日、アンコロール株式会社より「雨衣」が発売。VoiSonaエンジンを採用",
     "links": ["https://voisona.com/song/news_detail/111"],
     "date": "2025-05-30",
+    "publicationStatus": "published"
+  },
+  {
+    "id": "meltniconico",
+    "title": "ryo「メルト」ニコニコ公開",
+    "summary": "2007年12月07日、ニコニコにて「メルト（feat. 初音ミク）」公開",
+    "links": ["https://www.nicovideo.jp/watch/sm1715919"],
+    "date": "2007-12-07",
+    "publicationStatus": "published"
+  },
+  {
+    "id": "senbonzakuraniconico",
+    "title": "黒うさP「千本桜」ニコニコ公開",
+    "summary": "2011年9月17日、ニコニコにて「千本桜（feat. 初音ミク）」公開",
+    "links": ["https://www.nicovideo.jp/watch/sm15630734"],
+    "date": "2011-09-17",
+    "publicationStatus": "published"
+  },
+  {
+    "id": "tellyourworldyoutube",
+    "title": "kz「Tell Your World」YouTube公開",
+    "summary": "2012年3月12日、YouTubeにて「Tell Your World（feat. 初音ミク）」公開",
+    "links": ["https://www.youtube.com/watch?v=PqJNc9KVIZE"],
+    "date": "2012-03-12",
+    "publicationStatus": "published"
+  },
+  {
+    "id": "senbonzakurayoutube",
+    "title": "黒うさP「千本桜」YouTube公開",
+    "summary": "2014年12月2日、YouTubeにて「千本桜（feat. 初音ミク）」公開",
+    "links": ["https://www.youtube.com/watch?v=shs0rAiwsGQ"],
+    "date": "2014-12-02",
+    "publicationStatus": "published"
+  },
+  {
+    "id": "hibanayoutube",
+    "title": "DECO*27「ヒバナ」YouTube公開",
+    "summary": "2017年8月4日、YouTubeにて「ヒバナ（feat. 初音ミク）」公開",
+    "links": ["https://www.youtube.com/watch?v=hxSg2Ioz3LM"],
+    "date": "2017-08-04",
+    "publicationStatus": "published"
+  },
+  {
+    "id": "hibananiconico",
+    "title": "DECO*27「ヒバナ」ニコニコ公開",
+    "summary": "2017年8月4日、ニコニコにて「ヒバナ（feat. 初音ミク）」公開",
+    "links": ["https://www.nicovideo.jp/watch/sm31685272"],
+    "date": "2017-08-04",
+    "publicationStatus": "published"
+  },
+  {
+    "id": "rokiyoutube",
+    "title": "みきとP「ロキ」YouTube公開",
+    "summary": "2021年7月22日、YouTubeにて「ロキ（feat. 鏡音リン・鏡音レン）」公開",
+    "links": ["https://www.youtube.com/watch?v=Xg-qfsKN2_E"],
+    "date": "2018-02-27",
+    "publicationStatus": "published"
+  },
+  {
+    "id": "rokiniconico",
+    "title": "みきとP「ロキ」ニコニコ公開",
+    "summary": "2021年7月22日、ニコニコにて「ロキ（feat. 鏡音リン・鏡音レン）」公開",
+    "links": ["https://www.nicovideo.jp/watch/sm32798041"],
+    "date": "2018-02-27",
+    "publicationStatus": "published"
+  },
+  {
+    "id": "ikiruyoutube",
+    "title": "水野あつ「生きる」YouTube公開",
+    "summary": "2021年7月22日、YouTubeにて「生きる（feat. 可不）」公開",
+    "links": ["https://www.youtube.com/watch?v=91R2hdV_-aQ"],
+    "date": "2021-07-22",
+    "publicationStatus": "published"
+  },
+  {
+    "id": "ikiruniconico",
+    "title": "水野あつ「生きる」ニコニコ公開",
+    "summary": "2021年7月22日、ニコニコにて「生きる（feat. 可不）」公開",
+    "links": ["https://www.nicovideo.jp/watch/sm39067316"],
+    "date": "2021-07-22",
     "publicationStatus": "published"
   }
 ]
